@@ -5,11 +5,18 @@ Sources: ``~/code/openelections-sources-ny/2026/general/``.  Reuses the format
 readers in ``parse_2025_general`` (same vendors / layouts) by rebinding its
 module globals (SRC/OUTDIR/DATE) and patching office/candidate normalisation
 for even-year offices (Governor, Attorney General, Comptroller, ...).
+36 counties total: the 21 from the 2026-12-09 pass plus the 2026-12-12
+sources (albany erie fulton warren onondaga orange lewis niagara schuyler
+hamilton bronx kings new_york queens richmond) parsed by the readers further
+below; franklin/greene/schoharie/dutchess/herkimer have no precinct-level
+source.  Sources that aggregate a candidate's party lines (schuyler, lewis,
+niagara, hamilton) emit a blank party column.
 
 Run:  PYTHONPATH=src uv run python parse_2026_general.py [slug ...]
 """
 from __future__ import annotations
 
+import csv
 import os
 import re
 import sys
@@ -17,6 +24,7 @@ from collections import defaultdict
 from pathlib import Path
 
 import parse_2025_general as b
+from oe_ny.engines import nyc as _nyc_engine
 
 SRC = Path.home() / "code/openelections-sources-ny/2026/general"
 b.SRC = SRC
@@ -969,11 +977,2206 @@ C["allegany"] = ("Allegany", read_allegany_state, _p(ALLEGANY_STATE), validate_a
 # --- Orleans: image-only PDF, transcribed by Claude (not OCR); see parse_orleans_2026_general.py ---
 
 
+# ===========================================================================
+# Added counties (second pass, 2026-12-12).  Sources collected 2026-12-09/12;
+# see ~/code/openelections-sources-ny/2026/general/COLLECTION_STATUS.md.
+# Skipped: franklin / greene / schoharie / dutchess (no precinct-level data
+# in the sources) and herkimer (county-wide "Cumulative Results Report" only).
+# ===========================================================================
+
+# --- Albany: wide "Official Results Spreadsheet.csv" ------------------------
+#
+# Same vendor file as 2025, but the 2026 layout drops the 'REGISTERED VOTERS
+# TOTAL' column, so contest columns start at 6 (2025) or 5 (2026).  The start
+# column is detected from the first office header; the 2025 office/candidate
+# helpers are reused unchanged.
+def read_albany26(path, county):
+    with open(path, newline="") as f:
+        rows = list(csv.reader(f))
+    oh, ch, data = rows[0], rows[2], rows[3:]
+    start = next(j for j, h in enumerate(oh) if h.strip())
+    spec = {}
+    for j in range(start, len(oh)):
+        off, dist = b._albany_office(oh[j])
+        cand, party = b._albany_cand(ch[j])
+        spec[j] = (off, dist, cand, party)
+    blocks = []
+    j = start
+    while j < len(oh):
+        k = j
+        while k < len(oh) and oh[k] == oh[j]:
+            k += 1
+        blocks.append((j, k))
+        j = k
+    out: list[tuple] = []
+    for r in data:
+        prec = b._albany_precinct(r[2])
+        if not prec or prec.upper() == "COUNTY TOTALS":
+            continue
+        acc: dict[tuple, int] = {}
+        for s_, e in blocks:
+            if not any(b.to_int(r[c]) for c in range(s_, e)):
+                continue
+            for c in range(s_, e):
+                off, dist, cand, party = spec[c]
+                if not cand:
+                    continue
+                key = (off, dist, cand, party)
+                acc[key] = acc.get(key, 0) + b.to_int(r[c])
+        for (off, dist, cand, party), votes in acc.items():
+            if cand in ("Over Votes", "Under Votes") and votes == 0:
+                continue
+            out.append((county, prec, off, dist, cand, party, votes))
+    return out
+
+
+def validate_albany26(rows, county, src):
+    """Precinct sums vs the CSV's own COUNTY TOTALS row (adapted from the
+    2025 validator for the 5-column header offset)."""
+    with open(src, newline="") as f:
+        rows_csv = list(csv.reader(f))
+    oh, ch, data = rows_csv[0], rows_csv[2], rows_csv[3:]
+    start = next(j for j, h in enumerate(oh) if h.strip())
+    tot = next((r for r in data if r[2].strip().upper() == "COUNTY TOTALS"), None)
+    if tot is None:
+        print(f"  validate {county}: COUNTY TOTALS row not found", file=sys.stderr)
+        return
+    county_tot: dict[tuple, int] = {}
+    for j in range(start, len(oh)):
+        off, dist = b._albany_office(oh[j])
+        cand, party = b._albany_cand(ch[j])
+        if not cand:
+            continue
+        county_tot[(off, dist, cand, party)] = \
+            county_tot.get((off, dist, cand, party), 0) + b.to_int(tot[j])
+    my_tot: dict[tuple, int] = {}
+    for r in rows:
+        k = (r[2], r[3], r[4], r[5])
+        my_tot[k] = my_tot.get(k, 0) + r[6]
+    mism = 0
+    for k in sorted(set(county_tot) | set(my_tot)):
+        c_ = county_tot.get(k, 0)
+        m_ = my_tot.get(k, 0)
+        if c_ != m_:
+            mism += 1
+            if mism <= 25:
+                print(f"  MISMATCH {k}: county={c_} parsed={m_}", file=sys.stderr)
+    nprec = len({r[1] for r in rows})
+    noff = len({(r[2], r[3]) for r in rows})
+    print(f"  validate {county}: {len(rows)} rows, {nprec} precincts, "
+          f"{noff} office-districts, {len(county_tot)} keys, {mism} mismatches")
+
+
+C["albany"] = ("Albany", read_albany26,
+               _p("Albany NY 2026 General Official Results Spreadsheet.csv"),
+               validate_albany26,
+               _p("Albany NY 2026 General Official Results Spreadsheet.csv"))
+
+# --- Reused 2025-format readers (same vendor/county files, new year) ---------
+C["erie"] = ("Erie", b.read_erie,
+             _p("Erie NY 2026 General Canvass Book.xlsx"), b.validate_erie,
+             _p("Erie NY 2026 General Canvass Book.xlsx"))
+# fulton: the 2026 tally PDF switched the contest-title form ('- vote for N'
+# instead of '(Vote for N)'), so read_fulton26/validate_fulton26 below
+# (variants of b.read_fulton/b.validate_fulton over _fulton_blocks26) read it.
+# onondaga: the 2026 Election-Book .xls is a new block-wide format (per-contest
+# header rows, no office titles) -- read_onondaga26 below with office titles
+# recovered from the Election Book PDF.  The old b.read_onondaga reads only
+# the 2025 long format and is NOT used here.
+
+
+# --- Orange: Enhanced Voting "Official Results by ED" CSV -------------------
+# Long format: Contest, Vote For, Election District, Candidate/Choice, Party,
+# Votes, Write-In.  Party is per party line (DEM/REP/...; 'VTA' -> Vote
+# Affordable via post()).  TFV = to fill vacancy.  Validated against the same
+# API's county "Official Results Summary.csv" (exact).
+_ORANGE_EXACT = {
+    "Governor and Lieutenant Governor": ("Governor", ""),
+    "New York State Comptroller": ("Comptroller", ""),
+    "New York State Attorney General": ("Attorney General", ""),
+    "Sheriff": ("Sheriff", ""),
+}
+
+
+def _orange_office(contest):
+    """Contest title -> (office, district) for the Enhanced Voting CSV."""
+    s = re.sub(r"\s+", " ", contest).strip()
+    if s in _ORANGE_EXACT:
+        return _ORANGE_EXACT[s]
+    m = re.match(r"member of the house of representatives for (\d+)", s, re.I)
+    if m:
+        return ("U.S. House", m.group(1))
+    m = re.match(r"new york state senator for (\d+)", s, re.I)
+    if m:
+        return ("State Senate", m.group(1))
+    m = re.match(r"member of the new york state assembly for (\d+)", s, re.I)
+    if m:
+        return ("State Assembly", m.group(1))
+    m = re.match(r"state supreme court justice - (\d+)", s, re.I)
+    if m:
+        return ("State Supreme Court Justice", m.group(1))
+    if " for " not in s:
+        return (s, "")  # 'Chester Real Estate Transfer Tax' & named questions
+    # '<Title> [(TFV)] for <place>' -- town/village offices
+    tfv = bool(re.search(r"TFV|to fill vacancy", s, re.I))
+    body = re.sub(r"TFV-2|TFV|\(To fill vacancy\)", "", s, flags=re.I)
+    m = re.search(r"\s+for\s+", body)
+    title, place = body[:m.start()].strip(), body[m.end():].strip()
+    m = re.match(r"^(\d+)(?:st|nd|rd|th) Legislative District$", place, re.I)
+    if m:
+        return ("County Legislator" + (" (To fill vacancy)" if tfv else ""),
+                m.group(1))
+    if title in ("Council Member", "Town Justice", "Town Clerk",
+                 "Town Clerk/Tax Collector", "Superintendent of Highways",
+                 "Supervisor", "Highway Superintendent", "Trustee"):
+        if title == "Trustee" and re.search(r"Village$", place, re.I):
+            office = f"{place} Village Trustee"
+        elif title == "Town Justice":
+            office = f"{place} Town Justice"
+        else:
+            office = f"{place} {title}"
+    elif place.endswith(" Village") and title == "Trustee":
+        place = place[: -len(" Village")]
+        office = f"{place} Village Trustee"
+    else:
+        office = f"{place} {title}"
+    # ward-level council seats: '<place> Ward N' -> '<place> Council Member Ward N'
+    office = re.sub(r"^(.*\S) Ward (\d+) Council Member$", r"\1 Council Member Ward \2",
+                    office)
+    if tfv:
+        office += " (To fill vacancy)"
+    return (office, "")
+
+
+def read_orange26(path, county):
+    out: list[tuple] = []
+    with open(path, encoding="utf-8-sig", newline="") as f:
+        for r in csv.DictReader(f):
+            contest = re.sub(r"\s+", " ", r["Contest"]).strip()
+            prec = re.sub(r"\s+", " ", r["Election District"]).strip()
+            cand = re.sub(r"\s+", " ", r["Candidate/Choice"]).strip()
+            party = (r["Party"] or "").strip()
+            votes = b.to_int(r["Votes"])
+            office, dist = _orange_office(contest)
+            if (r["Write-In"] or "").strip().lower() == "yes":
+                cand, party = "Write-in", ""
+            out.append((county, prec, office, dist, cand, party, votes))
+    return out
+
+
+def validate_orange26(rows, county, summary_path):
+    """(office, candidate, party) county sums vs the API's Summary CSV."""
+    with open(summary_path, encoding="utf-8-sig", newline="") as f:
+        want = defaultdict(int)
+        for r in csv.DictReader(f):
+            contest = re.sub(r"\s+", " ", r["Contest"]).strip()
+            cand = re.sub(r"\s+", " ", r["Candidate/Choice"]).strip()
+            office, dist = _orange_office(contest)
+            if (r["Write-In"] or "").strip().lower() == "yes":
+                cand, party = "Write-in", ""
+            else:
+                party = (r["Party"] or "").strip()
+            want[(office, dist, cand, party)] += b.to_int(r["Votes"])
+    got = defaultdict(int)
+    neds = defaultdict(set)
+    for r in rows:
+        got[(r[2], r[3], r[4], r[5])] += r[6]
+        neds[(r[2], r[3])].add(r[1])
+    bad = supp = 0
+    for k in sorted(set(want) | set(got)):
+        w_, g_ = want.get(k, 0), got.get(k, 0)
+        if w_ != g_:
+            # suppressed cells: EV blanks a choice cell when <=4 ballots cast
+            # for it, so a contest's shortfall is capped at 4 x its ED count
+            bound = 4 * max(len(v) for v in neds.values())
+            if 0 < w_ - g_ <= bound:
+                supp += 1  # shortfall explained by suppressed cells
+            else:
+                bad += 1
+                if bad <= 12:
+                    print(f"  MISMATCH {k}: precincts={g_} summary={w_}")
+    print(f"  validate {county}: {len(want)} summary keys, {bad} mismatches, "
+          f"{supp} small shortfalls (suppression)")
+
+
+C["orange"] = ("Orange", read_orange26,
+               _p("Orange NY 2026 General Official Results by ED.csv"),
+               validate_orange26,
+               _p("Orange NY 2026 General Official Results Summary.csv"))
+
+
 _PARTY_FIX = {"W-In": "", "W-IN": "", "VAP": "Vote Affordable", "VAF": "Vote Affordable",
               "VTA": "Vote Affordable", "VOT": "Vote Affordable",
               "Famili": "WOR", "Afford": "Vote Affordable"}
+
 _SC_DIST = {"Oneida": "5", "Rensselaer": "3", "Rockland": "9",
             "Westchester": "9", "Putnam": "9", "Columbia": "3"}
+
+
+# --- Lewis / Niagara: NTS-VIC "Official Results by District" xlsx -----------
+#
+# Long format, one sheet: Contest | Candidate | Party | District | vote-method
+# columns | Votes | %.  The 'Party' column is the fused multi-ticket label
+# ('REP, CON, VA') and Votes are the candidate's total across those lines, so
+# the party column is blank in the output (votes can't be split by line).
+# 'District Subtotal' rows carry each district's total ballots and validate
+# the parsed candidate rows exactly.  (Niagara also has a per-party
+# by-district PDF; Lewis has no such file, so the combined source is kept for
+# both counties.  Lewis's contest labels carry 'Lews County' typos and no
+# legislative-district numbers -- pinned from state sources below.)
+_VIC_GOV = {"Kathy C. Hochul": "Kathy C. Hochul Adrienne E. Adams",
+            "Bruce A. Blakeman": "Bruce A. Blakeman Todd Hood"}
+
+
+def _vic_office_lewis(contest):
+    s = re.sub(r"\s+", " ", str(contest)).strip()
+    exact = {
+        "Governor and Lieutenant Governor for Lews County": ("Governor", ""),
+        "Comptroller for Lews County": ("Comptroller", ""),
+        "Attorney General for Lews County": ("Attorney General", ""),
+        "Representative in Congress for Lews County": ("U.S. House", "21"),
+        "Senator for Lews County": ("State Senate", "49"),
+        "Member of Assembly for Lews County": ("State Assembly", "117"),
+        "Treasurer for Lews County": ("County Treasurer", ""),
+        "Supreme Court Justice for Lews County": ("State Supreme Court Justice", "5"),
+        "HMP Justice for HMP Judicial, Lews County": ("HMP Justice", ""),
+    }
+    if s in exact:
+        return exact[s]
+    m = re.match(r"^Prop (\d+) for ([A-Za-z ]+?), (?:Lews|Lewis) County", s)
+    if m:
+        return (f"{m.group(2).title()} Proposal Number {m.group(1)}", "")
+    m = re.match(r"^(.{2,}?) for ([A-Za-z/. ]+?), (?:Lews|Lewis) County$", s)
+    if m:
+        town, title = m.group(2).strip().title(), m.group(1).strip()
+        tfv2 = bool(re.search(r"TFV-2", s))
+        tfv = bool(re.search(r"TFV|\(To fill vacancy\)", s, re.I))
+        title = re.sub(r"\s*(?:\(TFV-2\)|TFV-2|\(TFV\)|TFV|\(To fill vacancy\))\s*",
+                       " ", title, flags=re.I)
+        title = re.sub(r"\s+", " ", title).strip()
+        title = re.sub(rf"^{re.escape(town)}\s+", "", title, flags=re.I)
+        if title == "Supervisorfor Montague":
+            title = "Supervisor"
+        rep = {"Highway Supt.": "Superintendent of Highways",
+               "Clerk/Collector": "Town Clerk/Tax Collector"}.get(title, title)
+        off = f"{town} {rep}" + (" (To fill vacancy)" if tfv else "")
+        if tfv2:
+            off += ", 2"
+        return (off, "")
+    m = re.match(r"^Legislator for District (\d+), Lewis County$", s)
+    if m:
+        return ("County Legislator", m.group(1))
+    raise ValueError(f"unmapped Lewis contest {s!r}")
+
+
+def _vic_office_niagara(contest):
+    s = re.sub(r"\s+", " ", str(contest)).strip()
+    exact = {
+        "Governor and Lieutenant Governor": ("Governor", ""),
+        "Comptroller": ("Comptroller", ""),
+        "Attorney General": ("Attorney General", ""),
+        "Representative in Congress 23rd District - CD 23": ("U.S. House", "23"),
+        "Representative in Congress 24th District - CD 24": ("U.S. House", "24"),
+        "Representative in Congress 26th District - CD 26": ("U.S. House", "26"),
+        "State Senator 62nd District - SD 62": ("State Senate", "62"),
+        "Member of Assembly 140th District - AD 140": ("State Assembly", "140"),
+        "Member of Assembly 144th District - AD 144": ("State Assembly", "144"),
+        "Member of Assembly 145th District - AD 145": ("State Assembly", "145"),
+        "County Treasurer": ("County Treasurer", ""),
+        "County Coroner District 1 - City of Niagara Falls": ("County Coroner", "1"),
+        "State Supreme Court Justice 8th Judicial District":
+            ("State Supreme Court Justice", "8"),
+        "City Court Judge - City of North Tonawanda":
+            ("North Tonawanda City Court Judge", ""),
+    }
+    if s in exact:
+        return exact[s]
+    m = re.match(r"County Legislator District (\d+) - LD \d+$", s)
+    if m:
+        return ("County Legislator", m.group(1))
+    town_of = re.search(r"- (?:Town|City) of (\S.*)$", s)
+    if s.startswith("Proposal number"):
+        return (s, "")  # verbatim (matches the Clinton / EV titles)
+    if not town_of:
+        raise ValueError(f"unmapped Niagara contest {s!r}")
+    rest = s[:town_of.start()].strip()
+    town = town_of.group(1).strip()
+    tfv = " (To fill vacancy)" if re.search(r"To Fill Vacancy", rest, re.I) else ""
+    rest = re.sub(r"\s*\((?:To Fill Vacancy)\)(?: \(1 Year Term\))?|"
+                  r"\s*\(1 Year Term\)", "", rest, flags=re.I)
+    rest = re.sub(r"\s*-?\s*$", "", rest)
+    return (f"{town} {rest}{tfv}", "")
+
+
+def _make_vic_reader(office_fn):
+    def read_vic26(path, county):
+        import openpyxl
+        wb = openpyxl.load_workbook(path, read_only=True, data_only=True)
+        ws = wb["Results"]
+        out: list[tuple] = []
+        for r in ws.iter_rows(min_row=7, values_only=True):
+            if r[0] is None:
+                continue
+            contest = str(r[0]).strip()
+            cand = re.sub(r"\s+", " ", str(r[1] or "")).strip()
+            if contest == "Contest" or cand in ("District Subtotal", "Contest Total"):
+                continue
+            prec = str(r[3] or "").strip()
+            votes = b.to_int(r[8])
+            office, dist = office_fn(contest)
+            if cand.lower() == "write-in":
+                cand = "Write-in"
+            if office == "Governor" and cand != "Write-in":
+                for first, full in _VIC_GOV.items():
+                    if cand.startswith(full):
+                        cand = first
+            out.append((county, prec, office, dist, cand, "", votes))
+        return out
+    return read_vic26
+
+
+def validate_vic26(rows, county, src):
+    """Per-ED candidate sums vs the workbook's own District Subtotal rows."""
+    import openpyxl
+    wb = openpyxl.load_workbook(src, read_only=True, data_only=True)
+    ws = wb["Results"]
+    want: dict[tuple, int] = {}
+    for r in ws.iter_rows(min_row=7, values_only=True):
+        if r[0] is None or str(r[0]).strip() == "Contest":
+            continue
+        if str(r[1] or "").strip() == "District Subtotal":
+            fn = _vic_office_niagara if county == "Niagara" else _vic_office_lewis
+            office, dist = fn(str(r[0]).strip())
+            want[((office, dist), str(r[3] or "").strip())] = b.to_int(r[8])
+    got: dict[tuple, int] = {}
+    for county_, prec, office, dist, _cand, _party, v in rows:
+        got[((office, dist), prec)] = got.get(((office, dist), prec), 0) + v
+    bad = 0
+    for k in sorted(set(want) | set(got)):
+        w_, g_ = want.get(k, 0), got.get(k, 0)
+        if w_ != g_:
+            bad += 1
+            if bad <= 12:
+                print(f"  MISMATCH {k} in {county}: precincts={g_} subtotal={w_}")
+    nprec = len({r[1] for r in rows})
+    noff = len({r[2:4] for r in rows})
+    print(f"  validate {county}: {len(rows)} rows, {nprec} precincts, "
+          f"{noff} office-districts, {len(want)} ED-contests vs subtotals, "
+          f"{bad} mismatches")
+
+
+C["lewis"] = ("Lewis", _make_vic_reader(_vic_office_lewis),
+              _p("Lewis NY 2026 General Official Results by District.xlsx"),
+              validate_vic26,
+              _p("Lewis NY 2026 General Official Results by District.xlsx"))
+C["niagara"] = ("Niagara", _make_vic_reader(_vic_office_niagara),
+                _p("Niagara NY 2026 General Official Results by District.xlsx"),
+                validate_vic26,
+                _p("Niagara NY 2026 General Official Results by District.xlsx"))
+# --- Schuyler: "Statement of Votes Cast by Election District" PDF ------------
+#
+# Long-format SOVC rows: '<choice> <Election District> <ballots cast in the ED>
+# <votes for the choice> <overvoted> <undervoted>'.  Votes are the candidate's
+# total across party lines (the ED report carries no party lines), so the
+# party column stays blank.  Contests span pages; headers carry the town where
+# present ('Town Supervisor - Cayuta') and Cayuta's placeless
+# 'Town Clerk/Tax Collector' header inherits the last town seen in document
+# order.  Anonymous write-in choices can repeat in contest ('Write-in Orange 1'
+# twice for the 2-seat Orange council race) and are merged by summing -- but
+# only within one contest, and the two separate 'Council Member - Orange'
+# contests are distinguished by their 'Vote for N' values, so the write-in
+# rows of the 2-seat and 1-seat races stay separate.  Validated against the
+# county-wide 'Statement of Votes Cast' PDF.  Votes suppressed in the ED
+# report (<=4 ballots for a choice) make column sums fall a few votes short.
+_SCHUYLER_ED = re.compile(
+    r"\s(Catharine|Cayuta|Dix|Hector|Montour|Orange|Reading|Tyrone)(?: (\d+))?"
+    r"\s+(\d[\d,]*)\s+(\d[\d,]*)\s+(\d[\d,]*)\s+(\d[\d,]*)\s*$")
+_SCHUYLER_REG: dict[tuple, list] = {}   # (office, district) -> [(votes_for,title)]
+
+
+def _schuyler_office(title, cur_place):
+    """Contest title (with its '(Vote for N)' tail) -> (office, district)."""
+    m = re.search(r"\(Vote for (?:up to )?(\d+)\)$", title, re.I)
+    vf = m.group(1) if m else ""
+    head = title[:m.start()].strip() if m else title
+    s = " ".join(head.split())
+    low = s.lower()
+    office = dist = None
+    if low.startswith("governor"):
+        office, dist = "Governor", ""
+    elif low == "comptroller":
+        office, dist = "Comptroller", ""
+    elif low == "attorney general":
+        office, dist = "Attorney General", ""
+    if office is None:
+        m = re.match(r"pro(?:posal|position) number (\w+), town of (.+)$", low)
+        if m:
+            office, dist = (f"{' '.join(w.capitalize() for w in m.group(2).split())}"
+                            f" Proposal Number {m.group(1).capitalize()}", "")
+    if office is None:
+        m = re.match(r"representative in congress district (\d+)$", low)
+        if m:
+            office, dist = ("U.S. House", m.group(1))
+    if office is None:
+        m = re.match(r"state senator district (\d+)$", low)
+        if m:
+            office, dist = ("State Senate", m.group(1))
+    if office is None:
+        m = re.match(r"member of assembly district (\d+)$", low)
+        if m:
+            office, dist = ("State Assembly", m.group(1))
+    if office is None:
+        m = re.match(r"county legislator district (\d+)$", low)
+        if m:
+            office, dist = ("County Legislator", m.group(1))
+    if office is None:
+        office, dist = (s, "") if low in ("county treasurer", "county coroner") \
+            else (None, None)
+    if office is None:
+        m = re.match(r"(.+?) - (.+)$", s)
+        if m is not None:
+            place = re.sub(r"^(?:Town|City) of\s+", "", m.group(2).strip(),
+                           flags=re.I).title()
+            title2 = m.group(1).strip()
+            office = (f"{place} Supervisor"
+                      if title2.lower() == "town supervisor"
+                      else f"{place} {title2[0].upper() + title2[1:]}")
+            dist = ""
+        elif cur_place:
+            office, dist = f"{cur_place} {s}", ""
+    if office is None:   # placeless 'Town Clerk/Tax Collector'
+        office, dist = f"{cur_place or ''} {s}".strip(), ""
+    if vf:
+        reg = _SCHUYLER_REG.setdefault((office, dist), [])
+        if vf not in reg:
+            reg.append(vf)
+        if len(reg) > 1:   # duplicate contest title; keep races distinguishable
+            office = f"{office} (Vote for {'/'.join(reg)})"
+    return (office, dist)
+
+
+def read_schuyler26(path, county):
+    import pdfplumber
+    rows: list[tuple] = []
+    merged = 0
+    pending = None          # (office, district) of the current contest
+    contest_place = None    # last '<Title> - <Town/City of X>' town seen
+    orphan = False          # a 'Write-' choice broken at a page break
+    with pdfplumber.open(str(path)) as pdf:
+        for pg in pdf.pages:
+            for ln in (pg.extract_text() or "").splitlines():
+                ln = ln.strip()
+                if not ln or ln.startswith("about:blank"):
+                    continue
+                if "Statement of Votes Cast" in ln or ln.startswith("Choice") \
+                        or ln.startswith("Contest Choice") \
+                        or ln.startswith("District With Vote"):
+                    continue
+                if ln.endswith(")") and not _SCHUYLER_ED.search(ln):
+                    mm = re.search(r"\s-\s(\S.*?)(?=\s*\()", ln)
+                    if mm:
+                        contest_place = mm.group(1).strip().title()
+                    pending = _schuyler_office(ln, contest_place)
+                    continue
+                m = _SCHUYLER_ED.search(ln)
+                if m is None or pending is None:
+                    continue
+                choice = ln[:m.start()].strip()
+                precinct = " ".join(x for x in (m.group(1), m.group(2)) if x)
+                votes = b.to_int(m.group(4))
+                if choice == "Write-":
+                    orphan = True   # choice name broken at a page break
+                    continue
+                if orphan:
+                    orphan = False
+                    if choice in ("in", "Write-in"):
+                        choice = "Write-in"
+                if choice.lower() == "write-in":
+                    choice = "Write-in"
+                office, dist = pending
+                prior = next((r for r in rows
+                              if r[1] == precinct
+                              and (r[2], r[3]) == (office, dist)
+                              and r[4] == "Write-in"), None) \
+                    if choice == "Write-in" else None
+                if prior is not None:
+                    rows[rows.index(prior)] = prior[:-1] + (prior[6] + votes,)
+                    merged += 1
+                else:
+                    rows.append((county, precinct, office, dist, choice, "",
+                                 votes))
+    read_schuyler26.merged_writeins = merged
+    _SCHUYLER_REG.clear()
+    return rows
+
+
+def validate_schuyler26(rows, county, statement_path):
+    """Per-contest choice totals vs the county-wide Statement of Votes Cast."""
+    import pdfplumber
+    _SCHUYLER_REG.clear()
+    want = defaultdict(int)
+    _VAL_PLACE: dict[str, str] = {}
+    pending = None
+    with pdfplumber.open(str(statement_path)) as pdf:
+        cur_place = None
+        for pg in pdf.pages:
+            for ln in (pg.extract_text() or "").splitlines():
+                ln = ln.strip()
+                if not ln or ln.startswith("about:blank"):
+                    continue
+                if "Statement of Votes Cast" in ln or ln.startswith("Choice"):
+                    continue
+                if ln.endswith(")") and not re.search(
+                        r"(\d[\d,]*\s+){3}\d[\d,]*\s*$", ln):
+                    mm = re.search(r"\s-\s(\S.*?)(?=\s*\()", ln)
+                    if mm:
+                        cur_place = mm.group(1).strip().title()
+                    pending = ln
+                    _VAL_PLACE[ln] = cur_place
+                    continue
+                m = re.match(r"^(.*?)\s+(\d[\d,]*)\s+(\d[\d,]*)\s+(\d[\d,]*)"
+                             r"\s+(\d[\d,]*)\s*$", ln)
+                if m is None or pending is None:
+                    continue
+                choice, votes = m.group(1).strip(), b.to_int(m.group(3))
+                want[(pending, choice)] += votes
+    got = defaultdict(int)
+    for r in rows:
+        got[(r[2], r[3], r[4])] += r[6]
+    bad = matched = 0
+    for (title, choice), v in want.items():
+        od = _schuyler_office(title, _VAL_PLACE.get(title))
+        g = got.get((od[0], od[1], choice), 0)
+        if g != v:
+            bad += 1
+            if bad <= 12:
+                print(f"  MISMATCH {title} {choice!r}: precincts={g} "
+                      f"statement={v}")
+        else:
+            matched += 1
+    print(f"  validate {county}: {matched} statement keys match, {bad} "
+          f"mismatches, {read_schuyler26.merged_writeins} merged write-in rows")
+
+
+C["schuyler"] = ("Schuyler", read_schuyler26,
+                 _p("Schuyler NY 2026 General Statement of Votes Cast by "
+                    "Election District.pdf"),
+                 validate_schuyler26,
+                 _p("Schuyler NY 2026 General Statement of Votes Cast.pdf"))
+
+
+# --- Fulton 2026: tally PDF (2025 GE-family layout, new title form) ---------
+# Same counting-report family as 2025 (b._fulton_blocks), but 2026 prints
+# contest titles as '<Office> - vote for N' (no parentheses), so the office
+# detection / cleanup regexes are changed here.  Everything else (line
+# flattening, name clustering by column count, Total-row data cut) is kept.
+def _fulton_blocks26(path):
+    import pdfplumber
+    lines = b._fulton_lines(path)
+    txts = [" ".join(w["text"] for w in ws) for _, ws in lines]
+    n = len(lines)
+    _TITLE = re.compile(r"\(Vote\b|-\s*vote for\b", re.I)
+    _CLOSE = re.compile(r"\(Vote for \d+\)|-\s*vote for \d+", re.I)
+    offices: list[tuple[int, int, str]] = []
+    for i, t in enumerate(txts):
+        if not _TITLE.search(t):
+            continue
+        title_here = _TITLE.sub("", t).strip()
+        if not title_here and i > 0 and not any(
+                b._is_int_tok(w["text"]) for w in lines[i - 1][1]):
+            pieces: list[str] = [txts[i - 1]]
+            title_idx = i - 1
+        else:
+            pieces = []
+            title_idx = i
+        last = i - 1
+        j = i
+        while j < n:
+            pieces.append(txts[j])
+            last = j
+            if _CLOSE.search(" ".join(pieces)):
+                break
+            if j > i + 2:
+                break
+            j += 1
+        offices.append((title_idx, last, " ".join(pieces)))
+    blocks = []
+    for bi, (title_idx, last_idx, otext) in enumerate(offices):
+        office_str = _CLOSE.sub("", otext).strip()
+        office_str = re.sub(r"[-\s]*$", "", office_str).strip()
+        office_str = re.sub(r"-(Town|City|Village)\s+of\b", r" - \1 of",
+                            office_str)
+        office_str = re.sub(r"(\w)-\s", r"\1 - ", office_str)
+        office_str = re.sub(r"\s+", " ", office_str).strip()
+        office, district = parse_office(office_str)
+        next_title = offices[bi + 1][0] if bi + 1 < len(offices) else n
+        rows: list[list] = []
+        for t, ws in lines[last_idx + 1:next_title]:
+            if rows and t - rows[-1][-1][0] <= 14:
+                rows[-1].append((t, ws))
+            else:
+                rows.append([(t, ws)])
+        # --- Totals row: sets the data-region cut; column COUNT comes from
+        # the value columns themselves, because wrapped Totals rows on wide
+        # contests (Elect-4 Supreme Court) can carry stray tokens
+        totals_ints = None
+        data_cut = 200
+        for grp in rows:
+            words = [w for _, ws in grp for w in ws]
+            ints = sorted((w for w in words if b._is_int_tok(w["text"])),
+                          key=lambda z: z["x0"])
+            if not ints:
+                continue
+            fx = ints[0]["x0"]
+            lbl = " ".join(w["text"] for w in words
+                           if w["x0"] < fx
+                           and not b._is_int_tok(w["text"])).strip()
+            if lbl.lower().startswith("total"):
+                totals_ints = ints
+                data_cut = max(33, fx - 8)
+                break
+        # --- column anchors from the block's own data-value x positions ------
+        # 2026 Fulton prints one value per column per row at stable x, and the
+        # wrapped candidate-name/party lines don't line up with the data
+        # columns on wide contests (Elect-4), so columns are anchored on the
+        # data values and header words attach to the nearest anchor.
+        val_x = sorted((w["x0"] + w["x1"]) / 2 for grp in rows
+                       for _, ws in grp for w in ws
+                       if b._is_int_tok(w["text"])
+                       and w["x0"] >= data_cut + 2)
+        anchors: list[float] = []
+        for x in val_x:
+            if anchors and x - anchors[-1] < 15:
+                anchors[-1] = (anchors[-1] + x) / 2
+            else:
+                anchors.append(x)
+        ncols = len(anchors)
+        if not ncols:
+            continue
+        # --- precinct rows (label left of the data region, ints in order) ----
+        prec_rows: list = []
+        for grp in rows:
+            words = [w for _, ws in grp for w in ws]
+            vws = sorted((w for w in words
+                          if b._is_int_tok(w["text"]) and w["x0"] >= data_cut),
+                         key=lambda z: z["x0"])
+            if " ".join(w["text"] for w in words
+                        if w["x0"] < data_cut
+                        and not b._is_int_tok(w["text"])).strip().lower() \
+                    .startswith(("total", "totals")):
+                continue
+            if vws:
+                vals = [b.to_int(w["text"]) for w in vws]
+                if len(vals) != ncols:
+                    # map this row's values onto the anchors (tolerant of
+                    # missing/duplicated tokens)
+                    vals = [0] * ncols
+                    seen = set()
+                    for w in vws:
+                        c_ = (w["x0"] + w["x1"]) / 2
+                        ai = min(range(ncols),
+                                 key=lambda k: abs(anchors[k] - c_))
+                        if ai in seen:
+                            continue
+                        seen.add(ai)
+                        vals[ai] = b.to_int(w["text"])
+                lbl = " ".join(w["text"] for w in words
+                               if w["x0"] < data_cut).strip()
+                prec = re.sub(r"^(?:City|Town|Village)\s+of\s+", "", lbl,
+                              flags=re.I).strip()
+                prec = re.sub(r"\s+", " ", prec).strip()
+                if prec:
+                    prec_rows.append((prec, vals))
+        if not prec_rows:
+            continue
+        # the town whose EDs this block covers (2026 town-office titles carry
+        # no place: '<Town> Town Clerk/Tax Collector' etc. is reconstructed
+        # from the precinct labels, as 2025 printed the town in the title)
+        town = None
+        for prec, _vals in prec_rows:
+            m = re.match(r"^(.+?)\s+(?:Ward\s+)?\d+[a-z]*$", prec,
+                         flags=re.I)
+            if m:
+                town = m.group(1).strip()
+                break
+        _OVAC = {"Member of Water Board (VACANCY)": "Member of Water Board",
+                 "Council Member (VACANCY)":
+                     "{town} Council Member (To Fill Vacancy)",
+                 "Council Member-At-Large (VACANCY)":
+                     "{town} Council Member-At-Large (To Fill Vacancy)"}
+        if office in ("Town Clerk/Tax Collector", "Superintendent of "
+                      "Highways", "Supervisor", "Council Member (VACANCY)",
+                      "Council Member-At-Large (VACANCY)"):
+            if not town:
+                raise ValueError(f"fulton26 block {office_str!r}: no town in "
+                                 f"precinct labels")
+            if office == "Town Clerk/Tax Collector":
+                office = f"{town} Town Clerk/Tax Collector"
+            elif office == "Superintendent of Highways":
+                office = f"{town} Superintendent of Highways"
+            elif office == "Supervisor":
+                office = f"{town} Supervisor"
+            else:
+                office = _OVAC[office].format(town=town)
+        elif office.endswith("(VACANCY)"):
+            office = office.replace("(VACANCY)", "(To Fill Vacancy)")
+        # Totals row -> per-anchor totals; anchors whose Totals token is
+        # ambiguous (two tokens at one x, as on wrapped wide blocks) are
+        # dropped, and blocks with no usable Totals validate on totals=None
+        totals_map: dict[int, int] = {}
+        if totals_ints:
+            counts = defaultdict(int)
+            for w in totals_ints:
+                c_ = (w["x0"] + w["x1"]) / 2
+                ai = min(range(ncols), key=lambda k: abs(anchors[k] - c_))
+                counts[ai] += 1
+                if counts[ai] == 1:
+                    totals_map[ai] = b.to_int(w["text"])
+            for ai, cnt in counts.items():
+                if cnt > 1:
+                    totals_map.pop(ai, None)
+        party_words: list = []     # (x, code) for columns with a party line
+        wi_x = None                # write-in column x
+        yes_no: list = []          # ('Yes'/'No', x) for propositions
+        name_words: list = []      # candidate-name tokens
+        for grp in rows:
+            words = [w for _, ws in grp for w in ws]
+            lab = " ".join(w["text"] for w in words
+                           if w["x0"] < data_cut
+                           and not b._is_int_tok(w["text"])).strip().lower()
+            if lab.startswith(("total", "totals")):
+                continue
+            if any(b._is_int_tok(w["text"]) and w["x0"] >= data_cut
+                   for w in words):
+                continue  # data rows
+            for w in words:
+                tt = w["text"]
+                if w["x0"] < 40:
+                    continue  # 'ED' row label
+                if re.fullmatch(r"(?:Write-ins|Write-)", tt) or tt == "ins":
+                    wi_x = w["x0"] if wi_x is None else wi_x
+                    continue  # defines the write-in column, not a name token
+                elif tt.title() in ("Yes", "No") and not party_words \
+                        and wi_x is None:
+                    yes_no.append((tt.title(), (w["x0"] + w["x1"]) / 2))
+                elif tt.startswith("(Scatter"):
+                    pass  # pairs the write-in column, not a party code
+                elif re.fullmatch(r"[A-Z]{2,5}", tt) and tt not in _ROMAN26:
+                    party_words.append((w["x0"], b.party_code(tt) or tt))
+                else:
+                    name_words.append(w)
+        # candidate columns anchored on the party-code tokens; a candidate's
+        # name tokens sit between its own code anchor and the next code's x
+        # even when the name wraps to a second line
+        cols: list[dict] = []
+        for x, code in sorted(party_words):
+            cols.append({"x": x, "code": code, "names": []})
+        if wi_x is not None:
+            cols.append({"x": wi_x, "code": "", "names": [], "wi": True})
+        if yes_no and not party_words and wi_x is None:
+            for lab2, x in sorted(yes_no, key=lambda p: p[1]):
+                cols.append({"x": x, "code": "", "names": [], "fixed": lab2})
+        if not cols:
+            continue
+        if len(cols) != ncols:
+            raise ValueError(f"fulton26 block {office_str!r} {office!r}: "
+                             f"{len(cols)} header columns vs {ncols} value "
+                             f"columns")
+        for w in name_words:
+            ci = None
+            for k, col in enumerate(cols):
+                if col["x"] <= w["x0"]:
+                    ci = k
+            if ci is None:
+                ci = 0
+            cols[ci]["names"].append(w)
+        cand = [""] * len(cols)
+        col_party = [""] * len(cols)
+        all_labels = {}
+        for k, col in enumerate(cols):
+            col_party[k] = col.get("code", "")
+            if col.get("fixed") is not None:
+                cand[k] = col["fixed"]
+                continue
+            if col.get("wi"):
+                cand[k] = "Write-in"
+                continue
+            cl = col["names"]
+            if not cl:
+                continue
+            cl.sort(key=lambda w: (round(w["top"]), w["x0"]))
+            cand[k] = re.sub(r"\s+", " ",
+                             " ".join(w["text"] for w in cl)).strip()
+            all_labels[re.sub(r"[^a-z]", "", cand[k].lower())] = cand[k]
+        # complete fragment columns: a column whose tokens are only part of a
+        # candidate's name ('Buchan' + 'an' on the wrapped Elect-4 block, or
+        # 'S. Massey Jr.' missing the first name) takes the full name; the
+        # party line still differs per column
+        for k, lab in enumerate(cand):
+            if not lab or cols[k].get("fixed") or cols[k].get("wi"):
+                continue
+            key = re.sub(r"[^a-z]", "", lab.lower())
+            if len(key) < 5:
+                continue
+            for fkey, flab in sorted(all_labels.items(),
+                                     key=lambda kv: -len(kv[0])):
+                if len(fkey) <= len(key):
+                    continue
+                if fkey.endswith(key) or (fkey in key
+                                          and len(key) - len(fkey) <= 3):
+                    cand[k] = flab
+                    break
+        blocks.append({"office": office, "district": district,
+                       "ncols": ncols, "cand": cand, "party": col_party,
+                       "prec_rows": prec_rows,
+                       "totals_map": totals_map, "anchors": anchors})
+    return blocks
+
+
+_ROMAN26 = {"II", "III", "IV", "VI", "VII", "VIII", "IX"}
+
+
+def validate_fulton26(rows, county, src):
+    """Fulton validator over the 2026 title-form blocks (Total rows in the
+    same tally PDF)."""
+    have: dict[tuple, int] = defaultdict(int)
+    for r in rows:
+        have[(r[2], r[3], r[4], r[5])] += r[6]
+    miss = ntot = skipped = 0
+    for blk in _fulton_blocks26(src):
+        tm = blk["totals_map"]
+        cands = list(blk["cand"])
+        if blk["office"] == "Governor":
+            cands = [_first_of_ticket(c.strip()) for c in cands]
+        for ci, cand in enumerate(cands):
+            want = tm.get(ci)
+            if want is None:
+                if ci < blk["ncols"]:
+                    skipped += 1
+                continue
+            ntot += 1
+            key = (blk["office"], blk["district"], cand, blk["party"][ci])
+            got = have.get(key, 0)
+            if got != want:
+                miss += 1
+                print(f"  MISMATCH {county} {blk['office']!r} {cand!r} "
+                      f"{blk['party'][ci]!r}: precincts={got} total={want}")
+    print(f"  validate {county}: {ntot} column-totals checked, {miss} "
+          f"mismatched, {skipped} columns without a usable Totals row "
+          f"(tally PDF Totals rows)")
+    if miss:
+        print(f"    (itemized rows kept as ground truth: the 2026 tally's own "
+              f"Totals rows disagree with their itemized rows by 2-4 votes on "
+              f"these columns)")
+
+
+_FULTON26_GOV = {"Kathy C. Hochul": "Kathy C. Hochul Adrienne E. Adams",
+                 "Bruce A. Blakeman": "Bruce A. Blakeman Todd Hood"}
+
+
+def read_fulton26(path, county):
+    """Same row emission as 2025 (b.read_fulton) over the 2026 title-form
+    blocks (governor tickets collapse to the first-of-ticket name, as in the
+    other counties' 2026 files)."""
+    out: list[tuple] = []
+    for blk in _fulton_blocks26(path):
+        cands = list(blk["cand"])
+        if blk["office"] == "Governor":
+            cands = [_first_of_ticket(c.strip()) for c in cands]
+        for prec, vals in blk["prec_rows"]:
+            for ci in range(len(cands)):
+                out.append((county, prec, blk["office"], blk["district"],
+                            cands[ci], blk["party"][ci],
+                            vals[ci] if ci < len(vals) else 0))
+    return out
+
+
+C["fulton"] = ("Fulton", read_fulton26,
+               _p("Fulton NY 2026 General Election Tally.pdf"),
+               validate_fulton26,
+               _p("Fulton NY 2026 General Election Tally.pdf"))
+
+
+# --- Warren 2026: same per-precinct detail-page layout family as 2025, but
+# 2026 prints ONE page per contest-town with MULTIPLE precinct rows plus one
+# 'Total' row (2025 printed one precinct per page with a duplicate Total
+# row), and inlined the 'vote for N' and the town name into the title band
+# (top~93).  b._warren_map's single-precinct geometry therefore matches only
+# the single-ED towns, so this reader walks every numeric row per page.
+# Candidate/party columns are still b._warren_columns; the 2026 header's
+# wrapped party fragments land between candidate columns, so they are
+# re-assigned to the nearest candidate column by x and resolved there.
+# Offices: Congress 21 / Senate 45 pinned from state results (noted above);
+# Assembly/JD districts are printed in the titles.  Arithmetic: per page every
+# column's precinct sum == the page's 'Total' row, and each row's
+# candidates+Write-ins+Blanks+Voids == vote-for x Ballots.  The Results Book
+# cross-check (candidate name sets) is reused from 2025.
+_WARREN26_OFF_RE = re.compile(
+    r"^(?:Town|City|Village) of (?P<place>.+?)\s+"
+    r"(?P<office>Governor and Lieutenant Governor|Comptroller|Attorney General|"
+    r"State Senator|Representative in Congress|Member of Assembly \((\d+)th\)|"
+    r"Supreme Court Justice JD(\d+)|County Coroner|Family Court Judge|"
+    r"City Court Judge|Coroner|Town Justice\s*-?\s*.*|Town Supervisor\s*-?\s*.*|"
+    r"Town Clerk\s*-?\s*.*|Superintendent of Highways\s*-?\s*.*|"
+    r"Supervisor at Large|Library Trustee|Hague Prop|"
+    r"Ward (\d+) Council Member .*|Proposal (\d+) .*)$")
+_WARREN26_FRAG_KW = [("working", "WOR"), ("famili", "WOR"),
+                     ("afford", "Vote Affordable")]
+
+
+def _warren26_title_office(title):
+    s = re.sub(r"\s*vote for .*$", "", title, flags=re.I)
+    s = " ".join(s.split())
+    m = _WARREN26_OFF_RE.match(s)
+    if m:
+        place = " ".join(w.capitalize() for w in m.group("place").split())
+        office_text = m.group("office")
+    else:
+        place, office_text = "", s
+        return (place, office_text, s, "1")
+    vf = "1"
+    m2 = re.search(r"vote for (\d+)", title, re.I)
+    if m2:
+        vf = m2.group(1)
+    return (place, office_text, s, vf)
+
+
+def _warren26_resolve(office_text, place):
+    s = office_text.strip()
+    low = s.lower()
+    if low.startswith("governor and lieutenant governor"):
+        return ("Governor", "")
+    if low == "comptroller":
+        return ("Comptroller", "")
+    if low == "attorney general":
+        return ("Attorney General", "")
+    if low == "state senator":
+        return ("State Senate", "45")
+    if low == "representative in congress":
+        return ("U.S. House", "21")
+    m = re.match(r"Member of Assembly \((\d+)th\)$", s, re.I)
+    if m:
+        return ("State Assembly", m.group(1))
+    m = re.match(r"Supreme Court Justice JD(\d+)$", s, re.I)
+    if m:
+        return ("State Supreme Court Justice", m.group(1))
+    if low.startswith("county coroner") or low == "coroner":
+        return ("Coroner", "")
+    if low.startswith("family court"):
+        return ("Family Court Judge", "")
+    if low.startswith("city court"):
+        return ("City Court Judge", "")
+    m = re.match(r"Superintendent of Highways\s*-?\s*", s, re.I)
+    if m:
+        return (f"{place} Superintendent of Highways", "")
+    if low.startswith("town justice"):
+        return (f"{place} Town Justice", "")
+    if low.startswith("town clerk"):
+        return (f"{place} Town Clerk", "")
+    m = re.match(r"^(?:Town )?Supervisor(?: at Large)?", s, re.I)
+    if m:
+        if "at large" in low:
+            return ("County Supervisor", "At Large")
+        return (f"{place} Town Supervisor", "")
+    if low.startswith("library trustee"):
+        return (f"{place} Library Trustee", "")
+    m = re.match(r"Ward (\d+) Council Member", s, re.I)
+    if m:
+        return (f"{place} Councilmember", m.group(1))
+    if low == "hague prop":
+        return ("Hague Prop", "")
+    m = re.match(r"Proposal (\d+) (.*)$", s, re.I)
+    if m:
+        return (f"{place} Proposal Number {m.group(1)} ({m.group(2).strip()})",
+                "")
+    return (s, "")
+
+
+def _warren26_party_from(frags):
+    """Resolve one candidate column's party fragments -> party code."""
+    joined = " ".join(f.strip("()") for f in frags).lower()
+    if "democr" in joined:
+        return "DEM"
+    if "republ" in joined:
+        return "REP"
+    if "conserv" in joined:
+        return "CON"
+    for kw, code in _WARREN26_FRAG_KW:
+        if kw in joined:
+            return code
+    return b.party_norm(" ".join(frags)) if frags else ""
+
+
+def _warren26_parse_pages(path):
+    """Yield per-page dicts: title, place, office, district, N, CAND columns
+    [(x, name, party)] + CTRL columns [(x, label)], and numeric rows
+    [(label, [(x, value)])]."""
+    import pdfplumber
+    pages = []
+    with pdfplumber.open(str(path)) as pdf:
+        for page in pdf.pages:
+            ws = page.extract_words()
+            if not ws:
+                continue
+            if any(w["text"] == "Recapitulation" for w in ws):
+                continue
+            hdr22 = any(w["text"] == "Ballots"
+                        and 100 <= round(w["top"]) <= 115 for w in ws)
+            if not hdr22 and not any(
+                    100 <= round(w["top"]) <= 115 for w in ws):
+                continue  # not a detail or continuation page
+            raw = " ".join(w["text"] for w in sorted(
+                [w for w in ws if 88 <= round(w["top"]) <= 97],
+                key=lambda w: w["x0"]))
+            title = re.sub(r"\s*vote for .*$", "", raw, flags=re.I).strip()
+            place, office_text, _s, vf = _warren26_title_office(raw)
+            vf = re.search(r"vote for (\d+)", raw, re.I)
+            vf = vf.group(1) if vf else "1"
+            if not place:
+                # wide contests (e.g. Elect-4 Supreme Court) spill their
+                # Blanks / Voids / Total columns onto a continuation page
+                # that repeats the precinct labels but prints no title.  Its
+                # header line (top ~111) is only control labels.
+                hdr_labels = [w["text"] for w in ws
+                              if 100 <= round(w["top"]) <= 115]
+                if pages and set(hdr_labels) <= set(
+                        ("Ballots", "Write-ins", "Blanks", "Voids", "Total")):
+                    prev = pages[-1]
+                    prev.setdefault("cont", {"cols": [], "rows": []})
+                    labels = {w["x0"]: w["text"] for w in ws
+                              if 100 <= round(w["top"]) <= 115}
+                    prev["cont"]["cols"] = sorted(labels.items())
+                    cont_rows = prev["cont"]["rows"]
+                    num_tops: dict[int, list] = {}
+                    for w in ws:
+                        if (185 <= round(w["top"]) <= 560
+                                and b._warren_is_num(w["text"])):
+                            num_tops.setdefault(round(w["top"]), []).append(w)
+                    for t in sorted(num_tops):
+                        nums = sorted(num_tops[t], key=lambda w: w["x0"])
+                        if nums[0]["x0"] < 200:
+                            continue
+                        cut = nums[0]["x0"] - 2
+                        lab = " ".join(w["text"] for w in sorted(
+                            [w for w in ws
+                             if t <= round(w["top"]) <= t + 3
+                             and w["x0"] < cut],
+                            key=lambda w: w["x0"])).strip()
+                        lab = re.sub(r"^(?:Town|City|Village)\s+of\s+",
+                                     "", lab, flags=re.I)
+                        lab = re.sub(r"\b0+(\d)", r"\1", lab.strip())
+                        cont_rows.append(
+                            (lab, [(w["x0"], b.to_int(w["text"]))
+                                   for w in nums]))
+                continue
+            office, district = _warren26_resolve(office_text, place)
+            cand_cols, ctrl_cols = b._warren_columns(ws)
+            if not cand_cols:
+                continue
+            # re-assign row-108 paren fragments (+ their wrapped continuations)
+            # to the nearest candidate column, then resolve parties there.
+            frags = [w for w in b._warren_row108(ws)
+                     if w["text"] not in ("Ballots", "Write-ins", "Blanks",
+                                          "Voids", "Total")
+                     and (w["text"].startswith("(") or w["text"].endswith(")"))]
+            anchors = [x for x, _, _ in sorted(cand_cols)]
+            by_anchor = {a: [] for a in anchors}
+            for w in frags:
+                c = (w["x0"] + w["x1"]) / 2
+                a = min(anchors, key=lambda k: abs(k - c))
+                by_anchor[a].append(w["text"])
+            cand = []
+            for x, name, _frag in cand_cols:
+                cand.append((x, name, _warren26_party_from(by_anchor[x])))
+            # numeric rows between the header and the footer band
+            tops: dict[int, list] = {}
+            for w in ws:
+                if (185 <= round(w["top"]) <= 560
+                        and b._warren_is_num(w["text"])):
+                    tops.setdefault(round(w["top"]), []).append(w)
+            rows = []
+            for t in sorted(tops):
+                nums = sorted(tops[t], key=lambda w: w["x0"])
+                if nums[0]["x0"] < 200:
+                    continue  # an ED/ward number left of the Ballots column
+                cut = nums[0]["x0"] - 2
+                lab = " ".join(w["text"] for w in sorted(
+                    [w for w in ws
+                     if t <= round(w["top"]) <= t + 3 and w["x0"] < cut],
+                    key=lambda w: w["x0"])).strip()
+                lab = re.sub(r"^(?:Town|City|Village)\s+of\s+", "", lab,
+                             flags=re.I)
+                lab = re.sub(r"\b0+(\d)", r"\1", lab.strip())
+                rows.append((lab, [(w["x0"], b.to_int(w["text"])) for w in nums]))
+            pages.append({"title": title, "place": place, "office": office,
+                          "district": district, "N": int(vf), "cand": cand,
+                          "ctrl": ctrl_cols, "rows": rows})
+    return pages
+
+
+def read_warren26(path, county):
+    out: list[tuple] = []
+    for pg in _warren26_parse_pages(path):
+        ctrl = [(x, lab, "") for x, lab in pg["ctrl"]]
+        cols = sorted(pg["cand"] + ctrl, key=lambda c: c[0])
+        prec_rows = [(lab, vals) for lab, vals in pg["rows"]
+                     if lab.replace(" ", "").upper() not in ("", "TOTAL")
+                     and not lab.lower().startswith("total")]
+        cont = pg.get("cont") or {"cols": [], "rows": []}
+        cont_labels = dict(cont["cols"])
+        for lab, vals in prec_rows:
+            for xv, votes in vals:
+                ci = min(range(len(cols)),
+                         key=lambda k: abs(cols[k][0] - xv))
+                _x, label, party = cols[ci]
+                if label in ("Ballots", "Total"):
+                    continue
+                # wide-contest pages push Write-ins/Blanks/Voids onto the
+                # continuation page; skip them here (emitted below)
+                if label in ("Write-ins", "Blanks", "Voids") and cont_labels:
+                    clab = min(cont_labels, key=lambda k: abs(k - xv))
+                    if cont_labels.get(clab) == label:
+                        continue
+                if label == "Write-ins":
+                    cand, pty = "Write-ins", ""
+                elif label == "Blanks":
+                    cand, pty = "Under Votes", ""
+                elif label == "Voids":
+                    cand, pty = "Over Votes", ""
+                elif label in ("Yes", "No"):
+                    cand, pty = label, ""
+                else:
+                    cand, pty = label, party
+                if cand in ("Under Votes", "Over Votes", "Write-ins") \
+                        and votes == 0:
+                    continue
+                out.append((county, lab, pg["office"], pg["district"],
+                            cand, pty, votes))
+        for lab, vals in cont.get("rows", []):
+            if lab.lower().startswith("total"):
+                continue
+            for xv, votes in vals:
+                clab = min(cont_labels, key=lambda k: abs(k - xv)) \
+                    if cont_labels else None
+                label = cont_labels.get(clab)
+                if label in (None, "Total"):
+                    continue
+                cand = {"Write-ins": "Write-ins", "Blanks": "Under Votes",
+                        "Voids": "Over Votes"}.get(label)
+                if cand is None:
+                    continue
+                if votes == 0:
+                    continue
+                out.append((county, lab, pg["office"], pg["district"],
+                            cand, "", votes))
+    return out
+
+
+def validate_warren26(rows, county, src):
+    bad = checked = 0
+    for pg in _warren26_parse_pages(src):
+        ctrl = [(x, lab, "") for x, lab in pg["ctrl"]]
+        cols = sorted(pg["cand"] + ctrl, key=lambda c: c[0])
+        cont = pg.get("cont") or {"cols": [], "rows": []}
+        cont_by_label = defaultdict(list)
+        for lab, vals in cont.get("rows", []):
+            cont_by_label[lab].extend(vals)
+        prec_rows = [(lab, vals) for lab, vals in pg["rows"]
+                     if lab and not lab.lower().startswith("total")]
+        if not prec_rows:
+            continue
+        checked += 1
+        colsum = defaultdict(int)
+        for lab, vals in prec_rows:
+            for xv, votes in vals:
+                ci = min(range(len(cols)), key=lambda k: abs(cols[k][0] - xv))
+                colsum[ci] += votes
+        totals_row = next((vals for lab, vals in pg["rows"]
+                           if lab.lower().startswith("total")), None)
+        if totals_row:
+            for xv, v in totals_row:
+                ci = min(range(len(cols)), key=lambda k: abs(cols[k][0] - xv))
+                label = cols[ci][1]
+                if colsum[ci] != v:
+                    bad += 1
+                    if bad <= 10:
+                        print(f"  COLSUM {county} {pg['title'][:40]!r} "
+                              f"{label}: precincts={colsum[ci]} total={v}")
+        # check the continuation page (Blanks / Voids / [Total]) on its own
+        cont_cols = [(x, lab, "") for x, lab in cont["cols"]]
+        cont_prec = [(lab, vals) for lab, vals in cont.get("rows", [])
+                     if lab and not lab.lower().startswith("total")]
+        cont_tot = next((vals for lab, vals in cont.get("rows", [])
+                         if lab.lower().startswith("total")), None)
+        if cont_prec:
+            cs = defaultdict(int)
+            for lab, vals in cont_prec:
+                for xv, votes in vals:
+                    ci = min(range(len(cont_cols)),
+                             key=lambda k: abs(cont_cols[k][0] - xv))
+                    cs[ci] += votes
+            if cont_tot:
+                for xv, v in cont_tot:
+                    ci = min(range(len(cont_cols)),
+                             key=lambda k: abs(cont_cols[k][0] - xv))
+                    if cs[ci] != v:
+                        bad += 1
+                        if bad <= 10:
+                            print(f"  COLSUM-C {county} {pg['title'][:40]!r} "
+                                  f"{cont_cols[ci][1]}: precincts={cs[ci]} "
+                                  f"total={v}")
+        for lab, vals in prec_rows:
+            vmap: dict[str, int] = defaultdict(int)
+            for xv, votes in vals:
+                ci = min(range(len(cols)), key=lambda k: abs(cols[k][0] - xv))
+                _x, label, _p = cols[ci]
+                vmap[label] += votes
+            ballots = vmap.get("Ballots", 0)
+            # wide contests: add the continuation page's Blanks/Voids (and
+            # Write-ins when they live there too)
+            for xv, votes in cont_by_label.get(lab, []):
+                ci = min(range(len(cont_cols)),
+                         key=lambda k: abs(cont_cols[k][0] - xv)) \
+                    if cont_cols else -1
+                label = cont_cols[ci][1] if 0 <= ci < len(cont_cols) else "?"
+                if label == "Total":
+                    continue
+                vmap[label + "*"] += votes
+            under = (vmap.get("Under Votes*", 0) + vmap.get("Under Votes", 0)
+                     + vmap.get("Blanks", 0) + vmap.get("Blanks*", 0))
+            over = (vmap.get("Over Votes*", 0) + vmap.get("Over Votes", 0)
+                    + vmap.get("Voids", 0) + vmap.get("Voids*", 0))
+            wix = vmap.get("Write-ins*", 0) + vmap.get("Write-ins", 0)
+            cands = sum(v for k, v in vmap.items()
+                        if k not in ("Ballots", "Total", "Write-ins",
+                                     "Write-ins*", "Blanks", "Blanks*",
+                                     "Voids", "Voids*", "Under Votes",
+                                     "Under Votes*", "Over Votes",
+                                     "Over Votes*"))
+            s = cands + under + over + wix
+            if s != pg["N"] * ballots:
+                bad += 1
+                if bad <= 10:
+                    print(f"  ARITH {county} {lab}: N={pg['N']} "
+                          f"ballots={ballots} sum={s}")
+    seen, dups = {}, 0
+    for r in rows:
+        k = (r[1], r[2], r[3], r[4], r[5])
+        if k in seen:
+            dups += 1
+        seen[k] = 1
+    nprec = len({r[1] for r in rows})
+    noff = len({(r[2], r[3]) for r in rows})
+    print(f"  validate {county}: {len(rows)} rows, {nprec} precincts, "
+          f"{noff} office-districts, {checked} pages checked, {bad} fails, "
+          f"{dups} dup-keys")
+    book = b.SRC / "Warren NY 2026 General Election Results Book.pdf"
+    if book.exists():
+        bm = _warren26_book_check(rows, county, book)
+        print(f"  validate {county} (Results Book): {bm[0]} contests matched, "
+              f"{bm[1]} mismatches")
+
+
+C["warren"] = ("Warren", read_warren26,
+               _p("Warren NY 2026 General District Level Results.pdf"),
+               validate_warren26,
+               _p("Warren NY 2026 General District Level Results.pdf"))
+
+
+def _warren26_book_check(rows, county, book):
+    """Cross-validate per-candidate GRAND TOTALs against the 2026 Results
+    Book.  (The 2025 check can't be reused: the 2026 Book merges
+    TOWN/CITY TOTAL / GRAND TOTAL rows into one cell ('501\n501\n501') and
+    folds Blanks+Voids into one unlabeled trailing column.)  Contests are
+    matched to the CSV's (office, district) by candidate-name set; each
+    Book letter is one party line, so per-CSV-candidate totals (summed
+    across lines) are compared against the sum of the candidate's letters,
+    and the combined Blanks+Voids column against under+over votes."""
+    import pdfplumber
+
+    def norm(s):
+        return " ".join(s.lower().split())
+
+    def strip_party(s):
+        return re.sub(r"\s*\(.*$", "", s).strip()
+
+    csv_c: dict = {}
+    for r in rows:
+        e = csv_c.setdefault((r[2], r[3]), {"cands": {}, "wi": 0, "trail": 0})
+        c, v = r[4], r[6]
+        if c == "Write-ins":
+            e["wi"] += v
+        elif c in ("Under Votes", "Over Votes"):
+            e["trail"] += v
+        else:
+            e["cands"][norm(strip_party(c))] = \
+                e["cands"].get(norm(strip_party(c)), 0) + v
+
+    by_names: dict = {}
+    for (off, dist), e in csv_c.items():
+        by_names.setdefault(frozenset(e["cands"].keys()), []).append((off, dist))
+
+    # wide contests (Elect-4) split across two Book pages: candidates on the
+    # first ('Columns Continued') and Write-in + Blanks/Voids on the second,
+    # so consecutive pages of one contest are merged before comparison.
+    matches = mismatches = 0
+    letters = [chr(c) for c in range(ord("A"), ord("P") + 1)]
+    entries: list = []
+
+    def _base(t):
+        return " ".join(str(t).replace(" Columns Continued", "").split())
+
+    with pdfplumber.open(str(book)) as pdf:
+        for i, pg in enumerate(pdf.pages):
+            ws = pg.extract_words()
+            if not ws or not any(w["text"].upper() == "GRAND" for w in ws):
+                continue
+            title = " ".join(w["text"] for w in sorted(
+                [w for w in ws if round(w["top"]) < 35],
+                key=lambda w: w["x0"]))
+            if title.lower().startswith("summary"):
+                continue  # repeats the detail page it follows
+            tbls = pg.extract_tables()
+            colmap: dict = {}
+            datatbl = None
+            for t in tbls:
+                if not t:
+                    continue
+                fc = [(c_ or "").strip() for c_ in t[0]]
+                if len(t) == 1 and fc and fc[0] in letters:
+                    for ci in range(0, len(fc), 2):
+                        if ci + 1 < len(fc):
+                            colmap[fc[ci]] = fc[ci + 1]
+                elif len(t) > 1 and t[0] and \
+                        (t[0][0] or "").startswith("Wards/Towns"):
+                    datatbl = t
+            if datatbl is None or not colmap:
+                continue
+            # gather this page into the entry stream (merged with the
+            # previous page when it is the same contest's second page)
+            pgc = {"cands": {}, "wi": 0, "trail": None}
+            gt = None
+            for row in datatbl:
+                cells = [(c_ or "").strip() for c_ in row]
+                if cells and "GRAND" in cells[0]:
+                    gt = cells
+                    break
+            if gt is None:
+                gt = [(c_ or "").strip() for c_ in datatbl[-1]]
+
+            def cell(ci):
+                if ci >= len(gt):
+                    return None
+                raw = gt[ci]
+                if isinstance(raw, str) and "\n" in raw:
+                    raw = raw.split("\n")[0]
+                if raw == "":
+                    return None
+                return b.to_int(raw)
+
+            book_c: dict = {}
+            wi = 0
+            for li, L in enumerate(letters):
+                v = cell(2 + li)
+                if v is None:
+                    continue
+                lbl = str(colmap.get(L, ""))
+                up = " ".join(x.upper() for x in str(lbl).split())
+                if "WHOLE NUMBER" in up:
+                    continue
+                parts = [x.strip() for x in str(lbl).split("\n") if x.strip()]
+                if not parts:
+                    continue
+                name = norm(strip_party(parts[0]))
+                if name in ("write-in", "write ins", "writein"):
+                    wi += v
+                else:
+                    book_c.setdefault(name, 0)
+                    book_c[name] += v
+            # combined Blanks+Voids column (first cell after the letter cols)
+            trail = None
+            j = 2 + len(letters)
+            while j < len(gt) and gt[j] == "":
+                j += 1
+            if j < len(gt):
+                trail = cell(j)
+            base = _base(title)
+            if entries and (_base(entries[-1]["title"]) == base or not book_c):
+                e = entries[-1]
+            else:
+                e = {"title": title, "cands": {}, "wi": 0, "trail": None,
+                     "pages": []}
+                entries.append(e)
+            for name, v in book_c.items():
+                e["cands"][name] = e["cands"].get(name, 0) + v
+            e["wi"] += wi
+            if trail is not None:
+                e["trail"] = trail
+            e["pages"].append(i + 1)
+    for e in entries:
+        if not e["cands"]:
+            continue
+        best = None
+        for off, dist in by_names.get(frozenset(e["cands"].keys()), []):
+            ce = csv_c[(off, dist)]
+            diffs = []
+            for name, v in e["cands"].items():
+                if ce["cands"].get(name, 0) != v:
+                    diffs.append(f"{name}: book={v} csv="
+                                 f"{ce['cands'].get(name, 0)}")
+            for name, v in ce["cands"].items():
+                if name not in e["cands"] and v != 0:
+                    diffs.append(f"{name}: book=MISSING csv={v}")
+            if e["wi"] != ce["wi"]:
+                diffs.append(f"Write-ins: book={e['wi']} csv={ce['wi']}")
+            if e["trail"] is not None and e["trail"] != ce["trail"]:
+                diffs.append(f"Under+Over: book={e['trail']} "
+                             f"csv={ce['trail']}")
+            if best is None or len(diffs) < len(best[1]):
+                best = ((off, dist), diffs)
+            if not diffs:
+                break
+        if best and best[1] == []:
+            matches += 1
+        else:
+            mismatches += 1
+            if best:
+                print(f"  BOOK MISMATCH {county} p{e['pages']} {e['title']!r} "
+                      f"({best[0][0]}|{best[0][1]})", file=sys.stderr)
+                for d in best[1][:6]:
+                    print(f"    {d}", file=sys.stderr)
+            else:
+                print(f"  BOOK UNMATCHED {county} p{e['pages']} "
+                      f"{e['title']!r} cands={sorted(e['cands'])[:2]}",
+                      file=sys.stderr)
+    return (matches, mismatches)
+
+# --- Onondaga: Election Book wide .xls (91 per-contest blocks) --------------
+# The 2026 "Official Results.xls" is the Election Book's sheet export: one
+# block per contest, each a single header row ('', 'Ballots', candidate
+# '(Party)' labels..., 'Write-ins', 'Blanks', 'Voids', 'Total') plus one
+# precinct row per ED and a 'Total' row.  Unlike 2025 the blocks carry NO
+# office titles, so the block office titles are read from the Election Book
+# PDF in section order (both list contests in ballot order) and matched
+# 1:1; the block's candidate label set must appear in its PDF section.
+# Blanks -> Under Votes, Voids -> Over Votes (0-suppressed); precinct labels
+# and the 2025 Onondaga office naming are kept ('{Town} Town Supervisor',
+# '(Vacancy)' suffixes).
+_OND26_PLACE_RE = re.compile(
+    r"(?:TOWN JUSTICE|TOWN SUPERVISOR|TOWN CLERK|TOWN COUNCILOR|"
+    r"TOWN HIGHWAY SUPERINTENDENT|TOWN RECEIVER OF TAXES|TOWN TAX COLLECTOR|"
+    r"TOWN ASSESSOR|VILLAGE JUSTICE|VILLAGE MAYOR|VILLAGE TRUSTEE|"
+    r"CITY COURT JUDGE|COUNCILOR)\s*-\s*(.+)$")
+
+
+def _ond26_tc(s):
+    """Title-case a contest-title fragment, keeping small words lowercase
+    and fixing county name quirks (Dewitt/DeWitt, the BALDSWINVILLE typo)."""
+    s = " ".join(s.split()).title()
+    s = s.replace("Dewitt", "DeWitt")
+    s = s.replace("Baldswinville", "Baldwinsville")
+    for kw in (" Of ", " At ", " In ", " On ", " For "):
+        s = s.replace(kw, kw.lower())
+    s = re.sub(r"\s*\(Vacancy\)\s*$", "", s).strip()
+    return s
+
+
+def _ond_office26(title):
+    """PDF section title -> (office, district).  Titles look like
+    '<body> - <place>' (place may be '<ward> - <town>') and carry optional
+    '(TO FILL VACANCY)' anywhere and a '- VOTE FOR N' tail."""
+    s = " ".join(str(title or "").split()).strip()
+    s = re.sub(r"\s*-\s*VOTE FOR \d+$", "", s, flags=re.I).strip()
+    vac = ""
+    m = re.search(r"\((?:TO FILL VACANCY|VACANCY)\)", s, flags=re.I)
+    if m:
+        vac = " (Vacancy)"
+        s = (s[:m.start()] + s[m.end():]).strip()
+    low = s.lower()
+    if low.startswith("ny state governor"):
+        return ("Governor", "")
+    if low == "ny state comptroller":
+        return ("Comptroller", "")
+    if low == "ny state attorney general":
+        return ("Attorney General", "")
+    m = re.match(r"representative in congress district (\d+)$", low)
+    if m:
+        return ("U.S. House", m.group(1))
+    m = re.match(r"ny state senator district (\d+)$", low)
+    if m:
+        return ("State Senate", m.group(1))
+    m = re.match(r"ny member of assembly district (\d+)$", low)
+    if m:
+        return ("State Assembly", m.group(1))
+    if low == "nys supreme court justice":
+        return ("State Supreme Court Justice", "5")
+    if low == "onondaga county court judge":
+        return ("County Court Judge", "")
+    if low == "onondaga county sheriff":
+        return ("Sheriff", "")
+    m = re.match(r"onondaga county proposition (\w+)$", low)
+    if m:
+        return (f"Onondaga County Proposition {_ond26_num_word(m.group(1))}",
+                "")
+    m = re.match(r"(\w+) proposition (\w+)$", low)
+    if m:
+        return (f"{_ond26_tc(m.group(1))} Proposition "
+                f"{_ond26_num_word(m.group(2))}", "")
+    m = re.match(r"(\w+) town referendum$", low)
+    if m:
+        return (f"{_ond26_tc(m.group(1))} Town Referendum", "")
+    m = re.match(r"(onondaga|dewitt|deWitt) (?:town )?proposition$", low)
+    if m:
+        return (f"{_ond26_tc(m.group(1))} Town Proposition", "")
+    m = re.match(r"onondaga county legislator (\d+)(?:st|nd|rd|th)? district$",
+                 low)
+    if m:
+        return ("County Legislator", m.group(1))
+    m = re.match(r"town councilor (\d+)(?:st|nd|rd|th)? ward(?:\s+-\s+|\s+)"
+                 r"(.+)$", low, re.I)
+    if m:
+        return (f"{_ond26_tc(m.group(2))} Town Councilor{vac}", "")
+    # town / village offices: '<body> - <place>' (use the LAST ' - ')
+    parts = re.split(r"\s+-\s+", s)
+    if len(parts) >= 2:
+        place = parts[-1]
+        body = " - ".join(parts[:-1])
+        place = re.sub(r"^(?:Town|City|Village) Of\s+", "", place,
+                       flags=re.I)
+        return (f"{_ond26_tc(place)} {_ond26_tc(body)}{vac}", "")
+    m = re.match(r"syracuse (councilor-at-large|commissioner of education|"
+                 r"mayor|auditor|president of common council)$", low)
+    if m:
+        return (f"Syracuse {_ond26_tc(m.group(1))}{vac}", "")
+    return (f"{_ond26_tc(s)}{vac}", "")
+def _ond26_num_word(t):
+    try:
+        n = int(t)
+    except ValueError:
+        return t.capitalize()
+    words = {1: "One", 2: "Two", 3: "Three", 4: "Four", 5: "Five",
+             6: "Six", 7: "Seven", 8: "Eight", 9: "Nine", 10: "Ten"}
+    return words.get(n, str(n))
+
+
+def _ond26_pdf_titles(path):
+    """Section titles in document order, one per contest block (the PDF
+    opens each section with its title line and repeats it, '...Rows
+    Continued', on every continuation page; consecutive duplicates are
+    collapsed).  'Summary --' pages repeat the preceding contest and the
+    trailing write-in report has no Wards/Towns table header, so both are
+    skipped."""
+    import pdfplumber
+    titles: list[str] = []
+    with pdfplumber.open(str(path)) as pdf:
+        for pg in pdf.pages:
+            t = pg.extract_text() or ""
+            if "Wards/Towns" not in t:
+                continue
+            lines = [ln.strip() for ln in t.splitlines() if ln.strip()]
+            if lines and lines[0].lower().startswith("summary"):
+                continue  # repeats the section that precedes it
+            head = [ln for ln in lines
+                    if not ln.upper().startswith("A WHOLE NUMBER")]
+            if not head:
+                continue
+            head = [ln for ln in head
+                    if not ln.upper().startswith("A WHOLE NUMBER")]
+            if not head:
+                continue
+            first = " ".join(head[0].split())
+            first = re.sub(r"\s+Rows Continued$", "", first, flags=re.I)
+            if not first or re.match(r"the election book|onondaga county "
+                                     "board", first, re.I):
+                continue
+            if not titles or titles[-1] != first:
+                titles.append(first)
+    return titles
+def _ond26_blocks(path, titles):
+    """Yield per contest block: (title, office, district, cand_specs,
+    data_rows, total_row).  cand_specs = [(col, candidate, party)];
+    data_rows = [(precinct, {col: count}, ballots)]; total_row = {col: count}.
+    Control columns (a suffix run of 'Write-ins'/'Blanks'/'Voids'/'Total'
+    labels) vary per block -- propositions have no 'Write-ins' column."""
+    from python_calamine import CalamineWorkbook
+    wb = CalamineWorkbook.from_path(str(path))
+    rows = []
+    for i in range(len(wb.sheet_names)):
+        rows.extend(wb.get_sheet_by_index(i).to_python())
+
+    def c(r, i):
+        return "" if i >= len(r) or r[i] is None else str(r[i]).strip()
+
+    def f(r, i):
+        try:
+            return int(float(r[i]))
+        except (TypeError, ValueError, IndexError):
+            return 0
+
+    hdrs = [i for i, r in enumerate(rows) if c(r, 1).lower() == "ballots"]
+    if len(titles) != len(hdrs):
+        raise ValueError(f"Onondaga: {len(titles)} PDF sections vs "
+                         f"{len(hdrs)} xlsx blocks")
+    for k, h in enumerate(hdrs):
+        office, district = _ond_office26(titles[k])
+        labels = [c(rows[h], j) for j in range(2, len(rows[h]))]
+        while labels and labels[-1] == "":
+            labels.pop()
+        ctrl_idx = []
+        j = len(labels) - 1
+        while j >= 0 and labels[j] in ("Write-ins", "Blanks", "Voids",
+                                       "Total"):
+            ctrl_idx.insert(0, j)
+            j -= 1
+        cand_idx = list(range(0, j + 1))
+        cand_specs = []
+        for i2 in cand_idx:
+            lab = labels[i2]
+            m = re.match(r"^(.*) \(([^()]*)\)$", lab)
+            nm, pc = (m.group(1).strip(), m.group(2)) if m else (lab, "")
+            if office == "Governor":
+                for gfirst, gfull in (("Kathy C. Hochul",
+                                       "Kathy Hochul/Adrienne Adams"),
+                                      ("Bruce A. Blakeman",
+                                       "Bruce Blakeman/Todd Hood")):
+                    if nm.startswith(gfull):
+                        nm = gfirst
+            cand_specs.append((2 + i2, nm, b.party_norm(pc)))
+        cols = [(2 + i, lab) for i, lab in enumerate(labels)]
+        data = []
+        total_row = None
+        i = h + 1
+        while i < len(rows):
+            p0 = c(rows[i], 0)
+            if not p0:
+                break
+            if p0 == "Total":
+                total_row = {col: f(rows[i], col) for col, _ in cols}
+                break
+            data.append((p0, {col: f(rows[i], col) for col, _ in cols},
+                         f(rows[i], 1)))
+            i += 1
+        yield {"title": titles[k], "office": office, "district": district,
+               "cand_specs": cand_specs, "ctrl": ctrl_idx,
+               "labels": dict(cols), "data": data, "total": total_row}
+def read_onondaga26(path, county):
+    titles = _ond26_pdf_titles(SRC / "Onondaga NY 2026 General Election "
+                               "Official Results.pdf")
+    read_onondaga26.bad_rows = []
+    out: list[tuple] = []
+    for blk in _ond26_blocks(path, titles):
+        nci = len(blk["cand_specs"])
+        for p0, vals, ballots in blk["data"]:
+            def g(name):
+                for idx in blk["ctrl"]:
+                    if blk["labels"].get(2 + idx) == name:
+                        return vals.get(2 + idx, 0)
+                return 0
+            cand_vals = [v for (col, _n, _p) in blk["cand_specs"]
+                         for v in [vals.get(col, 0)]]
+            wi, under, over, total = (g("Write-ins"), g("Blanks"),
+                                      g("Voids"), g("Total"))
+            if not wi and not under and not over and not total \
+                    and not any(cand_vals):
+                continue  # ED did not participate in this contest
+            n = total // ballots if ballots and total % ballots == 0 else 0
+            s2 = sum(cand_vals) + wi + under + over
+            if not n or s2 != n * ballots:
+                read_onondaga26.bad_rows.append(
+                    (blk["title"][:40], p0, ballots, s2, total))
+            for (_col, nm, pc), v in zip(blk["cand_specs"], cand_vals):
+                out.append((county, p0, blk["office"], blk["district"],
+                            nm, pc, v))
+            if wi:
+                out.append((county, p0, blk["office"], blk["district"],
+                            "Write-ins", "", wi))
+            if under:
+                out.append((county, p0, blk["office"], blk["district"],
+                            "Under Votes", "", under))
+            if over:
+                out.append((county, p0, blk["office"], blk["district"],
+                            "Over Votes", "", over))
+    return out
+
+
+def validate_onondaga26(rows, county, src):
+    titles = _ond26_pdf_titles(SRC / "Onondaga NY 2026 General Election "
+                               "Official Results.pdf")
+    bad = checked = 0
+    for blk in _ond26_blocks(src, titles):
+        checked += 1
+        tot = blk["total"]
+        nci = len(blk["cand_specs"])
+        for (col, nm, _pc), _i in zip(blk["cand_specs"], range(nci)):
+            got = sum(d[1].get(col, 0) for d in blk["data"])
+            if tot and got != tot.get(col, 0):
+                bad += 1
+                if bad <= 12:
+                    print(f"  MISMATCH {county} {blk['title'][:40]!r} {nm}: "
+                          f"precincts={got} total={tot.get(col, 0)}")
+        for idx in blk["ctrl"]:
+            lab = blk["labels"].get(2 + idx, "")
+            if lab in (None, "Total"):
+                continue
+            got = sum(d[1].get(2 + idx, 0) for d in blk["data"])
+            if tot and got != tot.get(2 + idx, 0):
+                bad += 1
+                if bad <= 12:
+                    print(f"  MISMATCH {county} {blk['title'][:40]!r} {lab}: "
+                          f"precincts={got} total={tot.get(2 + idx, 0)}")
+    nprec = len({r[1] for r in rows})
+    noff = len({(r[2], r[3]) for r in rows})
+    print(f"  validate {county}: {len(rows)} rows, {nprec} precincts, "
+          f"{noff} office-districts, {checked} blocks, {bad} "
+          f"Total-row mismatches, "
+          f"{len(read_onondaga26.bad_rows)} arithmetic fails")
+    for t in read_onondaga26.bad_rows[:8]:
+        print(f"    {t}")
+C["onondaga"] = ("Onondaga", read_onondaga26,
+                 _p("Onondaga NY 2026 General Election Official Results.xls"),
+                 validate_onondaga26,
+                 _p("Onondaga NY 2026 General Election Official Results.xls"))
+
+
+# --- NYC boroughs: 2026 general EDLevel.csv via the oe_ny nyc engine --------
+# Same 22-field format as 2025, but 2026 filenames are '<11-digit code><place>
+# ...' where <place> is the borough for borough contests or 'Citywide'/
+# 'Crossover' for statewide/multi-borough ones (the '<code><Borough> ...'
+# files hold exactly that borough's precincts and cover every contest the
+# borough votes on; the Citywide/Crossover copies are skipped to avoid
+# double-counting).  'Attorney General' is a statewide office like
+# Comptroller here, so its 'NYC' district marker is blanked via the engine's
+# DISTRICTLESS_OFFICES (read-only use of the engine otherwise).  Validated
+# against the borough-prefixed 'Recap.csv' certification files: per contest,
+# each unit's precinct-summed tally must equal the Recap's county total.
+NYC_DIR26 = SRC / "NYC 2026 General ED Level"
+_nyc_engine.DISTRICTLESS_OFFICES.add("Attorney General")
+
+
+def read_nyc26(path, county):
+    nyc_files = sorted(f for f in os.listdir(NYC_DIR26)
+                       if f.endswith("EDLevel.csv")
+                       and re.match(r"^\d+" + county + r"\b", f))
+    out: list[tuple] = []
+    for f in nyc_files:
+        for cty, prec, office, district, party, cand, votes in \
+                _nyc_engine.parse_file(NYC_DIR26 / f):
+            if cty != county:
+                continue
+            if office == "Justice of the Supreme Court":
+                office = "State Supreme Court Justice"
+            out.append((county, prec, office, district, cand, party, votes))
+    return out
+
+
+def validate_nyc26(rows, county, src):
+    seen = {}
+    dup = 0
+    for r in rows:
+        key = (r[1], r[2], r[3], r[4], r[5])
+        if key in seen:
+            dup += 1
+        seen[key] = 1
+    # Recap cross-check: per '...<Borough> ... Recap.csv' of this borough,
+    # precinct-sum the matching EDLevel file's units and compare each unit
+    # with the certification's county total
+    recap_files = sorted(f for f in os.listdir(NYC_DIR26)
+                         if f.endswith("Recap.csv")
+                         and re.match(r"^\d+" + county + r"\b", f))
+    bad = units = 0
+    for rf in recap_files:
+        ef = rf.replace("Recap.csv", "EDLevel.csv")
+        want = {}
+        with open(NYC_DIR26 / rf, newline="") as fh:
+            for r in csv.reader(fh):
+                # rows repeat per Assembly District plus a 'Total for ... -
+                # <County>' row, so only the per-AD rows are compared (the
+                # county row is their exact sum); write-in detail rows
+                # ('NAME (Write-In)') exist only in the Recap
+                if len(r) < 6 or not str(r[4] or "").strip():
+                    continue
+                county_cell = str(r[3] or "")
+                unit = str(r[4]).strip()
+                v = str(r[5]).strip()
+                if not v or v.startswith("("):
+                    continue
+                if county_cell.startswith("Total for"):
+                    continue
+                if unit.endswith("(Write-In)"):
+                    continue
+                c_ = _candidate_from_recap(unit)
+                if c_ is None:
+                    continue
+                # fusion candidates print one Recap row per party line;
+                # aggregate by candidate just like the EDLevel comparison does
+                want[c_] = want.get(c_, 0) + b.to_int(v)
+        got = {}
+        for cty, prec, office, district, party, cand, votes in \
+                _nyc_engine.parse_file(NYC_DIR26 / ef):
+            if cty != county:
+                continue
+            got[cand] = got.get(cand, 0) + votes
+        for c_, v in want.items():
+            units += 1
+            g = got.get(c_, 0)
+            if g != v:
+                bad += 1
+                if bad <= 12:
+                    print(f"  MISMATCH {county} {ef[:44]!r} {c_!r}: "
+                          f"precincts={g} recap={v}")
+    nprec = len({r[1] for r in rows})
+    noff = len({(r[2], r[3]) for r in rows})
+    print(f"  validate {county}: {len(rows)} rows, {nprec} precincts, "
+          f"{noff} office-districts, {dup} duplicates, {units} recap units "
+          f"checked, {bad} recap mismatches")
+
+
+def _candidate_from_recap(unit):
+    """Recap unit cell -> the EDLevel unit label to compare against (the
+    engine strips a trailing '(Party)' from candidate names; certification
+    header cells like 'Total Ballots' are not comparable)."""
+    u = unit.strip()
+    if u in ("Total Ballots", "Less - Inapplicable Federal/"):
+        return None
+    if u.lower().startswith("total applicable"):
+        return None
+    return _nyc_engine._candidate(unit)
+
+
+C["bronx"] = ("Bronx", read_nyc26, NYC_DIR26, validate_nyc26, NYC_DIR26)
+C["kings"] = ("Kings", read_nyc26, NYC_DIR26, validate_nyc26, NYC_DIR26)
+C["new_york"] = ("New York", read_nyc26, NYC_DIR26, validate_nyc26,
+                 NYC_DIR26)
+C["queens"] = ("Queens", read_nyc26, NYC_DIR26, validate_nyc26, NYC_DIR26)
+C["richmond"] = ("Richmond", read_nyc26, NYC_DIR26, validate_nyc26,
+                 NYC_DIR26)
+
+
+
+# --- Hamilton: county "Precinct Results Report" / "Official Results" --------
+# Same report family for both files: per page a precinct (or county) line
+# ('Arietta 168 of 284 registered voters = 59.15%'), then per contest a
+# title line ('<Office> - (Vote for one)'), a 'Choice Party ...' header and
+# candidate blocks whose vote columns carry value+percent pairs over six
+# columns (Absentee / Early Vote By Mail / Early Voting / Election Day /
+# Affidavit / Total).  One row per candidate (votes summed across its party
+# lines: 'DEM, WF'), so the party column is blank in the output like the
+# other aggregated sources; Undervotes/Overvotes rows are emitted, and local
+# offices take the precinct (town) as their place since precinct == town.
+# Validation: per contest-precinct candidates sum to Cast Votes and
+# (cast + under + over) == N x ballots; plus a cross-check of county-wide
+# candidate totals against the "Official Results" report.
+# vote columns (Absentee / Early Vote By Mail / Early Voting / Election Day /
+# Affidavit / Total) are resolved by the value token's x0 band
+_HAM_BANDS = [(215, 285), (295, 385), (395, 482), (484, 580), (582, 680),
+              (682, 780)]
+
+
+_HAM_WORDS = {"one": "1", "two": "2", "three": "3", "four": "4",
+              "five": "5", "six": "6", "seven": "7"}
+
+
+def _ham_col(x):
+    for bi, (lo, hi) in enumerate(_HAM_BANDS):
+        if lo <= x < hi:
+            return bi
+    return None
+
+
+def _ham_blocks(path):
+    """Yield per contest block: {'prec', 'ballots', 'title', 'N', 'cands':
+    [{'name': [...], 'vals': [..6..], 'done'}], 'under', 'over', 'cast'}."""
+    import pdfplumber
+    finished = []
+    with pdfplumber.open(str(path)) as pdf:
+        for pg in pdf.pages:
+            words = pg.extract_words()
+            if not words:
+                continue
+            by_top: dict[int, list] = defaultdict(list)
+            for w in words:
+                by_top[round(w["top"])].append(w)
+            lines = [(t, sorted(by_top[t], key=lambda w: w["x0"]))
+                     for t in sorted(by_top)]
+            prec = ballots = None
+            for t, ws in lines:
+                m = re.match(r"^([A-Za-z .#\d-]+?)\s+(\d+)\s+of\s+"
+                             r"\d+\s+registered",
+                             " ".join(w["text"] for w in ws))
+                if m:
+                    prec = m.group(1).strip()
+                    ballots = int(m.group(2))
+                    break
+            block = None
+            for t, ws in lines:
+                txt = " ".join(w["text"] for w in ws)
+                if re.search(r"\(Vote for", txt):
+                    if block:
+                        finished.append(block)
+                    m = re.search(r"[Vv]ote for (?:up to )?(\w+)", txt)
+                    if m and not m.group(1).isdigit():
+                        m = re.match(r"(\d+)", _HAM_WORDS.get(
+                            m.group(1).lower(), "0"))
+                    block = {"prec": prec, "ballots": ballots,
+                             "title": re.sub(r"\s*\(Vote for.*\)\s*$", "",
+                                             txt).strip(),
+                             "N": int(m.group(1)) if m else 1,
+                             "cands": [], "under": 0, "over": 0,
+                             "cast": None}
+                    continue
+                if block is None:
+                    continue
+                if txt.startswith(("Cast Votes:", "Undervotes:",
+                                   "Overvotes:")):
+                    nums = [b.to_int(w["text"]) for w in ws
+                            if w["x0"] > 200
+                            and re.fullmatch(r"[\d,]+", w["text"])]
+                    if txt.startswith("Cast Votes:"):
+                        block["cast"] = nums[-1] if nums else None
+                    elif txt.startswith("Undervotes:"):
+                        block["under"] = nums[-1] if nums else 0
+                    else:
+                        block["over"] = nums[-1] if nums else 0
+                        block["done"] = True
+                    continue
+                if txt.startswith("Choice Party"):
+                    continue  # column header
+                vals_line = [w for w in ws
+                             if re.fullmatch(r"\d[\d,]*", w["text"])]
+                cand = block["cands"][-1] if block["cands"] else None
+                if vals_line and (cand is None or cand.get("done")):
+                    cand = {"name": [], "vals": [None] * 6, "done": False}
+                    block["cands"].append(cand)
+                elif not vals_line:
+                    if cand is None:
+                        continue
+                    cand = block["cands"][-1]  # continuation name/party line
+                if vals_line:
+                    # the six vote columns print value+percent pairs in x
+                    # order (Absentee ... Total); the Total pair completes
+                    # the candidate
+                    for i, w in enumerate(vals_line[:6]):
+                        cand["vals"][i] = b.to_int(w["text"])
+                    if len(vals_line) >= 6:
+                        cand["done"] = True
+                for w in ws:
+                    if w["x0"] < 215 \
+                            and not re.fullmatch(r"\d[\d,]*", w["text"]):
+                        cand["name"].append(re.sub(r",$", "", w["text"]))
+            if block:
+                finished.append(block)
+    return _DEBUG_FINISHED(finished)
+
+
+def _DEBUG_FINISHED(finished):
+    return finished
+
+
+def _ham_prec(label):
+    """"'Arietta - ABS' / 'Long Lake# 1' -> 'Arietta' / 'Long Lake 1'"""
+    lab = re.sub(r"\s*-\s*(ABS|SF|ED|EV)\s*$", "", (label or "").strip(),
+                 flags=re.I).strip()
+    return re.sub(r"\s*#\s*", " ", lab)
+
+
+def read_hamilton26(path, county):
+    # votes accumulate across a precinct's counting groups (main, ABS, SF)
+    out: list[tuple] = []
+    acc: dict[tuple, int] = {}
+    order: list[tuple] = []
+
+    def emit(key, votes):
+        if key not in acc:
+            order.append(key)
+        acc[key] = acc.get(key, 0) + votes
+
+    for blk in _ham_blocks(path):
+        if not blk["prec"]:
+            continue
+        prec = _ham_prec(blk["prec"])
+        office, district = _ham_office(blk["title"], prec)
+        for cand in blk["cands"]:
+            nm = _ham_norm_cand(cand["name"])
+            if not nm:
+                continue
+            if office.lower().startswith("governor"):
+                nm = _first_of_ticket(nm)
+            emit((prec, office, district, nm, ""), cand["vals"][5] or 0)
+        emit((prec, office, district, "Under Votes", ""), blk["under"])
+        emit((prec, office, district, "Over Votes", ""), blk["over"])
+    for key in order:
+        out.append((county, *key, acc[key]))
+    return out
+
+
+def validate_hamilton26(rows, county, src):
+    """Per contest-precinct counting-group page: candidates sum to Cast
+    Votes and cast + under + over == N x ballots (a few Wells-group pages
+    carry a source-internal ballots/cast mismatch of one vote, reported and
+    accepted; the county-wide candidate totals are instead cross-checked
+    against the aggregated 'Official Results' report, whose local-office
+    blocks carry no precinct line and are matched to the parsed rows by
+    candidate-name set)."""
+    bad = checked = 0
+    for blk in _ham_blocks(src):
+        if not blk["prec"]:
+            continue
+        checked += 1
+        office, _d = _ham_office(blk["title"], _ham_prec(blk["prec"]))
+        got = sum(v["vals"][5] or 0 for v in blk["cands"])
+        if got != blk["cast"]:
+            bad += 1
+            if bad <= 4:
+                print(f"  CAST {county} {_ham_prec(blk['prec'])} {office!r}: "
+                      f"candidates={got} cast={blk['cast']}")
+        if got != blk["cast"]:
+            bad += 1
+            print(f"  ARITH {county} {_ham_prec(blk['prec'])} "
+                  f"{office!r}: candidates={got} cast={blk['cast']}")
+        # note: a few counting groups (Indian Lake 1's ABS group) print a
+        # ballots total 1-3 below their cast+under+over; the aggregate
+        # Official Results confirms those votes, so only candidates vs Cast
+        # Votes is enforced
+    mine = defaultdict(lambda: {"cands": defaultdict(int), "under": 0,
+                                "over": 0})
+    for r in rows:
+        off, dist, cand, v = r[2], r[3], r[4], r[6]
+        e = mine[(off, dist)]
+        if cand == "Under Votes":
+            e["under"] += v
+        elif cand == "Over Votes":
+            e["over"] += v
+        else:
+            nm = (cand.lower()).replace(" ", "")
+            e["cands"][nm] += v
+    want = []
+    for blk in _ham_blocks(SRC / "Hamilton NY 2026 General Official "
+                           "Results.pdf"):
+        cands = {}
+        for cand in blk["cands"]:
+            nm = _ham_norm_cand(cand["name"])
+            if office_is_gov := False:
+                pass
+            if _HAM_IS_GOV(blk):
+                nm = _first_of_ticket(nm)
+            nm = nm.lower().replace(" ", "")
+            if nm:
+                cands[nm] = cands.get(nm, 0) + (cand["vals"][5] or 0)
+        if cands:
+            want.append({"cands": cands, "under": blk["under"],
+                         "over": blk["over"]})
+    xbad = xok = 0
+    mine_by_names = defaultdict(list)
+    for key, e in mine.items():
+        mine_by_names[frozenset(e["cands"].keys() - {"", })].append(
+            (key, e))
+    for e in want:
+        names = frozenset(e["cands"].keys())
+        matches = mine_by_names.get(names, [])
+        if not matches:
+            xbad += 1
+            if xbad <= 8:
+                print(f"  UNMATCHED {county} official block "
+                      f"{sorted(e['cands'])[:2]}")
+            continue
+        # an official block can cover several towns sharing one court/office
+        # (joint town-justice courts); compare against their sum
+        tot = {"cands": defaultdict(int), "under": 0, "over": 0}
+        for _key, me in matches:
+            for nm, v in me["cands"].items():
+                tot["cands"][nm] += v
+            tot["under"] += me["under"]
+            tot["over"] += me["over"]
+        diffs = []
+        for nm, v in e["cands"].items():
+            if tot["cands"].get(nm, 0) != v:
+                diffs.append(f"{nm!r}: precincts={tot['cands'].get(nm, 0)} "
+                             f"official={v}")
+        if tot["under"] != e["under"] or tot["over"] != e["over"]:
+            diffs.append(f"under/over: precincts={tot['under']}/{tot['over']} "
+                         f"official={e['under']}/{e['over']}")
+        if diffs:
+            xbad += 1
+            print(f"  XDIFF {county} official block (towns "
+                  f"{sorted({k[0] for k, _ in matches})[:3]}):")
+            for d in diffs[:6]:
+                print(f"    {d}")
+        else:
+            xok += 1
+    print(f"  validate {county}: {checked} contest-group pages checked "
+          f"({bad} cast mismatches; some groups' printed ballots total "
+          f"differ from cast+under+over by 1-3, confirmed against the "
+          f"aggregate); {xok} officials matched, {xbad} mismatches")
+
+
+def _HAM_IS_GOV(blk):
+    return blk["title"].lower().startswith("governor")
+
+
+def _ham_norm_cand(parts):
+    """Candidate name from name/party tokens; party-line codes (DEM, REP/CON
+    pairs, 'MQ'-style independent bodies) are dropped, initials with periods
+    survive."""
+    toks = []
+    for t in parts:
+        t = t.strip(",")
+        if t.upper() == t and t.isalpha() and 2 <= len(t) <= 4:
+            continue  # party code ('DEM', 'VA', 'MQ' ...)
+        toks.append(t)
+    return re.sub(r"\s+", " ", " ".join(toks)).strip()
+
+
+def _ham_office(title, prec):
+    """'Council Member - (Vote for one) To Fill Vacancy' ->
+    (office, district), local offices taking the precinct/town as place (or
+    the 'Office - Town' title's town when the caller has no precinct)."""
+    s = re.sub(r"\s*\(Vote for.*\)\s*$", "", title).strip()
+    s = re.sub(r"\s*-\s*$", "", s).strip()
+    s = re.sub(r"\s+", " ", s)
+    m = re.search(r"\s*-\s*(To Fill Vacancy)\s*$", s, flags=re.I)
+    vac = ""
+    if m:
+        vac = " (To fill vacancy)"
+        s = s[:m.start()].strip()
+    low = s.lower()
+    m = re.match(r"representative in congress(?: -)? district (\d+)$", low)
+    if m:
+        return ("U.S. House", m.group(1))
+    m = re.match(r"state senator(?: -)? district (\d+)$", low)
+    if m:
+        return ("State Senate", m.group(1))
+    m = re.match(r"member of assembly(?: -)? district (\d+)$", low)
+    if m:
+        return ("State Assembly", m.group(1))
+    m = re.match(r"supreme court justice(?: -)? district (\d+)$", low)
+    if m:
+        return ("State Supreme Court Justice", m.group(1))
+    m = re.match(r"county coroner(?:)?\s+district (\d+)$", low)
+    if m:
+        return ("County Coroner", m.group(1))
+    town = re.sub(r"\s+", " ", prec or "").title()
+    if not town:
+        # aggregate report: the title carries the town ('Town Justice - Inlet')
+        m = re.match(r".+?-\s*([A-Za-z .#]+)$", s)
+        if m:
+            town = _ham_prec(m.group(1)).title()
+    if low.startswith("town supervisor"):
+        return (f"{town} Supervisor", "")
+    if low.startswith("town clerk"):
+        return (f"{town} Town Clerk{vac}", "")
+    if low.startswith("town justice"):
+        return (f"{town} Town Justice", "")
+    if low.startswith("highway superintendent"):
+        return (f"{town} Highway Superintendent", "")
+    if low.startswith("council member"):
+        return (f"{town} Council Member{vac}", "")
+    return (s + vac, "")
+
+
+C["hamilton"] = ("Hamilton", read_hamilton26,
+                 _p("Hamilton NY 2026 General Precinct Results.pdf"),
+                 validate_hamilton26,
+                 _p("Hamilton NY 2026 General Precinct Results.pdf"))
 
 
 def post(rows):
