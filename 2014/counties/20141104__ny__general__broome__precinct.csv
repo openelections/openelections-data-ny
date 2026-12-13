@@ -4969,26 +4969,21 @@ Broome,Windsor W:000 D:003,State Senate,,Scatter,,0
 Broome,Windsor W:000 D:004,State Senate,,Scatter,,0
 Broome,Windsor W:000 D:005,State Senate,,Scatter,,0
 Broome,Total,State Senate,,Scatter,,85
-Broome,Sanford W:000 D:001,U.S. House,19,Sean S Eldridge,DEM,44
-Broome,Sanford W:000 D:002,U.S. House,19,Sean S Eldridge,DEM,59
-Broome,Sanford W:000 D:003,U.S. House,19,Sean S Eldridge,DEM,103
-Broome,Total,U.S. House,19,Sean S Eldridge,DEM,206
-Broome,Sanford W:000 D:001,U.S. House,19,Christopher P Gibson,REP,222
-Broome,Sanford W:000 D:002,U.S. House,19,Christopher P Gibson,REP,227
-Broome,Sanford W:000 D:003,U.S. House,19,Christopher P Gibson,REP,449
-Broome,Total,U.S. House,19,Christopher P Gibson,REP,898
-Broome,Sanford W:000 D:001,U.S. House,19,Christopher P Gibson,CON,19
-Broome,Sanford W:000 D:002,U.S. House,19,Christopher P Gibson,CON,20
-Broome,Sanford W:000 D:003,U.S. House,19,Christopher P Gibson,CON,39
-Broome,Total,U.S. House,19,Christopher P Gibson,CON,78
-Broome,Sanford W:000 D:001,U.S. House,19,Sean S Eldridge,WOR,6
-Broome,Sanford W:000 D:002,U.S. House,19,Sean S Eldridge,WOR,10
-Broome,Sanford W:000 D:003,U.S. House,19,Sean S Eldridge,WOR,16
-Broome,Total,U.S. House,19,Sean S Eldridge,WOR,32
-Broome,Sanford W:000 D:001,U.S. House,19,Christopher P Gibson,IND,11
+Broome,Sanford W:000 D:002,U.S. House,19,Sean S Eldridge,DEM,44
+Broome,Sanford W:000 D:003,U.S. House,19,Sean S Eldridge,DEM,59
+Broome,Total,U.S. House,19,Sean S Eldridge,DEM,103
+Broome,Sanford W:000 D:002,U.S. House,19,Christopher P Gibson,REP,222
+Broome,Sanford W:000 D:003,U.S. House,19,Christopher P Gibson,REP,227
+Broome,Total,U.S. House,19,Christopher P Gibson,REP,449
+Broome,Sanford W:000 D:002,U.S. House,19,Christopher P Gibson,CON,19
+Broome,Sanford W:000 D:003,U.S. House,19,Christopher P Gibson,CON,20
+Broome,Total,U.S. House,19,Christopher P Gibson,CON,39
+Broome,Sanford W:000 D:002,U.S. House,19,Sean S Eldridge,WOR,6
+Broome,Sanford W:000 D:003,U.S. House,19,Sean S Eldridge,WOR,10
+Broome,Total,U.S. House,19,Sean S Eldridge,WOR,16
 Broome,Sanford W:000 D:002,U.S. House,19,Christopher P Gibson,IND,11
-Broome,Sanford W:000 D:003,U.S. House,19,Christopher P Gibson,IND,22
-Broome,Total,U.S. House,19,Christopher P Gibson,IND,44
+Broome,Sanford W:000 D:003,U.S. House,19,Christopher P Gibson,IND,11
+Broome,Total,U.S. House,19,Christopher P Gibson,IND,22
 Broome,Barker W:000 D:001,U.S. House,22,Richard L Hanna,REP,215
 Broome,Barker W:000 D:002,U.S. House,22,Richard L Hanna,REP,258
 Broome,Chenango W:000 D:001,U.S. House,22,Richard L Hanna,REP,293
@@ -5730,12 +5725,12 @@ Broome,Town Binghamton W:000 D:002,State Assembly,122,Clifford W Crouch,REP,378
 Broome,Town Binghamton W:000 D:003,State Assembly,122,Clifford W Crouch,REP,467
 Broome,Triangle W:000 D:001,State Assembly,122,Clifford W Crouch,REP,224
 Broome,Triangle W:000 D:002,State Assembly,122,Clifford W Crouch,REP,330
-Broome,Windsor W:000 D:001,State Assembly,122,Scatter,,329
-Broome,Windsor W:000 D:002,State Assembly,122,Scatter,,216
-Broome,Windsor W:000 D:003,State Assembly,122,Scatter,,264
-Broome,Windsor W:000 D:004,State Assembly,122,Scatter,,201
-Broome,Windsor W:000 D:005,State Assembly,122,Scatter,,255
-Broome,Total,State Assembly,122,Scatter,,12741
+Broome,Windsor W:000 D:001,State Assembly,122,Clifford W Crouch,REP,329
+Broome,Windsor W:000 D:002,State Assembly,122,Clifford W Crouch,REP,216
+Broome,Windsor W:000 D:003,State Assembly,122,Clifford W Crouch,REP,264
+Broome,Windsor W:000 D:004,State Assembly,122,Clifford W Crouch,REP,201
+Broome,Windsor W:000 D:005,State Assembly,122,Clifford W Crouch,REP,255
+Broome,Total,State Assembly,122,Clifford W Crouch,REP,12741
 Broome,Barker W:000 D:001,State Assembly,122,Scatter,,1
 Broome,Barker W:000 D:002,State Assembly,122,Scatter,,1
 Broome,Chenango W:000 D:001,State Assembly,122,Scatter,,2
