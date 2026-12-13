@@ -33,7 +33,6 @@ Allegany,Wellsville 3,President,,DEM,Obama/Biden,308
 Allegany,West Almond,President,,DEM,Obama/Biden,50
 Allegany,Willing,President,,DEM,Obama/Biden,144
 Allegany,Wirt,President,,DEM,Obama/Biden,106
-Allegany,,President,,DEM,Obama/Biden,5866
 Allegany,Alfred 1,President,,REP,Romney/Ryan,84
 Allegany,Alfred 2,President,,REP,Romney/Ryan,201
 Allegany,Allen,President,,REP,Romney/Ryan,100
@@ -68,7 +67,6 @@ Allegany,Wellsville 3,President,,REP,Romney/Ryan,523
 Allegany,West Almond,President,,REP,Romney/Ryan,74
 Allegany,Willing,President,,REP,Romney/Ryan,356
 Allegany,Wirt,President,,REP,Romney/Ryan,225
-Allegany,,President,,REP,Romney/Ryan,9377
 Allegany,Alfred 1,President,,CON,Romney/Ryan,9
 Allegany,Alfred 2,President,,CON,Romney/Ryan,27
 Allegany,Allen,President,,CON,Romney/Ryan,7
@@ -103,7 +101,6 @@ Allegany,Wellsville 3,President,,CON,Romney/Ryan,36
 Allegany,West Almond,President,,CON,Romney/Ryan,5
 Allegany,Willing,President,,CON,Romney/Ryan,28
 Allegany,Wirt,President,,CON,Romney/Ryan,30
-Allegany,,President,,CON,Romney/Ryan,1013
 Allegany,Alfred 1,President,,WOR,Obama/Biden,15
 Allegany,Alfred 2,President,,WOR,Obama/Biden,10
 Allegany,Allen,President,,WOR,Obama/Biden,3
@@ -138,7 +135,6 @@ Allegany,Wellsville 3,President,,WOR,Obama/Biden,12
 Allegany,West Almond,President,,WOR,Obama/Biden,4
 Allegany,Willing,President,,WOR,Obama/Biden,4
 Allegany,Wirt,President,,WOR,Obama/Biden,6
-Allegany,,President,,WOR,Obama/Biden,273
 Allegany,Alfred 1,President,,GRE,Stein/Honkala,13
 Allegany,Alfred 2,President,,GRE,Stein/Honkala,4
 Allegany,Allen,President,,GRE,Stein/Honkala,3
@@ -173,7 +169,6 @@ Allegany,Wellsville 3,President,,GRE,Stein/Honkala,2
 Allegany,West Almond,President,,GRE,Stein/Honkala,1
 Allegany,Willing,President,,GRE,Stein/Honkala,4
 Allegany,Wirt,President,,GRE,Stein/Honkala,3
-Allegany,,President,,GRE,Stein/Honkala,162
 Allegany,Alfred 1,President,,SOC/LIB,Lindsay/Osorio,0
 Allegany,Alfred 2,President,,SOC/LIB,Lindsay/Osorio,0
 Allegany,Allen,President,,SOC/LIB,Lindsay/Osorio,0
@@ -208,7 +203,6 @@ Allegany,Wellsville 3,President,,SOC/LIB,Lindsay/Osorio,2
 Allegany,West Almond,President,,SOC/LIB,Lindsay/Osorio,0
 Allegany,Willing,President,,SOC/LIB,Lindsay/Osorio,0
 Allegany,Wirt,President,,SOC/LIB,Lindsay/Osorio,1
-Allegany,,President,,SOC/LIB,Lindsay/Osorio,8
 Allegany,Alfred 1,President,,LIBT,Johnson/Gray,3
 Allegany,Alfred 2,President,,LIBT,Johnson/Gray,9
 Allegany,Allen,President,,LIBT,Johnson/Gray,2
@@ -243,7 +237,6 @@ Allegany,Wellsville 3,President,,LIBT,Johnson/Gray,8
 Allegany,West Almond,President,,LIBT,Johnson/Gray,2
 Allegany,Willing,President,,LIBT,Johnson/Gray,1
 Allegany,Wirt,President,,LIBT,Johnson/Gray,2
-Allegany,,President,,LIBT,Johnson/Gray,168
 Allegany,Alfred 1,President,,COS,Goode/Clymer,0
 Allegany,Alfred 2,President,,COS,Goode/Clymer,1
 Allegany,Allen,President,,COS,Goode/Clymer,0
@@ -278,7 +271,6 @@ Allegany,Wellsville 3,President,,COS,Goode/Clymer,2
 Allegany,West Almond,President,,COS,Goode/Clymer,0
 Allegany,Willing,President,,COS,Goode/Clymer,1
 Allegany,Wirt,President,,COS,Goode/Clymer,1
-Allegany,,President,,COS,Goode/Clymer,28
 Allegany,Alfred 1,President,,,Write-In,2
 Allegany,Alfred 2,President,,,Write-In,1
 Allegany,Allen,President,,,Write-In,1
@@ -313,7 +305,6 @@ Allegany,Wellsville 3,President,,,Write-In,3
 Allegany,West Almond,President,,,Write-In,1
 Allegany,Willing,President,,,Write-In,0
 Allegany,Wirt,President,,,Write-In,0
-Allegany,,President,,,Write-In,58
 Allegany,Alfred 1,President,,,Void,1
 Allegany,Alfred 2,President,,,Void,0
 Allegany,Allen,President,,,Void,0
@@ -348,7 +339,6 @@ Allegany,Wellsville 3,President,,,Void,0
 Allegany,West Almond,President,,,Void,0
 Allegany,Willing,President,,,Void,0
 Allegany,Wirt,President,,,Void,0
-Allegany,,President,,,Void,4
 Allegany,Alfred 1,President,,,Blank & Void,0
 Allegany,Alfred 2,President,,,Blank & Void,1
 Allegany,Allen,President,,,Blank & Void,3
@@ -383,7 +373,6 @@ Allegany,Wellsville 3,President,,,Blank & Void,2
 Allegany,West Almond,President,,,Blank & Void,1
 Allegany,Willing,President,,,Blank & Void,4
 Allegany,Wirt,President,,,Blank & Void,2
-Allegany,,President,,,Blank & Void,116
 Allegany,Alfred 1,President,,,Ballots Cast,395
 Allegany,Alfred 2,President,,,Ballots Cast,515
 Allegany,Allen,President,,,Ballots Cast,155
@@ -418,7 +407,6 @@ Allegany,Wellsville 3,President,,,Ballots Cast,898
 Allegany,West Almond,President,,,Ballots Cast,138
 Allegany,Willing,President,,,Ballots Cast,542
 Allegany,Wirt,President,,,Ballots Cast,376
-Allegany,,President,,,Ballots Cast,17073
 Allegany,Alfred 1,U.S. Senate,,DEM,Gillibrand,251
 Allegany,Alfred 2,U.S. Senate,,DEM,Gillibrand,265
 Allegany,Allen,U.S. Senate,,DEM,Gillibrand,46
@@ -453,7 +441,6 @@ Allegany,Wellsville 3,U.S. Senate,,DEM,Gillibrand,357
 Allegany,West Almond,U.S. Senate,,DEM,Gillibrand,60
 Allegany,Willing,U.S. Senate,,DEM,Gillibrand,199
 Allegany,Wirt,U.S. Senate,,DEM,Gillibrand,123
-Allegany,,U.S. Senate,,DEM,Gillibrand,6547
 Allegany,Alfred 1,U.S. Senate,,REP,Long,70
 Allegany,Alfred 2,U.S. Senate,,REP,Long,154
 Allegany,Allen,U.S. Senate,,REP,Long,80
@@ -488,7 +475,6 @@ Allegany,Wellsville 3,U.S. Senate,,REP,Long,404
 Allegany,West Almond,U.S. Senate,,REP,Long,57
 Allegany,Willing,U.S. Senate,,REP,Long,253
 Allegany,Wirt,U.S. Senate,,REP,Long,179
-Allegany,,U.S. Senate,,REP,Long,7188
 Allegany,Alfred 1,U.S. Senate,,CON,Long,10
 Allegany,Alfred 2,U.S. Senate,,CON,Long,32
 Allegany,Allen,U.S. Senate,,CON,Long,7
@@ -523,7 +509,6 @@ Allegany,Wellsville 3,U.S. Senate,,CON,Long,23
 Allegany,West Almond,U.S. Senate,,CON,Long,8
 Allegany,Willing,U.S. Senate,,CON,Long,21
 Allegany,Wirt,U.S. Senate,,CON,Long,21
-Allegany,,U.S. Senate,,CON,Long,963
 Allegany,Alfred 1,U.S. Senate,,WOR,Gillibrand,18
 Allegany,Alfred 2,U.S. Senate,,WOR,Gillibrand,24
 Allegany,Allen,U.S. Senate,,WOR,Gillibrand,5
@@ -558,7 +543,6 @@ Allegany,Wellsville 3,U.S. Senate,,WOR,Gillibrand,36
 Allegany,West Almond,U.S. Senate,,WOR,Gillibrand,7
 Allegany,Willing,U.S. Senate,,WOR,Gillibrand,19
 Allegany,Wirt,U.S. Senate,,WOR,Gillibrand,15
-Allegany,,U.S. Senate,,WOR,Gillibrand,720
 Allegany,Alfred 1,U.S. Senate,,IND,Gillibrand,10
 Allegany,Alfred 2,U.S. Senate,,IND,Gillibrand,9
 Allegany,Allen,U.S. Senate,,IND,Gillibrand,1
@@ -593,7 +577,6 @@ Allegany,Wellsville 3,U.S. Senate,,IND,Gillibrand,20
 Allegany,West Almond,U.S. Senate,,IND,Gillibrand,1
 Allegany,Willing,U.S. Senate,,IND,Gillibrand,12
 Allegany,Wirt,U.S. Senate,,IND,Gillibrand,10
-Allegany,,U.S. Senate,,IND,Gillibrand,368
 Allegany,Alfred 1,U.S. Senate,,GRE,Clark,18
 Allegany,Alfred 2,U.S. Senate,,GRE,Clark,5
 Allegany,Allen,U.S. Senate,,GRE,Clark,2
@@ -628,7 +611,6 @@ Allegany,Wellsville 3,U.S. Senate,,GRE,Clark,3
 Allegany,West Almond,U.S. Senate,,GRE,Clark,0
 Allegany,Willing,U.S. Senate,,GRE,Clark,1
 Allegany,Wirt,U.S. Senate,,GRE,Clark,0
-Allegany,,U.S. Senate,,GRE,Clark,111
 Allegany,Alfred 1,U.S. Senate,,LIBT,Edes,2
 Allegany,Alfred 2,U.S. Senate,,LIBT,Edes,5
 Allegany,Allen,U.S. Senate,,LIBT,Edes,2
@@ -663,7 +645,6 @@ Allegany,Wellsville 3,U.S. Senate,,LIBT,Edes,5
 Allegany,West Almond,U.S. Senate,,LIBT,Edes,1
 Allegany,Willing,U.S. Senate,,LIBT,Edes,4
 Allegany,Wirt,U.S. Senate,,LIBT,Edes,3
-Allegany,,U.S. Senate,,LIBT,Edes,93
 Allegany,Alfred 1,U.S. Senate,,COS,Mangoli,1
 Allegany,Alfred 2,U.S. Senate,,COS,Mangoli,3
 Allegany,Allen,U.S. Senate,,COS,Mangoli,0
@@ -698,7 +679,6 @@ Allegany,Wellsville 3,U.S. Senate,,COS,Mangoli,3
 Allegany,West Almond,U.S. Senate,,COS,Mangoli,0
 Allegany,Willing,U.S. Senate,,COS,Mangoli,2
 Allegany,Wirt,U.S. Senate,,COS,Mangoli,3
-Allegany,,U.S. Senate,,COS,Mangoli,68
 Allegany,Alfred 1,U.S. Senate,,,Write-In,0
 Allegany,Alfred 2,U.S. Senate,,,Write-In,0
 Allegany,Allen,U.S. Senate,,,Write-In,0
@@ -733,7 +713,6 @@ Allegany,Wellsville 3,U.S. Senate,,,Write-In,0
 Allegany,West Almond,U.S. Senate,,,Write-In,0
 Allegany,Willing,U.S. Senate,,,Write-In,0
 Allegany,Wirt,U.S. Senate,,,Write-In,0
-Allegany,,U.S. Senate,,,Write-In,3
 Allegany,Alfred 1,U.S. Senate,,,Void,1
 Allegany,Alfred 2,U.S. Senate,,,Void,0
 Allegany,Allen,U.S. Senate,,,Void,0
@@ -768,7 +747,6 @@ Allegany,Wellsville 3,U.S. Senate,,,Void,0
 Allegany,West Almond,U.S. Senate,,,Void,0
 Allegany,Willing,U.S. Senate,,,Void,0
 Allegany,Wirt,U.S. Senate,,,Void,0
-Allegany,,U.S. Senate,,,Void,4
 Allegany,Alfred 1,U.S. Senate,,,Blank & Void,14
 Allegany,Alfred 2,U.S. Senate,,,Blank & Void,18
 Allegany,Allen,U.S. Senate,,,Blank & Void,12
@@ -803,7 +781,6 @@ Allegany,Wellsville 3,U.S. Senate,,,Blank & Void,47
 Allegany,West Almond,U.S. Senate,,,Blank & Void,4
 Allegany,Willing,U.S. Senate,,,Blank & Void,31
 Allegany,Wirt,U.S. Senate,,,Blank & Void,22
-Allegany,,U.S. Senate,,,Blank & Void,1008
 Allegany,Alfred 1,U.S. Senate,,,Ballots Cast,395
 Allegany,Alfred 2,U.S. Senate,,,Ballots Cast,515
 Allegany,Allen,U.S. Senate,,,Ballots Cast,155
@@ -838,7 +815,6 @@ Allegany,Wellsville 3,U.S. Senate,,,Ballots Cast,898
 Allegany,West Almond,U.S. Senate,,,Ballots Cast,138
 Allegany,Willing,U.S. Senate,,,Ballots Cast,542
 Allegany,Wirt,U.S. Senate,,,Ballots Cast,376
-Allegany,,U.S. Senate,,,Ballots Cast,17073
 Allegany,Alfred 1,U.S. House,23,DEM,Shinagawa,244
 Allegany,Alfred 2,U.S. House,23,DEM,Shinagawa,228
 Allegany,Allen,U.S. House,23,DEM,Shinagawa,37
@@ -873,7 +849,6 @@ Allegany,Wellsville 3,U.S. House,23,DEM,Shinagawa,258
 Allegany,West Almond,U.S. House,23,DEM,Shinagawa,48
 Allegany,Willing,U.S. House,23,DEM,Shinagawa,138
 Allegany,Wirt,U.S. House,23,DEM,Shinagawa,86
-Allegany,,U.S. House,23,DEM,Shinagawa,5190
 Allegany,Alfred 1,U.S. House,23,REP,Reed,82
 Allegany,Alfred 2,U.S. House,23,REP,Reed,214
 Allegany,Allen,U.S. House,23,REP,Reed,94
@@ -908,7 +883,6 @@ Allegany,Wellsville 3,U.S. House,23,REP,Reed,521
 Allegany,West Almond,U.S. House,23,REP,Reed,74
 Allegany,Willing,U.S. House,23,REP,Reed,325
 Allegany,Wirt,U.S. House,23,REP,Reed,219
-Allegany,,U.S. House,23,REP,Reed,9003
 Allegany,Alfred 1,U.S. House,23,CON,Reed,15
 Allegany,Alfred 2,U.S. House,23,CON,Reed,32
 Allegany,Allen,U.S. House,23,CON,Reed,6
@@ -943,7 +917,6 @@ Allegany,Wellsville 3,U.S. House,23,CON,Reed,30
 Allegany,West Almond,U.S. House,23,CON,Reed,7
 Allegany,Willing,U.S. House,23,CON,Reed,27
 Allegany,Wirt,U.S. House,23,CON,Reed,32
-Allegany,,U.S. House,23,CON,Reed,1062
 Allegany,Alfred 1,U.S. House,23,WOR,Shinagawa,29
 Allegany,Alfred 2,U.S. House,23,WOR,Shinagawa,20
 Allegany,Allen,U.S. House,23,WOR,Shinagawa,7
@@ -978,7 +951,6 @@ Allegany,Wellsville 3,U.S. House,23,WOR,Shinagawa,38
 Allegany,West Almond,U.S. House,23,WOR,Shinagawa,5
 Allegany,Willing,U.S. House,23,WOR,Shinagawa,17
 Allegany,Wirt,U.S. House,23,WOR,Shinagawa,14
-Allegany,,U.S. House,23,WOR,Shinagawa,607
 Allegany,Alfred 1,U.S. House,23,IND,Reed,3
 Allegany,Alfred 2,U.S. House,23,IND,Reed,3
 Allegany,Allen,U.S. House,23,IND,Reed,0
@@ -1013,7 +985,6 @@ Allegany,Wellsville 3,U.S. House,23,IND,Reed,11
 Allegany,West Almond,U.S. House,23,IND,Reed,0
 Allegany,Willing,U.S. House,23,IND,Reed,12
 Allegany,Wirt,U.S. House,23,IND,Reed,9
-Allegany,,U.S. House,23,IND,Reed,317
 Allegany,Alfred 1,U.S. House,23,,Write-In,2
 Allegany,Alfred 2,U.S. House,23,,Write-In,0
 Allegany,Allen,U.S. House,23,,Write-In,0
@@ -1048,7 +1019,6 @@ Allegany,Wellsville 3,U.S. House,23,,Write-In,0
 Allegany,West Almond,U.S. House,23,,Write-In,0
 Allegany,Willing,U.S. House,23,,Write-In,0
 Allegany,Wirt,U.S. House,23,,Write-In,0
-Allegany,,U.S. House,23,,Write-In,8
 Allegany,Alfred 1,U.S. House,23,,Void,1
 Allegany,Alfred 2,U.S. House,23,,Void,0
 Allegany,Allen,U.S. House,23,,Void,0
@@ -1083,7 +1053,6 @@ Allegany,Wellsville 3,U.S. House,23,,Void,0
 Allegany,West Almond,U.S. House,23,,Void,0
 Allegany,Willing,U.S. House,23,,Void,0
 Allegany,Wirt,U.S. House,23,,Void,0
-Allegany,,U.S. House,23,,Void,4
 Allegany,Alfred 1,U.S. House,23,,Blank & Void,19
 Allegany,Alfred 2,U.S. House,23,,Blank & Void,18
 Allegany,Allen,U.S. House,23,,Blank & Void,11
@@ -1118,7 +1087,6 @@ Allegany,Wellsville 3,U.S. House,23,,Blank & Void,40
 Allegany,West Almond,U.S. House,23,,Blank & Void,4
 Allegany,Willing,U.S. House,23,,Blank & Void,23
 Allegany,Wirt,U.S. House,23,,Blank & Void,16
-Allegany,,U.S. House,23,,Blank & Void,882
 Allegany,Alfred 1,U.S. House,23,,Ballots Cast,395
 Allegany,Alfred 2,U.S. House,23,,Ballots Cast,515
 Allegany,Allen,U.S. House,23,,Ballots Cast,155
@@ -1153,7 +1121,6 @@ Allegany,Wellsville 3,U.S. House,23,,Ballots Cast,898
 Allegany,West Almond,U.S. House,23,,Ballots Cast,138
 Allegany,Willing,U.S. House,23,,Ballots Cast,542
 Allegany,Wirt,U.S. House,23,,Ballots Cast,376
-Allegany,,U.S. House,23,,Ballots Cast,17073
 Allegany,Alfred 1,State Senate,,CON,Young,23
 Allegany,Alfred 2,State Senate,,CON,Young,40
 Allegany,Allen,State Senate,,CON,Young,9
@@ -1188,7 +1155,6 @@ Allegany,Wellsville 3,State Senate,,CON,Young,46
 Allegany,West Almond,State Senate,,CON,Young,12
 Allegany,Willing,State Senate,,CON,Young,33
 Allegany,Wirt,State Senate,,CON,Young,38
-Allegany,,State Senate,,CON,Young,1381
 Allegany,Alfred 1,State Senate,,REP,Young,140
 Allegany,Alfred 2,State Senate,,REP,Young,305
 Allegany,Allen,State Senate,,REP,Young,109
@@ -1223,7 +1189,6 @@ Allegany,Wellsville 3,State Senate,,REP,Young,685
 Allegany,West Almond,State Senate,,REP,Young,99
 Allegany,Willing,State Senate,,REP,Young,431
 Allegany,Wirt,State Senate,,REP,Young,289
-Allegany,,State Senate,,REP,Young,11969
 Allegany,Alfred 1,State Senate,,IND,Young,61
 Allegany,Alfred 2,State Senate,,IND,Young,44
 Allegany,Allen,State Senate,,IND,Young,6
@@ -1258,7 +1223,6 @@ Allegany,Wellsville 3,State Senate,,IND,Young,57
 Allegany,West Almond,State Senate,,IND,Young,9
 Allegany,Willing,State Senate,,IND,Young,30
 Allegany,Wirt,State Senate,,IND,Young,20
-Allegany,,State Senate,,IND,Young,1390
 Allegany,Alfred 1,State Senate,,,Write-In,6
 Allegany,Alfred 2,State Senate,,,Write-In,2
 Allegany,Allen,State Senate,,,Write-In,0
@@ -1293,7 +1257,6 @@ Allegany,Wellsville 3,State Senate,,,Write-In,1
 Allegany,West Almond,State Senate,,,Write-In,0
 Allegany,Willing,State Senate,,,Write-In,0
 Allegany,Wirt,State Senate,,,Write-In,0
-Allegany,,State Senate,,,Write-In,37
 Allegany,Alfred 1,State Senate,,,Void,1
 Allegany,Alfred 2,State Senate,,,Void,0
 Allegany,Allen,State Senate,,,Void,0
@@ -1328,7 +1291,6 @@ Allegany,Wellsville 3,State Senate,,,Void,0
 Allegany,West Almond,State Senate,,,Void,0
 Allegany,Willing,State Senate,,,Void,0
 Allegany,Wirt,State Senate,,,Void,0
-Allegany,,State Senate,,,Void,4
 Allegany,Alfred 1,State Senate,,,Blank & Void,164
 Allegany,Alfred 2,State Senate,,,Blank & Void,124
 Allegany,Allen,State Senate,,,Blank & Void,31
@@ -1363,7 +1325,6 @@ Allegany,Wellsville 3,State Senate,,,Blank & Void,109
 Allegany,West Almond,State Senate,,,Blank & Void,18
 Allegany,Willing,State Senate,,,Blank & Void,48
 Allegany,Wirt,State Senate,,,Blank & Void,29
-Allegany,,State Senate,,,Blank & Void,2292
 Allegany,Alfred 1,State Senate,,,Ballots Cast,395
 Allegany,Alfred 2,State Senate,,,Ballots Cast,515
 Allegany,Allen,State Senate,,,Ballots Cast,155
@@ -1398,7 +1359,6 @@ Allegany,Wellsville 3,State Senate,,,Ballots Cast,898
 Allegany,West Almond,State Senate,,,Ballots Cast,138
 Allegany,Willing,State Senate,,,Ballots Cast,542
 Allegany,Wirt,State Senate,,,Ballots Cast,376
-Allegany,,State Senate,,,Ballots Cast,17073
 Allegany,Alfred 1,State Assembly,148,DEM,Brown,227
 Allegany,Alfred 2,State Assembly,148,DEM,Brown,190
 Allegany,Allen,State Assembly,148,DEM,Brown,35
@@ -1433,7 +1393,6 @@ Allegany,Wellsville 3,State Assembly,148,DEM,Brown,160
 Allegany,West Almond,State Assembly,148,DEM,Brown,42
 Allegany,Willing,State Assembly,148,DEM,Brown,112
 Allegany,Wirt,State Assembly,148,DEM,Brown,77
-Allegany,,State Assembly,148,DEM,Brown,4408
 Allegany,Alfred 1,State Assembly,148,REP,Giglio,89
 Allegany,Alfred 2,State Assembly,148,REP,Giglio,221
 Allegany,Allen,State Assembly,148,REP,Giglio,95
@@ -1468,7 +1427,6 @@ Allegany,Wellsville 3,State Assembly,148,REP,Giglio,565
 Allegany,West Almond,State Assembly,148,REP,Giglio,69
 Allegany,Willing,State Assembly,148,REP,Giglio,342
 Allegany,Wirt,State Assembly,148,REP,Giglio,221
-Allegany,,State Assembly,148,REP,Giglio,9266
 Allegany,Alfred 1,State Assembly,148,CON,Giglio,13
 Allegany,Alfred 2,State Assembly,148,CON,Giglio,34
 Allegany,Allen,State Assembly,148,CON,Giglio,8
@@ -1503,7 +1461,6 @@ Allegany,Wellsville 3,State Assembly,148,CON,Giglio,30
 Allegany,West Almond,State Assembly,148,CON,Giglio,9
 Allegany,Willing,State Assembly,148,CON,Giglio,26
 Allegany,Wirt,State Assembly,148,CON,Giglio,29
-Allegany,,State Assembly,148,CON,Giglio,1063
 Allegany,Alfred 1,State Assembly,148,WOR,Brown,26
 Allegany,Alfred 2,State Assembly,148,WOR,Brown,18
 Allegany,Allen,State Assembly,148,WOR,Brown,4
@@ -1538,7 +1495,6 @@ Allegany,Wellsville 3,State Assembly,148,WOR,Brown,29
 Allegany,West Almond,State Assembly,148,WOR,Brown,6
 Allegany,Willing,State Assembly,148,WOR,Brown,15
 Allegany,Wirt,State Assembly,148,WOR,Brown,17
-Allegany,,State Assembly,148,WOR,Brown,560
 Allegany,Alfred 1,State Assembly,148,IND,Giglio,5
 Allegany,Alfred 2,State Assembly,148,IND,Giglio,7
 Allegany,Allen,State Assembly,148,IND,Giglio,2
@@ -1573,7 +1529,6 @@ Allegany,Wellsville 3,State Assembly,148,IND,Giglio,17
 Allegany,West Almond,State Assembly,148,IND,Giglio,1
 Allegany,Willing,State Assembly,148,IND,Giglio,13
 Allegany,Wirt,State Assembly,148,IND,Giglio,20
-Allegany,,State Assembly,148,IND,Giglio,415
 Allegany,Alfred 1,State Assembly,148,,Write-In,2
 Allegany,Alfred 2,State Assembly,148,,Write-In,0
 Allegany,Allen,State Assembly,148,,Write-In,0
@@ -1608,7 +1563,6 @@ Allegany,Wellsville 3,State Assembly,148,,Write-In,0
 Allegany,West Almond,State Assembly,148,,Write-In,0
 Allegany,Willing,State Assembly,148,,Write-In,0
 Allegany,Wirt,State Assembly,148,,Write-In,0
-Allegany,,State Assembly,148,,Write-In,9
 Allegany,Alfred 1,State Assembly,148,,Void,1
 Allegany,Alfred 2,State Assembly,148,,Void,0
 Allegany,Allen,State Assembly,148,,Void,0
@@ -1643,7 +1597,6 @@ Allegany,Wellsville 3,State Assembly,148,,Void,0
 Allegany,West Almond,State Assembly,148,,Void,0
 Allegany,Willing,State Assembly,148,,Void,0
 Allegany,Wirt,State Assembly,148,,Void,0
-Allegany,,State Assembly,148,,Void,4
 Allegany,Alfred 1,State Assembly,148,,Blank & Void,32
 Allegany,Alfred 2,State Assembly,148,,Blank & Void,45
 Allegany,Allen,State Assembly,148,,Blank & Void,11
@@ -1678,7 +1631,6 @@ Allegany,Wellsville 3,State Assembly,148,,Blank & Void,97
 Allegany,West Almond,State Assembly,148,,Blank & Void,11
 Allegany,Willing,State Assembly,148,,Blank & Void,34
 Allegany,Wirt,State Assembly,148,,Blank & Void,12
-Allegany,,State Assembly,148,,Blank & Void,1348
 Allegany,Alfred 1,State Assembly,148,,Ballots Cast,395
 Allegany,Alfred 2,State Assembly,148,,Ballots Cast,515
 Allegany,Allen,State Assembly,148,,Ballots Cast,155
@@ -1713,4 +1665,3 @@ Allegany,Wellsville 3,State Assembly,148,,Ballots Cast,898
 Allegany,West Almond,State Assembly,148,,Ballots Cast,138
 Allegany,Willing,State Assembly,148,,Ballots Cast,542
 Allegany,Wirt,State Assembly,148,,Ballots Cast,376
-Allegany,,State Assembly,148,,Ballots Cast,17073

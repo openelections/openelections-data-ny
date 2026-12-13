@@ -16,7 +16,6 @@ Schuyler,ORANGE,US President,,DEM,Barack Obama,202
 Schuyler,READING 1,US President,,DEM,Barack Obama,123
 Schuyler,READING 2,US President,,DEM,Barack Obama,203
 Schuyler,TYRONE,US President,,DEM,Barack Obama,270
-Schuyler,,US President,,DEM,Barack Obama,3444
 Schuyler,CATHARINE,US President,,REP,Mitt Romney,338
 Schuyler,CAYUTA,US President,,REP,Mitt Romney,123
 Schuyler,DIX 1,US President,,REP,Mitt Romney,102
@@ -34,7 +33,6 @@ Schuyler,ORANGE,US President,,REP,Mitt Romney,310
 Schuyler,READING 1,US President,,REP,Mitt Romney,200
 Schuyler,READING 2,US President,,REP,Mitt Romney,234
 Schuyler,TYRONE,US President,,REP,Mitt Romney,366
-Schuyler,,US President,,REP,Mitt Romney,3798
 Schuyler,CATHARINE,US President,,CON,Mitt Romney,51
 Schuyler,CAYUTA,US President,,CON,Mitt Romney,17
 Schuyler,DIX 1,US President,,CON,Mitt Romney,7
@@ -52,7 +50,6 @@ Schuyler,ORANGE,US President,,CON,Mitt Romney,33
 Schuyler,READING 1,US President,,CON,Mitt Romney,25
 Schuyler,READING 2,US President,,CON,Mitt Romney,37
 Schuyler,TYRONE,US President,,CON,Mitt Romney,35
-Schuyler,,US President,,CON,Mitt Romney,483
 Schuyler,CATHARINE,US President,,WOR,Barack Obama,26
 Schuyler,CAYUTA,US President,,WOR,Barack Obama,2
 Schuyler,DIX 1,US President,,WOR,Barack Obama,10
@@ -70,7 +67,6 @@ Schuyler,ORANGE,US President,,WOR,Barack Obama,7
 Schuyler,READING 1,US President,,WOR,Barack Obama,7
 Schuyler,READING 2,US President,,WOR,Barack Obama,12
 Schuyler,TYRONE,US President,,WOR,Barack Obama,12
-Schuyler,,US President,,WOR,Barack Obama,230
 Schuyler,CATHARINE,US President,,GRE,Jill Stein,5
 Schuyler,CAYUTA,US President,,GRE,Jill Stein,1
 Schuyler,DIX 1,US President,,GRE,Jill Stein,2
@@ -88,7 +84,6 @@ Schuyler,ORANGE,US President,,GRE,Jill Stein,3
 Schuyler,READING 1,US President,,GRE,Jill Stein,1
 Schuyler,READING 2,US President,,GRE,Jill Stein,5
 Schuyler,TYRONE,US President,,GRE,Jill Stein,6
-Schuyler,,US President,,GRE,Jill Stein,75
 Schuyler,CATHARINE,US President,,PSL,Peta Lindsay,0
 Schuyler,CAYUTA,US President,,PSL,Peta Lindsay,0
 Schuyler,DIX 1,US President,,PSL,Peta Lindsay,0
@@ -106,7 +101,6 @@ Schuyler,ORANGE,US President,,PSL,Peta Lindsay,0
 Schuyler,READING 1,US President,,PSL,Peta Lindsay,0
 Schuyler,READING 2,US President,,PSL,Peta Lindsay,0
 Schuyler,TYRONE,US President,,PSL,Peta Lindsay,1
-Schuyler,,US President,,PSL,Peta Lindsay,1
 Schuyler,CATHARINE,US President,,LIB,Gary Johnson,7
 Schuyler,CAYUTA,US President,,LIB,Gary Johnson,3
 Schuyler,DIX 1,US President,,LIB,Gary Johnson,2
@@ -124,7 +118,6 @@ Schuyler,ORANGE,US President,,LIB,Gary Johnson,8
 Schuyler,READING 1,US President,,LIB,Gary Johnson,3
 Schuyler,READING 2,US President,,LIB,Gary Johnson,0
 Schuyler,TYRONE,US President,,LIB,Gary Johnson,5
-Schuyler,,US President,,LIB,Gary Johnson,80
 Schuyler,CATHARINE,US President,,CSP,Virgil Goode,2
 Schuyler,CAYUTA,US President,,CSP,Virgil Goode,1
 Schuyler,DIX 1,US President,,CSP,Virgil Goode,1
@@ -142,7 +135,6 @@ Schuyler,ORANGE,US President,,CSP,Virgil Goode,3
 Schuyler,READING 1,US President,,CSP,Virgil Goode,1
 Schuyler,READING 2,US President,,CSP,Virgil Goode,0
 Schuyler,TYRONE,US President,,CSP,Virgil Goode,1
-Schuyler,,US President,,CSP,Virgil Goode,19
 Schuyler,CATHARINE,US President,,,Write-Ins,2
 Schuyler,CAYUTA,US President,,,Write-Ins,0
 Schuyler,DIX 1,US President,,,Write-Ins,2
@@ -160,7 +152,6 @@ Schuyler,ORANGE,US President,,,Write-Ins,0
 Schuyler,READING 1,US President,,,Write-Ins,2
 Schuyler,READING 2,US President,,,Write-Ins,1
 Schuyler,TYRONE,US President,,,Write-Ins,0
-Schuyler,,US President,,,Write-Ins,16
 Schuyler,CATHARINE,US President,,,Blank or Void,2
 Schuyler,CAYUTA,US President,,,Blank or Void,1
 Schuyler,DIX 1,US President,,,Blank or Void,1
@@ -178,7 +169,6 @@ Schuyler,ORANGE,US President,,,Blank or Void,8
 Schuyler,READING 1,US President,,,Blank or Void,0
 Schuyler,READING 2,US President,,,Blank or Void,1
 Schuyler,TYRONE,US President,,,Blank or Void,4
-Schuyler,,US President,,,Blank or Void,47
 Schuyler,CATHARINE,US President,,,Ballots Cast,721
 Schuyler,CAYUTA,US President,,,Ballots Cast,232
 Schuyler,DIX 1,US President,,,Ballots Cast,262
@@ -196,7 +186,6 @@ Schuyler,ORANGE,US President,,,Ballots Cast,574
 Schuyler,READING 1,US President,,,Ballots Cast,362
 Schuyler,READING 2,US President,,,Ballots Cast,493
 Schuyler,TYRONE,US President,,,Ballots Cast,700
-Schuyler,,US President,,,Ballots Cast,8193
 Schuyler,CATHARINE,U.S. Senate,,DEM,Kirsten E. Gillibrand,308
 Schuyler,CAYUTA,U.S. Senate,,DEM,Kirsten E. Gillibrand,102
 Schuyler,DIX 1,U.S. Senate,,DEM,Kirsten E. Gillibrand,148
@@ -214,7 +203,6 @@ Schuyler,ORANGE,U.S. Senate,,DEM,Kirsten E. Gillibrand,226
 Schuyler,READING 1,U.S. Senate,,DEM,Kirsten E. Gillibrand,141
 Schuyler,READING 2,U.S. Senate,,DEM,Kirsten E. Gillibrand,240
 Schuyler,TYRONE,U.S. Senate,,DEM,Kirsten E. Gillibrand,292
-Schuyler,,U.S. Senate,,DEM,Kirsten E. Gillibrand,3750
 Schuyler,CATHARINE,U.S. Senate,,REP,Wendy Long,251
 Schuyler,CAYUTA,U.S. Senate,,REP,Wendy Long,70
 Schuyler,DIX 1,U.S. Senate,,REP,Wendy Long,68
@@ -232,8 +220,7 @@ Schuyler,ORANGE,U.S. Senate,,REP,Wendy Long,222
 Schuyler,READING 1,U.S. Senate,,REP,Wendy Long,157
 Schuyler,READING 2,U.S. Senate,,REP,Wendy Long,169
 Schuyler,TYRONE,U.S. Senate,,REP,Wendy Long,275
-Schuyler,,U.S. Senate,,REP,Wendy Long,2732
-Schuyler,CATHARINE,U.S. Senate,,CON,Wendy Long,42
+Schuyler,CATHARINE,U.S. Senate,,CON,Wendy Long,0
 Schuyler,CAYUTA,U.S. Senate,,CON,Wendy Long,16
 Schuyler,DIX 1,U.S. Senate,,CON,Wendy Long,9
 Schuyler,DIX 2,U.S. Senate,,CON,Wendy Long,23
@@ -250,7 +237,6 @@ Schuyler,ORANGE,U.S. Senate,,CON,Wendy Long,34
 Schuyler,READING 1,U.S. Senate,,CON,Wendy Long,21
 Schuyler,READING 2,U.S. Senate,,CON,Wendy Long,24
 Schuyler,TYRONE,U.S. Senate,,CON,Wendy Long,37
-Schuyler,,U.S. Senate,,CON,Wendy Long,375
 Schuyler,CATHARINE,U.S. Senate,,WOR,Kirsten E. Gillibrand,51
 Schuyler,CAYUTA,U.S. Senate,,WOR,Kirsten E. Gillibrand,15
 Schuyler,DIX 1,U.S. Senate,,WOR,Kirsten E. Gillibrand,14
@@ -268,7 +254,6 @@ Schuyler,ORANGE,U.S. Senate,,WOR,Kirsten E. Gillibrand,29
 Schuyler,READING 1,U.S. Senate,,WOR,Kirsten E. Gillibrand,15
 Schuyler,READING 2,U.S. Senate,,WOR,Kirsten E. Gillibrand,21
 Schuyler,TYRONE,U.S. Senate,,WOR,Kirsten E. Gillibrand,31
-Schuyler,,U.S. Senate,,WOR,Kirsten E. Gillibrand,478
 Schuyler,CATHARINE,U.S. Senate,,IND,Kirsten E. Gillibrand,24
 Schuyler,CAYUTA,U.S. Senate,,IND,Kirsten E. Gillibrand,11
 Schuyler,DIX 1,U.S. Senate,,IND,Kirsten E. Gillibrand,5
@@ -286,7 +271,6 @@ Schuyler,ORANGE,U.S. Senate,,IND,Kirsten E. Gillibrand,16
 Schuyler,READING 1,U.S. Senate,,IND,Kirsten E. Gillibrand,8
 Schuyler,READING 2,U.S. Senate,,IND,Kirsten E. Gillibrand,8
 Schuyler,TYRONE,U.S. Senate,,IND,Kirsten E. Gillibrand,25
-Schuyler,,U.S. Senate,,IND,Kirsten E. Gillibrand,228
 Schuyler,CATHARINE,U.S. Senate,,GRE,Colia Clark,7
 Schuyler,CAYUTA,U.S. Senate,,GRE,Colia Clark,3
 Schuyler,DIX 1,U.S. Senate,,GRE,Colia Clark,3
@@ -304,7 +288,6 @@ Schuyler,ORANGE,U.S. Senate,,GRE,Colia Clark,4
 Schuyler,READING 1,U.S. Senate,,GRE,Colia Clark,2
 Schuyler,READING 2,U.S. Senate,,GRE,Colia Clark,4
 Schuyler,TYRONE,U.S. Senate,,GRE,Colia Clark,3
-Schuyler,,U.S. Senate,,GRE,Colia Clark,74
 Schuyler,CATHARINE,U.S. Senate,,LIB,Chris Edes,5
 Schuyler,CAYUTA,U.S. Senate,,LIB,Chris Edes,0
 Schuyler,DIX 1,U.S. Senate,,LIB,Chris Edes,2
@@ -322,7 +305,6 @@ Schuyler,ORANGE,U.S. Senate,,LIB,Chris Edes,2
 Schuyler,READING 1,U.S. Senate,,LIB,Chris Edes,4
 Schuyler,READING 2,U.S. Senate,,LIB,Chris Edes,1
 Schuyler,TYRONE,U.S. Senate,,LIB,Chris Edes,5
-Schuyler,,U.S. Senate,,LIB,Chris Edes,53
 Schuyler,CATHARINE,U.S. Senate,,CSP,John Mangelli,4
 Schuyler,CAYUTA,U.S. Senate,,CSP,John Mangelli,1
 Schuyler,DIX 1,U.S. Senate,,CSP,John Mangelli,1
@@ -340,7 +322,6 @@ Schuyler,ORANGE,U.S. Senate,,CSP,John Mangelli,5
 Schuyler,READING 1,U.S. Senate,,CSP,John Mangelli,4
 Schuyler,READING 2,U.S. Senate,,CSP,John Mangelli,2
 Schuyler,TYRONE,U.S. Senate,,CSP,John Mangelli,4
-Schuyler,,U.S. Senate,,CSP,John Mangelli,40
 Schuyler,CATHARINE,U.S. Senate,,,Write-Ins,0
 Schuyler,CAYUTA,U.S. Senate,,,Write-Ins,0
 Schuyler,DIX 1,U.S. Senate,,,Write-Ins,0
@@ -358,7 +339,6 @@ Schuyler,ORANGE,U.S. Senate,,,Write-Ins,0
 Schuyler,READING 1,U.S. Senate,,,Write-Ins,0
 Schuyler,READING 2,U.S. Senate,,,Write-Ins,0
 Schuyler,TYRONE,U.S. Senate,,,Write-Ins,0
-Schuyler,,U.S. Senate,,,Write-Ins,4
 Schuyler,CATHARINE,U.S. Senate,,,Blank or Void,71
 Schuyler,CAYUTA,U.S. Senate,,,Blank or Void,14
 Schuyler,DIX 1,U.S. Senate,,,Blank or Void,12
@@ -376,7 +356,6 @@ Schuyler,ORANGE,U.S. Senate,,,Blank or Void,36
 Schuyler,READING 1,U.S. Senate,,,Blank or Void,10
 Schuyler,READING 2,U.S. Senate,,,Blank or Void,24
 Schuyler,TYRONE,U.S. Senate,,,Blank or Void,28
-Schuyler,,U.S. Senate,,,Blank or Void,459
 Schuyler,CATHARINE,U.S. Senate,,,Ballots Cast,721
 Schuyler,CAYUTA,U.S. Senate,,,Ballots Cast,232
 Schuyler,DIX 1,U.S. Senate,,,Ballots Cast,262
@@ -394,7 +373,6 @@ Schuyler,ORANGE,U.S. Senate,,,Ballots Cast,574
 Schuyler,READING 1,U.S. Senate,,,Ballots Cast,362
 Schuyler,READING 2,U.S. Senate,,,Ballots Cast,493
 Schuyler,TYRONE,U.S. Senate,,,Ballots Cast,700
-Schuyler,,U.S. Senate,,,Ballots Cast,8193
 Schuyler,CATHARINE,State Supreme Court,6,REP,Kevin M. Doud,477
 Schuyler,CAYUTA,State Supreme Court,6,REP,Kevin M. Doud,152
 Schuyler,DIX 1,State Supreme Court,6,REP,Kevin M. Doud,143
@@ -412,7 +390,6 @@ Schuyler,ORANGE,State Supreme Court,6,REP,Kevin M. Doud,366
 Schuyler,READING 1,State Supreme Court,6,REP,Kevin M. Doud,255
 Schuyler,READING 2,State Supreme Court,6,REP,Kevin M. Doud,312
 Schuyler,TYRONE,State Supreme Court,6,REP,Kevin M. Doud,461
-Schuyler,,State Supreme Court,6,REP,Kevin M. Doud,4963
 Schuyler,CATHARINE,State Supreme Court,6,,Write-Ins,6
 Schuyler,CAYUTA,State Supreme Court,6,,Write-Ins,1
 Schuyler,DIX 1,State Supreme Court,6,,Write-Ins,1
@@ -430,7 +407,6 @@ Schuyler,ORANGE,State Supreme Court,6,,Write-Ins,0
 Schuyler,READING 1,State Supreme Court,6,,Write-Ins,0
 Schuyler,READING 2,State Supreme Court,6,,Write-Ins,1
 Schuyler,TYRONE,State Supreme Court,6,,Write-Ins,0
-Schuyler,,State Supreme Court,6,,Write-Ins,31
 Schuyler,CATHARINE,State Supreme Court,6,,Blank or Void,238
 Schuyler,CAYUTA,State Supreme Court,6,,Blank or Void,79
 Schuyler,DIX 1,State Supreme Court,6,,Blank or Void,118
@@ -448,7 +424,6 @@ Schuyler,ORANGE,State Supreme Court,6,,Blank or Void,208
 Schuyler,READING 1,State Supreme Court,6,,Blank or Void,107
 Schuyler,READING 2,State Supreme Court,6,,Blank or Void,180
 Schuyler,TYRONE,State Supreme Court,6,,Blank or Void,239
-Schuyler,,State Supreme Court,6,,Blank or Void,3199
 Schuyler,CATHARINE,State Supreme Court,6,,Ballots Cast,721
 Schuyler,CAYUTA,State Supreme Court,6,,Ballots Cast,232
 Schuyler,DIX 1,State Supreme Court,6,,Ballots Cast,262
@@ -466,7 +441,6 @@ Schuyler,ORANGE,State Supreme Court,6,,Ballots Cast,574
 Schuyler,READING 1,State Supreme Court,6,,Ballots Cast,362
 Schuyler,READING 2,State Supreme Court,6,,Ballots Cast,493
 Schuyler,TYRONE,State Supreme Court,6,,Ballots Cast,700
-Schuyler,,State Supreme Court,6,,Ballots Cast,8193
 Schuyler,CATHARINE,U.S. House,23,DEM,Nate Shinagawa,258
 Schuyler,CAYUTA,U.S. House,23,DEM,Nate Shinagawa,77
 Schuyler,DIX 1,U.S. House,23,DEM,Nate Shinagawa,120
@@ -484,7 +458,6 @@ Schuyler,ORANGE,U.S. House,23,DEM,Nate Shinagawa,178
 Schuyler,READING 1,U.S. House,23,DEM,Nate Shinagawa,115
 Schuyler,READING 2,U.S. House,23,DEM,Nate Shinagawa,205
 Schuyler,TYRONE,U.S. House,23,DEM,Nate Shinagawa,244
-Schuyler,,U.S. House,23,DEM,Nate Shinagawa,3230
 Schuyler,CATHARINE,U.S. House,23,REP,"Thomas W. Reed, II",333
 Schuyler,CAYUTA,U.S. House,23,REP,"Thomas W. Reed, II",125
 Schuyler,DIX 1,U.S. House,23,REP,"Thomas W. Reed, II",95
@@ -502,7 +475,6 @@ Schuyler,ORANGE,U.S. House,23,REP,"Thomas W. Reed, II",296
 Schuyler,READING 1,U.S. House,23,REP,"Thomas W. Reed, II",193
 Schuyler,READING 2,U.S. House,23,REP,"Thomas W. Reed, II",215
 Schuyler,TYRONE,U.S. House,23,REP,"Thomas W. Reed, II",354
-Schuyler,,U.S. House,23,REP,"Thomas W. Reed, II",3645
 Schuyler,CATHARINE,U.S. House,23,CON,"Thomas W. Reed, II",46
 Schuyler,CAYUTA,U.S. House,23,CON,"Thomas W. Reed, II",13
 Schuyler,DIX 1,U.S. House,23,CON,"Thomas W. Reed, II",11
@@ -520,7 +492,6 @@ Schuyler,ORANGE,U.S. House,23,CON,"Thomas W. Reed, II",40
 Schuyler,READING 1,U.S. House,23,CON,"Thomas W. Reed, II",29
 Schuyler,READING 2,U.S. House,23,CON,"Thomas W. Reed, II",29
 Schuyler,TYRONE,U.S. House,23,CON,"Thomas W. Reed, II",34
-Schuyler,,U.S. House,23,CON,"Thomas W. Reed, II",465
 Schuyler,CATHARINE,U.S. House,23,WOR,Nate Shinagawa,43
 Schuyler,CAYUTA,U.S. House,23,WOR,Nate Shinagawa,12
 Schuyler,DIX 1,U.S. House,23,WOR,Nate Shinagawa,17
@@ -538,7 +509,6 @@ Schuyler,ORANGE,U.S. House,23,WOR,Nate Shinagawa,29
 Schuyler,READING 1,U.S. House,23,WOR,Nate Shinagawa,12
 Schuyler,READING 2,U.S. House,23,WOR,Nate Shinagawa,22
 Schuyler,TYRONE,U.S. House,23,WOR,Nate Shinagawa,33
-Schuyler,,U.S. House,23,WOR,Nate Shinagawa,431
 Schuyler,CATHARINE,U.S. House,23,IND,"Thomas W. Reed, II",21
 Schuyler,CAYUTA,U.S. House,23,IND,"Thomas W. Reed, II",5
 Schuyler,DIX 1,U.S. House,23,IND,"Thomas W. Reed, II",5
@@ -556,7 +526,6 @@ Schuyler,ORANGE,U.S. House,23,IND,"Thomas W. Reed, II",21
 Schuyler,READING 1,U.S. House,23,IND,"Thomas W. Reed, II",5
 Schuyler,READING 2,U.S. House,23,IND,"Thomas W. Reed, II",10
 Schuyler,TYRONE,U.S. House,23,IND,"Thomas W. Reed, II",15
-Schuyler,,U.S. House,23,IND,"Thomas W. Reed, II",195
 Schuyler,CATHARINE,U.S. House,23,,Write-Ins,0
 Schuyler,CAYUTA,U.S. House,23,,Write-Ins,0
 Schuyler,DIX 1,U.S. House,23,,Write-Ins,0
@@ -574,7 +543,6 @@ Schuyler,ORANGE,U.S. House,23,,Write-Ins,0
 Schuyler,READING 1,U.S. House,23,,Write-Ins,0
 Schuyler,READING 2,U.S. House,23,,Write-Ins,1
 Schuyler,TYRONE,U.S. House,23,,Write-Ins,0
-Schuyler,,U.S. House,23,,Write-Ins,3
 Schuyler,CATHARINE,U.S. House,23,,Blank or Void,20
 Schuyler,CAYUTA,U.S. House,23,,Blank or Void,0
 Schuyler,DIX 1,U.S. House,23,,Blank or Void,14
@@ -592,7 +560,6 @@ Schuyler,ORANGE,U.S. House,23,,Blank or Void,10
 Schuyler,READING 1,U.S. House,23,,Blank or Void,8
 Schuyler,READING 2,U.S. House,23,,Blank or Void,11
 Schuyler,TYRONE,U.S. House,23,,Blank or Void,20
-Schuyler,,U.S. House,23,,Blank or Void,224
 Schuyler,CATHARINE,U.S. House,23,,Ballots Cast,721
 Schuyler,CAYUTA,U.S. House,23,,Ballots Cast,232
 Schuyler,DIX 1,U.S. House,23,,Ballots Cast,262
@@ -610,7 +577,6 @@ Schuyler,ORANGE,U.S. House,23,,Ballots Cast,574
 Schuyler,READING 1,U.S. House,23,,Ballots Cast,362
 Schuyler,READING 2,U.S. House,23,,Ballots Cast,493
 Schuyler,TYRONE,U.S. House,23,,Ballots Cast,700
-Schuyler,,U.S. House,23,,Ballots Cast,8193
 Schuyler,CATHARINE,State Senate,58,REP,Thomas F. O'Mara,438
 Schuyler,CAYUTA,State Senate,58,REP,Thomas F. O'Mara,149
 Schuyler,DIX 1,State Senate,58,REP,Thomas F. O'Mara,133
@@ -628,7 +594,6 @@ Schuyler,ORANGE,State Senate,58,REP,Thomas F. O'Mara,344
 Schuyler,READING 1,State Senate,58,REP,Thomas F. O'Mara,239
 Schuyler,READING 2,State Senate,58,REP,Thomas F. O'Mara,291
 Schuyler,TYRONE,State Senate,58,REP,Thomas F. O'Mara,425
-Schuyler,,State Senate,58,REP,Thomas F. O'Mara,4564
 Schuyler,CATHARINE,State Senate,58,CON,Thomas F. O'Mara,63
 Schuyler,CAYUTA,State Senate,58,CON,Thomas F. O'Mara,19
 Schuyler,DIX 1,State Senate,58,CON,Thomas F. O'Mara,15
@@ -646,7 +611,6 @@ Schuyler,ORANGE,State Senate,58,CON,Thomas F. O'Mara,58
 Schuyler,READING 1,State Senate,58,CON,Thomas F. O'Mara,32
 Schuyler,READING 2,State Senate,58,CON,Thomas F. O'Mara,44
 Schuyler,TYRONE,State Senate,58,CON,Thomas F. O'Mara,54
-Schuyler,,State Senate,58,CON,Thomas F. O'Mara,642
 Schuyler,CATHARINE,State Senate,58,IND,Thomas F. O'Mara,69
 Schuyler,CAYUTA,State Senate,58,IND,Thomas F. O'Mara,17
 Schuyler,DIX 1,State Senate,58,IND,Thomas F. O'Mara,33
@@ -664,7 +628,6 @@ Schuyler,ORANGE,State Senate,58,IND,Thomas F. O'Mara,41
 Schuyler,READING 1,State Senate,58,IND,Thomas F. O'Mara,19
 Schuyler,READING 2,State Senate,58,IND,Thomas F. O'Mara,42
 Schuyler,TYRONE,State Senate,58,IND,Thomas F. O'Mara,54
-Schuyler,,State Senate,58,IND,Thomas F. O'Mara,701
 Schuyler,CATHARINE,State Senate,58,,Write-Ins,2
 Schuyler,CAYUTA,State Senate,58,,Write-Ins,1
 Schuyler,DIX 1,State Senate,58,,Write-Ins,1
@@ -682,7 +645,6 @@ Schuyler,ORANGE,State Senate,58,,Write-Ins,1
 Schuyler,READING 1,State Senate,58,,Write-Ins,0
 Schuyler,READING 2,State Senate,58,,Write-Ins,0
 Schuyler,TYRONE,State Senate,58,,Write-Ins,0
-Schuyler,,State Senate,58,,Write-Ins,36
 Schuyler,CATHARINE,State Senate,58,,Blank or Void,149
 Schuyler,CAYUTA,State Senate,58,,Blank or Void,46
 Schuyler,DIX 1,State Senate,58,,Blank or Void,80
@@ -700,7 +662,6 @@ Schuyler,ORANGE,State Senate,58,,Blank or Void,130
 Schuyler,READING 1,State Senate,58,,Blank or Void,72
 Schuyler,READING 2,State Senate,58,,Blank or Void,116
 Schuyler,TYRONE,State Senate,58,,Blank or Void,167
-Schuyler,,State Senate,58,,Blank or Void,2250
 Schuyler,CATHARINE,State Senate,58,,Ballots Cast,721
 Schuyler,CAYUTA,State Senate,58,,Ballots Cast,232
 Schuyler,DIX 1,State Senate,58,,Ballots Cast,262
@@ -718,7 +679,6 @@ Schuyler,ORANGE,State Senate,58,,Ballots Cast,574
 Schuyler,READING 1,State Senate,58,,Ballots Cast,362
 Schuyler,READING 2,State Senate,58,,Ballots Cast,493
 Schuyler,TYRONE,State Senate,58,,Ballots Cast,700
-Schuyler,,State Senate,58,,Ballots Cast,8193
 Schuyler,CATHARINE,State Assembly,132,REP,Philip A. Palmesano,420
 Schuyler,CAYUTA,State Assembly,132,REP,Philip A. Palmesano,134
 Schuyler,DIX 1,State Assembly,132,REP,Philip A. Palmesano,124
@@ -736,7 +696,6 @@ Schuyler,ORANGE,State Assembly,132,REP,Philip A. Palmesano,333
 Schuyler,READING 1,State Assembly,132,REP,Philip A. Palmesano,225
 Schuyler,READING 2,State Assembly,132,REP,Philip A. Palmesano,290
 Schuyler,TYRONE,State Assembly,132,REP,Philip A. Palmesano,420
-Schuyler,,State Assembly,132,REP,Philip A. Palmesano,4366
 Schuyler,CATHARINE,State Assembly,132,CON,Philip A. Palmesano,60
 Schuyler,CAYUTA,State Assembly,132,CON,Philip A. Palmesano,21
 Schuyler,DIX 1,State Assembly,132,CON,Philip A. Palmesano,12
@@ -754,7 +713,6 @@ Schuyler,ORANGE,State Assembly,132,CON,Philip A. Palmesano,54
 Schuyler,READING 1,State Assembly,132,CON,Philip A. Palmesano,33
 Schuyler,READING 2,State Assembly,132,CON,Philip A. Palmesano,41
 Schuyler,TYRONE,State Assembly,132,CON,Philip A. Palmesano,54
-Schuyler,,State Assembly,132,CON,Philip A. Palmesano,642
 Schuyler,CATHARINE,State Assembly,132,IND,Philip A. Palmesano,72
 Schuyler,CAYUTA,State Assembly,132,IND,Philip A. Palmesano,17
 Schuyler,DIX 1,State Assembly,132,IND,Philip A. Palmesano,32
@@ -772,7 +730,6 @@ Schuyler,ORANGE,State Assembly,132,IND,Philip A. Palmesano,41
 Schuyler,READING 1,State Assembly,132,IND,Philip A. Palmesano,24
 Schuyler,READING 2,State Assembly,132,IND,Philip A. Palmesano,33
 Schuyler,TYRONE,State Assembly,132,IND,Philip A. Palmesano,57
-Schuyler,,State Assembly,132,IND,Philip A. Palmesano,699
 Schuyler,CATHARINE,State Assembly,132,,Write-Ins,2
 Schuyler,CAYUTA,State Assembly,132,,Write-Ins,2
 Schuyler,DIX 1,State Assembly,132,,Write-Ins,0
@@ -790,7 +747,6 @@ Schuyler,ORANGE,State Assembly,132,,Write-Ins,0
 Schuyler,READING 1,State Assembly,132,,Write-Ins,0
 Schuyler,READING 2,State Assembly,132,,Write-Ins,0
 Schuyler,TYRONE,State Assembly,132,,Write-Ins,0
-Schuyler,,State Assembly,132,,Write-Ins,32
 Schuyler,CATHARINE,State Assembly,132,,Blank or Void,167
 Schuyler,CAYUTA,State Assembly,132,,Blank or Void,58
 Schuyler,DIX 1,State Assembly,132,,Blank or Void,94
@@ -808,7 +764,6 @@ Schuyler,ORANGE,State Assembly,132,,Blank or Void,146
 Schuyler,READING 1,State Assembly,132,,Blank or Void,80
 Schuyler,READING 2,State Assembly,132,,Blank or Void,129
 Schuyler,TYRONE,State Assembly,132,,Blank or Void,169
-Schuyler,,State Assembly,132,,Blank or Void,2454
 Schuyler,CATHARINE,State Assembly,132,,Ballots Cast,721
 Schuyler,CAYUTA,State Assembly,132,,Ballots Cast,232
 Schuyler,DIX 1,State Assembly,132,,Ballots Cast,262
@@ -826,4 +781,3 @@ Schuyler,ORANGE,State Assembly,132,,Ballots Cast,574
 Schuyler,READING 1,State Assembly,132,,Ballots Cast,362
 Schuyler,READING 2,State Assembly,132,,Ballots Cast,493
 Schuyler,TYRONE,State Assembly,132,,Ballots Cast,700
-Schuyler,,State Assembly,132,,Ballots Cast,8193
