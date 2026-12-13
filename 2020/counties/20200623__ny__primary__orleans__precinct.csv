@@ -1,138 +1,422 @@
-﻿county,precinct,office,district,party,candidate,votes
-Orleans,Town of Albion 1-6,U.S. House,27,REP,"Stefan I. Mychajliw, Jr.",59
+county,precinct,office,district,party,candidate,votes
+Orleans,Town of Albion 1-6,U.S. House,27,REP,Stefan I. Mychajliw Jr.,59
 Orleans,Town of Albion 1-6,U.S. House,27,REP,Beth Parlato,85
 Orleans,Town of Albion 1-6,U.S. House,27,REP,Chris Jacobs,269
-Orleans,Town of Albion 1-6,U.S. House,27,REP,Undervotes,28
-Orleans,Town of Albion 1-6,U.S. House,27,REP,Overvotes,0
-Orleans,Town of Albion 1-6,U.S. House,27,REP,Write-ins,2
-Orleans,Town of Barre 1-2,U.S. House,27,REP,"Stefan I. Mychajliw, Jr.",24
+Orleans,Town of Albion 1-6,U.S. House,27,REP,Under Votes,28
+Orleans,Town of Albion 1-6,U.S. House,27,REP,Over Votes,0
+Orleans,Town of Albion 1-6,U.S. House,27,REP,Write-in,2
+Orleans,Town of Barre 1-2,U.S. House,27,REP,Stefan I. Mychajliw Jr.,24
 Orleans,Town of Barre 1-2,U.S. House,27,REP,Beth Parlato,52
 Orleans,Town of Barre 1-2,U.S. House,27,REP,Chris Jacobs,166
-Orleans,Town of Barre 1-2,U.S. House,27,REP,Undervotes,10
-Orleans,Town of Barre 1-2,U.S. House,27,REP,Overvotes,0
-Orleans,Town of Barre 1-2,U.S. House,27,REP,Write-ins,0
-Orleans,Town of Carlton 1-3,U.S. House,27,REP,"Stefan I. Mychajliw, Jr.",34
+Orleans,Town of Barre 1-2,U.S. House,27,REP,Under Votes,10
+Orleans,Town of Barre 1-2,U.S. House,27,REP,Over Votes,0
+Orleans,Town of Barre 1-2,U.S. House,27,REP,Write-in,0
+Orleans,Town of Carlton 1-3,U.S. House,27,REP,Stefan I. Mychajliw Jr.,34
 Orleans,Town of Carlton 1-3,U.S. House,27,REP,Beth Parlato,67
 Orleans,Town of Carlton 1-3,U.S. House,27,REP,Chris Jacobs,271
-Orleans,Town of Carlton 1-3,U.S. House,27,REP,Undervotes,14
-Orleans,Town of Carlton 1-3,U.S. House,27,REP,Overvotes,1
-Orleans,Town of Carlton 1-3,U.S. House,27,REP,Write-ins,0
-Orleans,Town of Clarendon 1-3,U.S. House,27,REP,"Stefan I. Mychajliw, Jr.",18
+Orleans,Town of Carlton 1-3,U.S. House,27,REP,Under Votes,14
+Orleans,Town of Carlton 1-3,U.S. House,27,REP,Over Votes,1
+Orleans,Town of Carlton 1-3,U.S. House,27,REP,Write-in,0
+Orleans,Town of Clarendon 1-3,U.S. House,27,REP,Stefan I. Mychajliw Jr.,18
 Orleans,Town of Clarendon 1-3,U.S. House,27,REP,Beth Parlato,58
 Orleans,Town of Clarendon 1-3,U.S. House,27,REP,Chris Jacobs,314
-Orleans,Town of Clarendon 1-3,U.S. House,27,REP,Undervotes,27
-Orleans,Town of Clarendon 1-3,U.S. House,27,REP,Overvotes,9
-Orleans,Town of Clarendon 1-3,U.S. House,27,REP,Write-ins,0
-Orleans,Town of Gaines 1-4,U.S. House,27,REP,"Stefan I. Mychajliw, Jr.",56
+Orleans,Town of Clarendon 1-3,U.S. House,27,REP,Under Votes,27
+Orleans,Town of Clarendon 1-3,U.S. House,27,REP,Over Votes,9
+Orleans,Town of Clarendon 1-3,U.S. House,27,REP,Write-in,0
+Orleans,Town of Gaines 1-4,U.S. House,27,REP,Stefan I. Mychajliw Jr.,56
 Orleans,Town of Gaines 1-4,U.S. House,27,REP,Beth Parlato,66
 Orleans,Town of Gaines 1-4,U.S. House,27,REP,Chris Jacobs,195
-Orleans,Town of Gaines 1-4,U.S. House,27,REP,Undervotes,11
-Orleans,Town of Gaines 1-4,U.S. House,27,REP,Overvotes,0
-Orleans,Town of Gaines 1-4,U.S. House,27,REP,Write-ins,1
-Orleans,Town of Kendall 1-3,U.S. House,27,REP,"Stefan I. Mychajliw, Jr.",7
+Orleans,Town of Gaines 1-4,U.S. House,27,REP,Under Votes,11
+Orleans,Town of Gaines 1-4,U.S. House,27,REP,Over Votes,0
+Orleans,Town of Gaines 1-4,U.S. House,27,REP,Write-in,1
+Orleans,Town of Kendall 1-3,U.S. House,27,REP,Stefan I. Mychajliw Jr.,7
 Orleans,Town of Kendall 1-3,U.S. House,27,REP,Beth Parlato,52
 Orleans,Town of Kendall 1-3,U.S. House,27,REP,Chris Jacobs,243
-Orleans,Town of Kendall 1-3,U.S. House,27,REP,Undervotes,44
-Orleans,Town of Kendall 1-3,U.S. House,27,REP,Overvotes,2
-Orleans,Town of Kendall 1-3,U.S. House,27,REP,Write-ins,0
-Orleans,"Town of Murray 1,2,4",U.S. House,27,REP,"Stefan I. Mychajliw, Jr.",19
+Orleans,Town of Kendall 1-3,U.S. House,27,REP,Under Votes,44
+Orleans,Town of Kendall 1-3,U.S. House,27,REP,Over Votes,2
+Orleans,Town of Kendall 1-3,U.S. House,27,REP,Write-in,0
+Orleans,"Town of Murray 1,2,4",U.S. House,27,REP,Stefan I. Mychajliw Jr.,19
 Orleans,"Town of Murray 1,2,4",U.S. House,27,REP,Beth Parlato,74
 Orleans,"Town of Murray 1,2,4",U.S. House,27,REP,Chris Jacobs,149
-Orleans,"Town of Murray 1,2,4",U.S. House,27,REP,Undervotes,16
-Orleans,"Town of Murray 1,2,4",U.S. House,27,REP,Overvotes,0
-Orleans,"Town of Murray 1,2,4",U.S. House,27,REP,Write-ins,2
-Orleans,Town of Murray 3,U.S. House,27,REP,"Stefan I. Mychajliw, Jr.",4
+Orleans,"Town of Murray 1,2,4",U.S. House,27,REP,Under Votes,16
+Orleans,"Town of Murray 1,2,4",U.S. House,27,REP,Over Votes,0
+Orleans,"Town of Murray 1,2,4",U.S. House,27,REP,Write-in,2
+Orleans,Town of Murray 3,U.S. House,27,REP,Stefan I. Mychajliw Jr.,4
 Orleans,Town of Murray 3,U.S. House,27,REP,Beth Parlato,11
 Orleans,Town of Murray 3,U.S. House,27,REP,Chris Jacobs,63
-Orleans,Town of Murray 3,U.S. House,27,REP,Undervotes,7
-Orleans,Town of Murray 3,U.S. House,27,REP,Overvotes,0
-Orleans,Town of Murray 3,U.S. House,27,REP,Write-ins,0
-Orleans,Town of Murray 5,U.S. House,27,REP,"Stefan I. Mychajliw, Jr.",7
+Orleans,Town of Murray 3,U.S. House,27,REP,Under Votes,7
+Orleans,Town of Murray 3,U.S. House,27,REP,Over Votes,0
+Orleans,Town of Murray 3,U.S. House,27,REP,Write-in,0
+Orleans,Town of Murray 5,U.S. House,27,REP,Stefan I. Mychajliw Jr.,7
 Orleans,Town of Murray 5,U.S. House,27,REP,Beth Parlato,15
 Orleans,Town of Murray 5,U.S. House,27,REP,Chris Jacobs,45
-Orleans,Town of Murray 5,U.S. House,27,REP,Undervotes,3
-Orleans,Town of Murray 5,U.S. House,27,REP,Overvotes,0
-Orleans,Town of Murray 5,U.S. House,27,REP,Write-ins,0
-Orleans,Town of Murray 6,U.S. House,27,REP,"Stefan I. Mychajliw, Jr.",4
+Orleans,Town of Murray 5,U.S. House,27,REP,Under Votes,3
+Orleans,Town of Murray 5,U.S. House,27,REP,Over Votes,0
+Orleans,Town of Murray 5,U.S. House,27,REP,Write-in,0
+Orleans,Town of Murray 6,U.S. House,27,REP,Stefan I. Mychajliw Jr.,4
 Orleans,Town of Murray 6,U.S. House,27,REP,Beth Parlato,31
 Orleans,Town of Murray 6,U.S. House,27,REP,Chris Jacobs,65
-Orleans,Town of Murray 6,U.S. House,27,REP,Undervotes,7
-Orleans,Town of Murray 6,U.S. House,27,REP,Overvotes,0
-Orleans,Town of Murray 6,U.S. House,27,REP,Write-ins,0
-Orleans,"Town of Ridgeway 1,3-7",U.S. House,27,REP,"Stefan I. Mychajliw, Jr.",85
+Orleans,Town of Murray 6,U.S. House,27,REP,Under Votes,7
+Orleans,Town of Murray 6,U.S. House,27,REP,Over Votes,0
+Orleans,Town of Murray 6,U.S. House,27,REP,Write-in,0
+Orleans,"Town of Ridgeway 1,3-7",U.S. House,27,REP,Stefan I. Mychajliw Jr.,85
 Orleans,"Town of Ridgeway 1,3-7",U.S. House,27,REP,Beth Parlato,104
 Orleans,"Town of Ridgeway 1,3-7",U.S. House,27,REP,Chris Jacobs,313
-Orleans,"Town of Ridgeway 1,3-7",U.S. House,27,REP,Undervotes,25
-Orleans,"Town of Ridgeway 1,3-7",U.S. House,27,REP,Overvotes,2
-Orleans,"Town of Ridgeway 1,3-7",U.S. House,27,REP,Write-ins,0
-Orleans,Town of Ridgeway 2,U.S. House,27,REP,"Stefan I. Mychajliw, Jr.",16
+Orleans,"Town of Ridgeway 1,3-7",U.S. House,27,REP,Under Votes,25
+Orleans,"Town of Ridgeway 1,3-7",U.S. House,27,REP,Over Votes,2
+Orleans,"Town of Ridgeway 1,3-7",U.S. House,27,REP,Write-in,0
+Orleans,Town of Ridgeway 2,U.S. House,27,REP,Stefan I. Mychajliw Jr.,16
 Orleans,Town of Ridgeway 2,U.S. House,27,REP,Beth Parlato,16
 Orleans,Town of Ridgeway 2,U.S. House,27,REP,Chris Jacobs,51
-Orleans,Town of Ridgeway 2,U.S. House,27,REP,Undervotes,3
-Orleans,Town of Ridgeway 2,U.S. House,27,REP,Overvotes,0
-Orleans,Town of Ridgeway 2,U.S. House,27,REP,Write-ins,1
-Orleans,Town of Shelby 1-4,U.S. House,27,REP,"Stefan I. Mychajliw, Jr.",67
+Orleans,Town of Ridgeway 2,U.S. House,27,REP,Under Votes,3
+Orleans,Town of Ridgeway 2,U.S. House,27,REP,Over Votes,0
+Orleans,Town of Ridgeway 2,U.S. House,27,REP,Write-in,1
+Orleans,Town of Shelby 1-4,U.S. House,27,REP,Stefan I. Mychajliw Jr.,67
 Orleans,Town of Shelby 1-4,U.S. House,27,REP,Beth Parlato,77
 Orleans,Town of Shelby 1-4,U.S. House,27,REP,Chris Jacobs,260
-Orleans,Town of Shelby 1-4,U.S. House,27,REP,Undervotes,16
-Orleans,Town of Shelby 1-4,U.S. House,27,REP,Overvotes,2
-Orleans,Town of Shelby 1-4,U.S. House,27,REP,Write-ins,1
-Orleans,Town of Yates 1-2,U.S. House,27,REP,"Stefan I. Mychajliw, Jr.",26
+Orleans,Town of Shelby 1-4,U.S. House,27,REP,Under Votes,16
+Orleans,Town of Shelby 1-4,U.S. House,27,REP,Over Votes,2
+Orleans,Town of Shelby 1-4,U.S. House,27,REP,Write-in,1
+Orleans,Town of Yates 1-2,U.S. House,27,REP,Stefan I. Mychajliw Jr.,26
 Orleans,Town of Yates 1-2,U.S. House,27,REP,Beth Parlato,83
 Orleans,Town of Yates 1-2,U.S. House,27,REP,Chris Jacobs,173
-Orleans,Town of Yates 1-2,U.S. House,27,REP,Undervotes,17
-Orleans,Town of Yates 1-2,U.S. House,27,REP,Overvotes,0
-Orleans,Town of Yates 1-2,U.S. House,27,REP,Write-ins,1
-Orleans,Town of Albion 1-6,U.S. House,27,LIB,Nicholas P. Phelps,0
-Orleans,Town of Barre 1-2,U.S. House,27,LIB,Duane J. Whitmer,1
-Orleans,Town of Carlton 1-3,U.S. House,27,LIB,Undervotes,0
-Orleans,Town of Clarendon 1-3,U.S. House,27,LIB,Overvotes,0
-Orleans,Town of Gaines 1-4,U.S. House,27,LIB,Write-ins,0
-Orleans,Town of Kendall 1-3,U.S. House,27,LIB,Nicholas P. Phelps,0
-Orleans,Town of Murray 1-6,U.S. House,27,LIB,Duane J. Whitmer,1
-Orleans,Town of Ridgeway 1-7,U.S. House,27,LIB,Undervotes,0
-Orleans,Town of Shelby 1-4,U.S. House,27,LIB,Overvotes,0
-Orleans,Town of Yates 1-2,U.S. House,27,LIB,Write-ins,0
-Orleans,Town of Albion 1-6,U.S. House,27,LIB,Nicholas P. Phelps,0
-Orleans,Town of Barre 1-2,U.S. House,27,LIB,Duane J. Whitmer,2
-Orleans,Town of Carlton 1-3,U.S. House,27,LIB,Undervotes,0
-Orleans,Town of Clarendon 1-3,U.S. House,27,LIB,Overvotes,0
-Orleans,Town of Gaines 1-4,U.S. House,27,LIB,Write-ins,0
-Orleans,Town of Kendall 1-3,U.S. House,27,LIB,Nicholas P. Phelps,0
-Orleans,Town of Murray 1-6,U.S. House,27,LIB,Duane J. Whitmer,2
-Orleans,Town of Ridgeway 1-7,U.S. House,27,LIB,Undervotes,0
-Orleans,Town of Shelby 1-4,U.S. House,27,LIB,Overvotes,0
-Orleans,Town of Yates 1-2,U.S. House,27,LIB,Write-ins,0
-Orleans,Town of Albion 1-6,U.S. House,27,LIB,Nicholas P. Phelps,0
-Orleans,Town of Barre 1-2,U.S. House,27,LIB,Duane J. Whitmer,1
-Orleans,Town of Carlton 1-3,U.S. House,27,LIB,Undervotes,0
-Orleans,Town of Clarendon 1-3,U.S. House,27,LIB,Overvotes,0
-Orleans,Town of Gaines 1-4,U.S. House,27,LIB,Write-ins,0
-Orleans,Town of Kendall 1-3,U.S. House,27,LIB,Nicholas P. Phelps,0
-Orleans,Town of Murray 1-6,U.S. House,27,LIB,Duane J. Whitmer,0
-Orleans,Town of Ridgeway 1-7,U.S. House,27,LIB,Undervotes,0
-Orleans,Town of Shelby 1-4,U.S. House,27,LIB,Overvotes,0
-Orleans,Town of Yates 1-2,U.S. House,27,LIB,Write-ins,0
-Orleans,Town of Albion 1-6,U.S. House,27,LIB,Nicholas P. Phelps,0
-Orleans,Town of Barre 1-2,U.S. House,27,LIB,Duane J. Whitmer,1
-Orleans,Town of Carlton 1-3,U.S. House,27,LIB,Undervotes,0
-Orleans,Town of Clarendon 1-3,U.S. House,27,LIB,Overvotes,0
-Orleans,Town of Gaines 1-4,U.S. House,27,LIB,Write-ins,0
-Orleans,Town of Kendall 1-3,U.S. House,27,LIB,Nicholas P. Phelps,0
-Orleans,Town of Murray 1-6,U.S. House,27,LIB,Duane J. Whitmer,3
-Orleans,Town of Ridgeway 1-7,U.S. House,27,LIB,Undervotes,0
-Orleans,Town of Shelby 1-4,U.S. House,27,LIB,Overvotes,0
-Orleans,Town of Yates 1-2,U.S. House,27,LIB,Write-ins,0
-Orleans,Town of Albion 1-6,U.S. House,27,LIB,Nicholas P. Phelps,0
-Orleans,Town of Barre 1-2,U.S. House,27,LIB,Duane J. Whitmer,3
-Orleans,Town of Carlton 1-3,U.S. House,27,LIB,Undervotes,0
-Orleans,Town of Clarendon 1-3,U.S. House,27,LIB,Overvotes,0
-Orleans,Town of Gaines 1-4,U.S. House,27,LIB,Write-ins,0
-Orleans,Town of Kendall 1-3,U.S. House,27,LIB,Nicholas P. Phelps,0
-Orleans,Town of Murray 1-6,U.S. House,27,LIB,Duane J. Whitmer,1
-Orleans,Town of Ridgeway 1-7,U.S. House,27,LIB,Undervotes,0
-Orleans,Town of Shelby 1-4,U.S. House,27,LIB,Overvotes,0
-Orleans,Town of Yates 1-2,U.S. House,27,LIB,Write-ins,0
+Orleans,Town of Yates 1-2,U.S. House,27,REP,Under Votes,17
+Orleans,Town of Yates 1-2,U.S. House,27,REP,Over Votes,0
+Orleans,Town of Yates 1-2,U.S. House,27,REP,Write-in,1
+Orleans,Town of Albion 1-6,County Clerk,,REP,Diane L. Shampine,172
+Orleans,Town of Albion 1-6,County Clerk,,REP,Nadine P. Hanlon,189
+Orleans,Town of Albion 1-6,County Clerk,,REP,Under Votes,81
+Orleans,Town of Albion 1-6,County Clerk,,REP,Over Votes,1
+Orleans,Town of Albion 1-6,County Clerk,,REP,Write-in,0
+Orleans,Town of Barre 1-2,County Clerk,,REP,Diane L. Shampine,79
+Orleans,Town of Barre 1-2,County Clerk,,REP,Nadine P. Hanlon,109
+Orleans,Town of Barre 1-2,County Clerk,,REP,Under Votes,64
+Orleans,Town of Barre 1-2,County Clerk,,REP,Over Votes,0
+Orleans,Town of Barre 1-2,County Clerk,,REP,Write-in,0
+Orleans,Town of Carlton 1-3,County Clerk,,REP,Diane L. Shampine,134
+Orleans,Town of Carlton 1-3,County Clerk,,REP,Nadine P. Hanlon,193
+Orleans,Town of Carlton 1-3,County Clerk,,REP,Under Votes,60
+Orleans,Town of Carlton 1-3,County Clerk,,REP,Over Votes,0
+Orleans,Town of Carlton 1-3,County Clerk,,REP,Write-in,0
+Orleans,Town of Clarendon 1-3,County Clerk,,REP,Diane L. Shampine,244
+Orleans,Town of Clarendon 1-3,County Clerk,,REP,Nadine P. Hanlon,98
+Orleans,Town of Clarendon 1-3,County Clerk,,REP,Under Votes,78
+Orleans,Town of Clarendon 1-3,County Clerk,,REP,Over Votes,6
+Orleans,Town of Clarendon 1-3,County Clerk,,REP,Write-in,0
+Orleans,Town of Gaines 1-4,County Clerk,,REP,Diane L. Shampine,136
+Orleans,Town of Gaines 1-4,County Clerk,,REP,Nadine P. Hanlon,166
+Orleans,Town of Gaines 1-4,County Clerk,,REP,Under Votes,27
+Orleans,Town of Gaines 1-4,County Clerk,,REP,Over Votes,0
+Orleans,Town of Gaines 1-4,County Clerk,,REP,Write-in,0
+Orleans,Town of Kendall 1-3,County Clerk,,REP,Diane L. Shampine,54
+Orleans,Town of Kendall 1-3,County Clerk,,REP,Nadine P. Hanlon,260
+Orleans,Town of Kendall 1-3,County Clerk,,REP,Under Votes,34
+Orleans,Town of Kendall 1-3,County Clerk,,REP,Over Votes,0
+Orleans,Town of Kendall 1-3,County Clerk,,REP,Write-in,0
+Orleans,"Town of Murray 1,2,4",County Clerk,,REP,Diane L. Shampine,155
+Orleans,"Town of Murray 1,2,4",County Clerk,,REP,Nadine P. Hanlon,68
+Orleans,"Town of Murray 1,2,4",County Clerk,,REP,Under Votes,37
+Orleans,"Town of Murray 1,2,4",County Clerk,,REP,Over Votes,0
+Orleans,"Town of Murray 1,2,4",County Clerk,,REP,Write-in,0
+Orleans,Town of Murray 3,County Clerk,,REP,Diane L. Shampine,57
+Orleans,Town of Murray 3,County Clerk,,REP,Nadine P. Hanlon,18
+Orleans,Town of Murray 3,County Clerk,,REP,Under Votes,10
+Orleans,Town of Murray 3,County Clerk,,REP,Over Votes,0
+Orleans,Town of Murray 3,County Clerk,,REP,Write-in,0
+Orleans,Town of Murray 5,County Clerk,,REP,Diane L. Shampine,47
+Orleans,Town of Murray 5,County Clerk,,REP,Nadine P. Hanlon,18
+Orleans,Town of Murray 5,County Clerk,,REP,Under Votes,5
+Orleans,Town of Murray 5,County Clerk,,REP,Over Votes,0
+Orleans,Town of Murray 5,County Clerk,,REP,Write-in,0
+Orleans,Town of Murray 6,County Clerk,,REP,Diane L. Shampine,50
+Orleans,Town of Murray 6,County Clerk,,REP,Nadine P. Hanlon,49
+Orleans,Town of Murray 6,County Clerk,,REP,Under Votes,8
+Orleans,Town of Murray 6,County Clerk,,REP,Over Votes,0
+Orleans,Town of Murray 6,County Clerk,,REP,Write-in,0
+Orleans,"Town of Ridgeway 1,3-7",County Clerk,,REP,Diane L. Shampine,188
+Orleans,"Town of Ridgeway 1,3-7",County Clerk,,REP,Nadine P. Hanlon,215
+Orleans,"Town of Ridgeway 1,3-7",County Clerk,,REP,Under Votes,125
+Orleans,"Town of Ridgeway 1,3-7",County Clerk,,REP,Over Votes,1
+Orleans,"Town of Ridgeway 1,3-7",County Clerk,,REP,Write-in,0
+Orleans,Town of Ridgeway 2,County Clerk,,REP,Diane L. Shampine,36
+Orleans,Town of Ridgeway 2,County Clerk,,REP,Nadine P. Hanlon,35
+Orleans,Town of Ridgeway 2,County Clerk,,REP,Under Votes,15
+Orleans,Town of Ridgeway 2,County Clerk,,REP,Over Votes,0
+Orleans,Town of Ridgeway 2,County Clerk,,REP,Write-in,0
+Orleans,Town of Shelby 1-4,County Clerk,,REP,Diane L. Shampine,141
+Orleans,Town of Shelby 1-4,County Clerk,,REP,Nadine P. Hanlon,194
+Orleans,Town of Shelby 1-4,County Clerk,,REP,Under Votes,88
+Orleans,Town of Shelby 1-4,County Clerk,,REP,Over Votes,0
+Orleans,Town of Shelby 1-4,County Clerk,,REP,Write-in,0
+Orleans,Town of Yates 1-2,County Clerk,,REP,Diane L. Shampine,106
+Orleans,Town of Yates 1-2,County Clerk,,REP,Nadine P. Hanlon,95
+Orleans,Town of Yates 1-2,County Clerk,,REP,Under Votes,99
+Orleans,Town of Yates 1-2,County Clerk,,REP,Over Votes,0
+Orleans,Town of Yates 1-2,County Clerk,,REP,Write-in,0
+Orleans,Town of Murray 3,County Committee,Murray 3,REP,Kathleen M. Case,36
+Orleans,Town of Murray 3,County Committee,Murray 3,REP,Anthony J. Peone,31
+Orleans,Town of Murray 3,County Committee,Murray 3,REP,Kerri J. Neale,50
+Orleans,Town of Murray 3,County Committee,Murray 3,REP,Under Votes,53
+Orleans,Town of Murray 3,County Committee,Murray 3,REP,Over Votes,0
+Orleans,Town of Murray 3,County Committee,Murray 3,REP,Write-in,0
+Orleans,Town of Murray 5,County Committee,Murray 5,REP,Lynn J. Wood,53
+Orleans,Town of Murray 5,County Committee,Murray 5,REP,Cynthia L. Oliver,53
+Orleans,Town of Murray 5,County Committee,Murray 5,REP,Ronald A. Vendetti,15
+Orleans,Town of Murray 5,County Committee,Murray 5,REP,Under Votes,19
+Orleans,Town of Murray 5,County Committee,Murray 5,REP,Over Votes,0
+Orleans,Town of Murray 5,County Committee,Murray 5,REP,Write-in,0
+Orleans,Town of Murray 6,County Committee,Murray 6,REP,Kellie L. Gregoire,55
+Orleans,Town of Murray 6,County Committee,Murray 6,REP,Robert Miller,44
+Orleans,Town of Murray 6,County Committee,Murray 6,REP,Adam R. Moore,70
+Orleans,Town of Murray 6,County Committee,Murray 6,REP,Under Votes,45
+Orleans,Town of Murray 6,County Committee,Murray 6,REP,Over Votes,0
+Orleans,Town of Murray 6,County Committee,Murray 6,REP,Write-in,0
+Orleans,Town of Ridgeway 2,County Committee,Ridgeway 2,REP,Virginia Nicholson,53
+Orleans,Town of Ridgeway 2,County Committee,Ridgeway 2,REP,David M. Stalker,30
+Orleans,Town of Ridgeway 2,County Committee,Ridgeway 2,REP,Ayesha Kreutz,44
+Orleans,Town of Ridgeway 2,County Committee,Ridgeway 2,REP,Under Votes,45
+Orleans,Town of Ridgeway 2,County Committee,Ridgeway 2,REP,Over Votes,0
+Orleans,Town of Ridgeway 2,County Committee,Ridgeway 2,REP,Write-in,0
+Orleans,Town of Albion 1-6,U.S. House,27,LBT,Nicholas P. Phelps,0
+Orleans,Town of Albion 1-6,U.S. House,27,LBT,Duane J. Whitmer,1
+Orleans,Town of Albion 1-6,U.S. House,27,LBT,Under Votes,0
+Orleans,Town of Albion 1-6,U.S. House,27,LBT,Over Votes,0
+Orleans,Town of Albion 1-6,U.S. House,27,LBT,Write-in,0
+Orleans,Town of Barre 1-2,U.S. House,27,LBT,Nicholas P. Phelps,0
+Orleans,Town of Barre 1-2,U.S. House,27,LBT,Duane J. Whitmer,1
+Orleans,Town of Barre 1-2,U.S. House,27,LBT,Under Votes,0
+Orleans,Town of Barre 1-2,U.S. House,27,LBT,Over Votes,0
+Orleans,Town of Barre 1-2,U.S. House,27,LBT,Write-in,0
+Orleans,Town of Carlton 1-3,U.S. House,27,LBT,Nicholas P. Phelps,0
+Orleans,Town of Carlton 1-3,U.S. House,27,LBT,Duane J. Whitmer,2
+Orleans,Town of Carlton 1-3,U.S. House,27,LBT,Under Votes,0
+Orleans,Town of Carlton 1-3,U.S. House,27,LBT,Over Votes,0
+Orleans,Town of Carlton 1-3,U.S. House,27,LBT,Write-in,0
+Orleans,Town of Clarendon 1-3,U.S. House,27,LBT,Nicholas P. Phelps,0
+Orleans,Town of Clarendon 1-3,U.S. House,27,LBT,Duane J. Whitmer,2
+Orleans,Town of Clarendon 1-3,U.S. House,27,LBT,Under Votes,0
+Orleans,Town of Clarendon 1-3,U.S. House,27,LBT,Over Votes,0
+Orleans,Town of Clarendon 1-3,U.S. House,27,LBT,Write-in,0
+Orleans,Town of Gaines 1-4,U.S. House,27,LBT,Nicholas P. Phelps,0
+Orleans,Town of Gaines 1-4,U.S. House,27,LBT,Duane J. Whitmer,1
+Orleans,Town of Gaines 1-4,U.S. House,27,LBT,Under Votes,0
+Orleans,Town of Gaines 1-4,U.S. House,27,LBT,Over Votes,0
+Orleans,Town of Gaines 1-4,U.S. House,27,LBT,Write-in,0
+Orleans,Town of Kendall 1-3,U.S. House,27,LBT,Nicholas P. Phelps,0
+Orleans,Town of Kendall 1-3,U.S. House,27,LBT,Duane J. Whitmer,0
+Orleans,Town of Kendall 1-3,U.S. House,27,LBT,Under Votes,0
+Orleans,Town of Kendall 1-3,U.S. House,27,LBT,Over Votes,0
+Orleans,Town of Kendall 1-3,U.S. House,27,LBT,Write-in,0
+Orleans,Town of Murray 1-6,U.S. House,27,LBT,Nicholas P. Phelps,0
+Orleans,Town of Murray 1-6,U.S. House,27,LBT,Duane J. Whitmer,1
+Orleans,Town of Murray 1-6,U.S. House,27,LBT,Under Votes,0
+Orleans,Town of Murray 1-6,U.S. House,27,LBT,Over Votes,0
+Orleans,Town of Murray 1-6,U.S. House,27,LBT,Write-in,0
+Orleans,Town of Ridgeway 1-7,U.S. House,27,LBT,Nicholas P. Phelps,0
+Orleans,Town of Ridgeway 1-7,U.S. House,27,LBT,Duane J. Whitmer,3
+Orleans,Town of Ridgeway 1-7,U.S. House,27,LBT,Under Votes,0
+Orleans,Town of Ridgeway 1-7,U.S. House,27,LBT,Over Votes,0
+Orleans,Town of Ridgeway 1-7,U.S. House,27,LBT,Write-in,0
+Orleans,Town of Shelby 1-4,U.S. House,27,LBT,Nicholas P. Phelps,0
+Orleans,Town of Shelby 1-4,U.S. House,27,LBT,Duane J. Whitmer,3
+Orleans,Town of Shelby 1-4,U.S. House,27,LBT,Under Votes,0
+Orleans,Town of Shelby 1-4,U.S. House,27,LBT,Over Votes,0
+Orleans,Town of Shelby 1-4,U.S. House,27,LBT,Write-in,0
+Orleans,Town of Yates 1-2,U.S. House,27,LBT,Nicholas P. Phelps,0
+Orleans,Town of Yates 1-2,U.S. House,27,LBT,Duane J. Whitmer,1
+Orleans,Town of Yates 1-2,U.S. House,27,LBT,Under Votes,0
+Orleans,Town of Yates 1-2,U.S. House,27,LBT,Over Votes,0
+Orleans,Town of Yates 1-2,U.S. House,27,LBT,Write-in,0
+Orleans,Town of Albion 1-6,State Committee,8,LBT,Peyton D. Kunselman,0
+Orleans,Town of Albion 1-6,State Committee,8,LBT,Francis Law,0
+Orleans,Town of Albion 1-6,State Committee,8,LBT,Nicholas P. Phelps Jr.,0
+Orleans,Town of Albion 1-6,State Committee,8,LBT,Charles J. Flynn,0
+Orleans,Town of Albion 1-6,State Committee,8,LBT,Leonard E. Morlock,0
+Orleans,Town of Albion 1-6,State Committee,8,LBT,Andrew M. Kolstee,0
+Orleans,Town of Albion 1-6,State Committee,8,LBT,Mark E. Potwora,0
+Orleans,Town of Albion 1-6,State Committee,8,LBT,F. Patrick Mahoney Jr.,0
+Orleans,Town of Albion 1-6,State Committee,8,LBT,Kathleen M. Ligammari,0
+Orleans,Town of Albion 1-6,State Committee,8,LBT,Scott P. Flynn,0
+Orleans,Town of Albion 1-6,State Committee,8,LBT,Gerrit R. Cain,0
+Orleans,Town of Albion 1-6,State Committee,8,LBT,Tara L. Scrivano,0
+Orleans,Town of Albion 1-6,State Committee,8,LBT,Adam R. Allen,0
+Orleans,Town of Albion 1-6,State Committee,8,LBT,Bryan D. Owczarzak,0
+Orleans,Town of Albion 1-6,State Committee,8,LBT,Duane J. Whitmer,0
+Orleans,Town of Albion 1-6,State Committee,8,LBT,Erin M. Becker,0
+Orleans,Town of Albion 1-6,State Committee,8,LBT,Under Votes,9
+Orleans,Town of Albion 1-6,State Committee,8,LBT,Over Votes,0
+Orleans,Town of Albion 1-6,State Committee,8,LBT,Write-in,0
+Orleans,Town of Barre 1-2,State Committee,8,LBT,Peyton D. Kunselman,1
+Orleans,Town of Barre 1-2,State Committee,8,LBT,Francis Law,0
+Orleans,Town of Barre 1-2,State Committee,8,LBT,Nicholas P. Phelps Jr.,0
+Orleans,Town of Barre 1-2,State Committee,8,LBT,Charles J. Flynn,0
+Orleans,Town of Barre 1-2,State Committee,8,LBT,Leonard E. Morlock,1
+Orleans,Town of Barre 1-2,State Committee,8,LBT,Andrew M. Kolstee,1
+Orleans,Town of Barre 1-2,State Committee,8,LBT,Mark E. Potwora,1
+Orleans,Town of Barre 1-2,State Committee,8,LBT,F. Patrick Mahoney Jr.,1
+Orleans,Town of Barre 1-2,State Committee,8,LBT,Kathleen M. Ligammari,0
+Orleans,Town of Barre 1-2,State Committee,8,LBT,Scott P. Flynn,0
+Orleans,Town of Barre 1-2,State Committee,8,LBT,Gerrit R. Cain,1
+Orleans,Town of Barre 1-2,State Committee,8,LBT,Tara L. Scrivano,1
+Orleans,Town of Barre 1-2,State Committee,8,LBT,Adam R. Allen,1
+Orleans,Town of Barre 1-2,State Committee,8,LBT,Bryan D. Owczarzak,0
+Orleans,Town of Barre 1-2,State Committee,8,LBT,Duane J. Whitmer,1
+Orleans,Town of Barre 1-2,State Committee,8,LBT,Erin M. Becker,0
+Orleans,Town of Barre 1-2,State Committee,8,LBT,Under Votes,0
+Orleans,Town of Barre 1-2,State Committee,8,LBT,Over Votes,0
+Orleans,Town of Barre 1-2,State Committee,8,LBT,Write-in,0
+Orleans,Town of Carlton 1-3,State Committee,8,LBT,Peyton D. Kunselman,2
+Orleans,Town of Carlton 1-3,State Committee,8,LBT,Francis Law,1
+Orleans,Town of Carlton 1-3,State Committee,8,LBT,Nicholas P. Phelps Jr.,2
+Orleans,Town of Carlton 1-3,State Committee,8,LBT,Charles J. Flynn,0
+Orleans,Town of Carlton 1-3,State Committee,8,LBT,Leonard E. Morlock,1
+Orleans,Town of Carlton 1-3,State Committee,8,LBT,Andrew M. Kolstee,2
+Orleans,Town of Carlton 1-3,State Committee,8,LBT,Mark E. Potwora,2
+Orleans,Town of Carlton 1-3,State Committee,8,LBT,F. Patrick Mahoney Jr.,0
+Orleans,Town of Carlton 1-3,State Committee,8,LBT,Kathleen M. Ligammari,0
+Orleans,Town of Carlton 1-3,State Committee,8,LBT,Scott P. Flynn,0
+Orleans,Town of Carlton 1-3,State Committee,8,LBT,Gerrit R. Cain,2
+Orleans,Town of Carlton 1-3,State Committee,8,LBT,Tara L. Scrivano,0
+Orleans,Town of Carlton 1-3,State Committee,8,LBT,Adam R. Allen,2
+Orleans,Town of Carlton 1-3,State Committee,8,LBT,Bryan D. Owczarzak,0
+Orleans,Town of Carlton 1-3,State Committee,8,LBT,Duane J. Whitmer,2
+Orleans,Town of Carlton 1-3,State Committee,8,LBT,Erin M. Becker,1
+Orleans,Town of Carlton 1-3,State Committee,8,LBT,Under Votes,1
+Orleans,Town of Carlton 1-3,State Committee,8,LBT,Over Votes,0
+Orleans,Town of Carlton 1-3,State Committee,8,LBT,Write-in,0
+Orleans,Town of Clarendon 1-3,State Committee,8,LBT,Peyton D. Kunselman,1
+Orleans,Town of Clarendon 1-3,State Committee,8,LBT,Francis Law,0
+Orleans,Town of Clarendon 1-3,State Committee,8,LBT,Nicholas P. Phelps Jr.,1
+Orleans,Town of Clarendon 1-3,State Committee,8,LBT,Charles J. Flynn,0
+Orleans,Town of Clarendon 1-3,State Committee,8,LBT,Leonard E. Morlock,1
+Orleans,Town of Clarendon 1-3,State Committee,8,LBT,Andrew M. Kolstee,1
+Orleans,Town of Clarendon 1-3,State Committee,8,LBT,Mark E. Potwora,0
+Orleans,Town of Clarendon 1-3,State Committee,8,LBT,F. Patrick Mahoney Jr.,1
+Orleans,Town of Clarendon 1-3,State Committee,8,LBT,Kathleen M. Ligammari,0
+Orleans,Town of Clarendon 1-3,State Committee,8,LBT,Scott P. Flynn,0
+Orleans,Town of Clarendon 1-3,State Committee,8,LBT,Gerrit R. Cain,1
+Orleans,Town of Clarendon 1-3,State Committee,8,LBT,Tara L. Scrivano,0
+Orleans,Town of Clarendon 1-3,State Committee,8,LBT,Adam R. Allen,1
+Orleans,Town of Clarendon 1-3,State Committee,8,LBT,Bryan D. Owczarzak,0
+Orleans,Town of Clarendon 1-3,State Committee,8,LBT,Duane J. Whitmer,2
+Orleans,Town of Clarendon 1-3,State Committee,8,LBT,Erin M. Becker,1
+Orleans,Town of Clarendon 1-3,State Committee,8,LBT,Under Votes,8
+Orleans,Town of Clarendon 1-3,State Committee,8,LBT,Over Votes,0
+Orleans,Town of Clarendon 1-3,State Committee,8,LBT,Write-in,0
+Orleans,Town of Gaines 1-4,State Committee,8,LBT,Peyton D. Kunselman,1
+Orleans,Town of Gaines 1-4,State Committee,8,LBT,Francis Law,0
+Orleans,Town of Gaines 1-4,State Committee,8,LBT,Nicholas P. Phelps Jr.,0
+Orleans,Town of Gaines 1-4,State Committee,8,LBT,Charles J. Flynn,0
+Orleans,Town of Gaines 1-4,State Committee,8,LBT,Leonard E. Morlock,1
+Orleans,Town of Gaines 1-4,State Committee,8,LBT,Andrew M. Kolstee,1
+Orleans,Town of Gaines 1-4,State Committee,8,LBT,Mark E. Potwora,0
+Orleans,Town of Gaines 1-4,State Committee,8,LBT,F. Patrick Mahoney Jr.,0
+Orleans,Town of Gaines 1-4,State Committee,8,LBT,Kathleen M. Ligammari,0
+Orleans,Town of Gaines 1-4,State Committee,8,LBT,Scott P. Flynn,0
+Orleans,Town of Gaines 1-4,State Committee,8,LBT,Gerrit R. Cain,1
+Orleans,Town of Gaines 1-4,State Committee,8,LBT,Tara L. Scrivano,1
+Orleans,Town of Gaines 1-4,State Committee,8,LBT,Adam R. Allen,1
+Orleans,Town of Gaines 1-4,State Committee,8,LBT,Bryan D. Owczarzak,1
+Orleans,Town of Gaines 1-4,State Committee,8,LBT,Duane J. Whitmer,1
+Orleans,Town of Gaines 1-4,State Committee,8,LBT,Erin M. Becker,1
+Orleans,Town of Gaines 1-4,State Committee,8,LBT,Under Votes,0
+Orleans,Town of Gaines 1-4,State Committee,8,LBT,Over Votes,0
+Orleans,Town of Gaines 1-4,State Committee,8,LBT,Write-in,0
+Orleans,Town of Kendall 1-3,State Committee,8,LBT,Peyton D. Kunselman,0
+Orleans,Town of Kendall 1-3,State Committee,8,LBT,Francis Law,0
+Orleans,Town of Kendall 1-3,State Committee,8,LBT,Nicholas P. Phelps Jr.,0
+Orleans,Town of Kendall 1-3,State Committee,8,LBT,Charles J. Flynn,0
+Orleans,Town of Kendall 1-3,State Committee,8,LBT,Leonard E. Morlock,0
+Orleans,Town of Kendall 1-3,State Committee,8,LBT,Andrew M. Kolstee,0
+Orleans,Town of Kendall 1-3,State Committee,8,LBT,Mark E. Potwora,0
+Orleans,Town of Kendall 1-3,State Committee,8,LBT,F. Patrick Mahoney Jr.,0
+Orleans,Town of Kendall 1-3,State Committee,8,LBT,Kathleen M. Ligammari,0
+Orleans,Town of Kendall 1-3,State Committee,8,LBT,Scott P. Flynn,0
+Orleans,Town of Kendall 1-3,State Committee,8,LBT,Gerrit R. Cain,0
+Orleans,Town of Kendall 1-3,State Committee,8,LBT,Tara L. Scrivano,0
+Orleans,Town of Kendall 1-3,State Committee,8,LBT,Adam R. Allen,0
+Orleans,Town of Kendall 1-3,State Committee,8,LBT,Bryan D. Owczarzak,0
+Orleans,Town of Kendall 1-3,State Committee,8,LBT,Duane J. Whitmer,0
+Orleans,Town of Kendall 1-3,State Committee,8,LBT,Erin M. Becker,0
+Orleans,Town of Kendall 1-3,State Committee,8,LBT,Under Votes,0
+Orleans,Town of Kendall 1-3,State Committee,8,LBT,Over Votes,0
+Orleans,Town of Kendall 1-3,State Committee,8,LBT,Write-in,0
+Orleans,Town of Murray 1-6,State Committee,8,LBT,Peyton D. Kunselman,0
+Orleans,Town of Murray 1-6,State Committee,8,LBT,Francis Law,1
+Orleans,Town of Murray 1-6,State Committee,8,LBT,Nicholas P. Phelps Jr.,1
+Orleans,Town of Murray 1-6,State Committee,8,LBT,Charles J. Flynn,1
+Orleans,Town of Murray 1-6,State Committee,8,LBT,Leonard E. Morlock,0
+Orleans,Town of Murray 1-6,State Committee,8,LBT,Andrew M. Kolstee,0
+Orleans,Town of Murray 1-6,State Committee,8,LBT,Mark E. Potwora,0
+Orleans,Town of Murray 1-6,State Committee,8,LBT,F. Patrick Mahoney Jr.,1
+Orleans,Town of Murray 1-6,State Committee,8,LBT,Kathleen M. Ligammari,1
+Orleans,Town of Murray 1-6,State Committee,8,LBT,Scott P. Flynn,1
+Orleans,Town of Murray 1-6,State Committee,8,LBT,Gerrit R. Cain,0
+Orleans,Town of Murray 1-6,State Committee,8,LBT,Tara L. Scrivano,1
+Orleans,Town of Murray 1-6,State Committee,8,LBT,Adam R. Allen,0
+Orleans,Town of Murray 1-6,State Committee,8,LBT,Bryan D. Owczarzak,1
+Orleans,Town of Murray 1-6,State Committee,8,LBT,Duane J. Whitmer,1
+Orleans,Town of Murray 1-6,State Committee,8,LBT,Erin M. Becker,0
+Orleans,Town of Murray 1-6,State Committee,8,LBT,Under Votes,0
+Orleans,Town of Murray 1-6,State Committee,8,LBT,Over Votes,0
+Orleans,Town of Murray 1-6,State Committee,8,LBT,Write-in,0
+Orleans,Town of Ridgeway 1-7,State Committee,8,LBT,Peyton D. Kunselman,1
+Orleans,Town of Ridgeway 1-7,State Committee,8,LBT,Francis Law,1
+Orleans,Town of Ridgeway 1-7,State Committee,8,LBT,Nicholas P. Phelps Jr.,1
+Orleans,Town of Ridgeway 1-7,State Committee,8,LBT,Charles J. Flynn,1
+Orleans,Town of Ridgeway 1-7,State Committee,8,LBT,Leonard E. Morlock,1
+Orleans,Town of Ridgeway 1-7,State Committee,8,LBT,Andrew M. Kolstee,2
+Orleans,Town of Ridgeway 1-7,State Committee,8,LBT,Mark E. Potwora,0
+Orleans,Town of Ridgeway 1-7,State Committee,8,LBT,F. Patrick Mahoney Jr.,1
+Orleans,Town of Ridgeway 1-7,State Committee,8,LBT,Kathleen M. Ligammari,2
+Orleans,Town of Ridgeway 1-7,State Committee,8,LBT,Scott P. Flynn,1
+Orleans,Town of Ridgeway 1-7,State Committee,8,LBT,Gerrit R. Cain,1
+Orleans,Town of Ridgeway 1-7,State Committee,8,LBT,Tara L. Scrivano,3
+Orleans,Town of Ridgeway 1-7,State Committee,8,LBT,Adam R. Allen,1
+Orleans,Town of Ridgeway 1-7,State Committee,8,LBT,Bryan D. Owczarzak,1
+Orleans,Town of Ridgeway 1-7,State Committee,8,LBT,Duane J. Whitmer,2
+Orleans,Town of Ridgeway 1-7,State Committee,8,LBT,Erin M. Becker,2
+Orleans,Town of Ridgeway 1-7,State Committee,8,LBT,Under Votes,6
+Orleans,Town of Ridgeway 1-7,State Committee,8,LBT,Over Votes,0
+Orleans,Town of Ridgeway 1-7,State Committee,8,LBT,Write-in,0
+Orleans,Town of Shelby 1-4,State Committee,8,LBT,Peyton D. Kunselman,1
+Orleans,Town of Shelby 1-4,State Committee,8,LBT,Francis Law,2
+Orleans,Town of Shelby 1-4,State Committee,8,LBT,Nicholas P. Phelps Jr.,2
+Orleans,Town of Shelby 1-4,State Committee,8,LBT,Charles J. Flynn,1
+Orleans,Town of Shelby 1-4,State Committee,8,LBT,Leonard E. Morlock,0
+Orleans,Town of Shelby 1-4,State Committee,8,LBT,Andrew M. Kolstee,0
+Orleans,Town of Shelby 1-4,State Committee,8,LBT,Mark E. Potwora,0
+Orleans,Town of Shelby 1-4,State Committee,8,LBT,F. Patrick Mahoney Jr.,3
+Orleans,Town of Shelby 1-4,State Committee,8,LBT,Kathleen M. Ligammari,2
+Orleans,Town of Shelby 1-4,State Committee,8,LBT,Scott P. Flynn,2
+Orleans,Town of Shelby 1-4,State Committee,8,LBT,Gerrit R. Cain,1
+Orleans,Town of Shelby 1-4,State Committee,8,LBT,Tara L. Scrivano,2
+Orleans,Town of Shelby 1-4,State Committee,8,LBT,Adam R. Allen,0
+Orleans,Town of Shelby 1-4,State Committee,8,LBT,Bryan D. Owczarzak,2
+Orleans,Town of Shelby 1-4,State Committee,8,LBT,Duane J. Whitmer,3
+Orleans,Town of Shelby 1-4,State Committee,8,LBT,Erin M. Becker,2
+Orleans,Town of Shelby 1-4,State Committee,8,LBT,Under Votes,4
+Orleans,Town of Shelby 1-4,State Committee,8,LBT,Over Votes,0
+Orleans,Town of Shelby 1-4,State Committee,8,LBT,Write-in,0
+Orleans,Town of Yates 1-2,State Committee,8,LBT,Peyton D. Kunselman,0
+Orleans,Town of Yates 1-2,State Committee,8,LBT,Francis Law,1
+Orleans,Town of Yates 1-2,State Committee,8,LBT,Nicholas P. Phelps Jr.,1
+Orleans,Town of Yates 1-2,State Committee,8,LBT,Charles J. Flynn,0
+Orleans,Town of Yates 1-2,State Committee,8,LBT,Leonard E. Morlock,1
+Orleans,Town of Yates 1-2,State Committee,8,LBT,Andrew M. Kolstee,0
+Orleans,Town of Yates 1-2,State Committee,8,LBT,Mark E. Potwora,1
+Orleans,Town of Yates 1-2,State Committee,8,LBT,F. Patrick Mahoney Jr.,0
+Orleans,Town of Yates 1-2,State Committee,8,LBT,Kathleen M. Ligammari,1
+Orleans,Town of Yates 1-2,State Committee,8,LBT,Scott P. Flynn,1
+Orleans,Town of Yates 1-2,State Committee,8,LBT,Gerrit R. Cain,0
+Orleans,Town of Yates 1-2,State Committee,8,LBT,Tara L. Scrivano,1
+Orleans,Town of Yates 1-2,State Committee,8,LBT,Adam R. Allen,0
+Orleans,Town of Yates 1-2,State Committee,8,LBT,Bryan D. Owczarzak,1
+Orleans,Town of Yates 1-2,State Committee,8,LBT,Duane J. Whitmer,0
+Orleans,Town of Yates 1-2,State Committee,8,LBT,Erin M. Becker,1
+Orleans,Town of Yates 1-2,State Committee,8,LBT,Under Votes,0
+Orleans,Town of Yates 1-2,State Committee,8,LBT,Over Votes,0
+Orleans,Town of Yates 1-2,State Committee,8,LBT,Write-in,0
 Orleans,Town of Albion 1-6,President,,DEM,Pete Buttigieg,4
 Orleans,Town of Albion 1-6,President,,DEM,Amy Klobuchar,5
 Orleans,Town of Albion 1-6,President,,DEM,Joseph R. Biden,185
@@ -144,9 +428,9 @@ Orleans,Town of Albion 1-6,President,,DEM,Michael Bennet,0
 Orleans,Town of Albion 1-6,President,,DEM,Elizabeth Warren,8
 Orleans,Town of Albion 1-6,President,,DEM,Andrew Yang,4
 Orleans,Town of Albion 1-6,President,,DEM,Deval Patrick,1
-Orleans,Town of Albion 1-6,President,,DEM,Undervotes,12
-Orleans,Town of Albion 1-6,President,,DEM,Overvotes,1
-Orleans,Town of Albion 1-6,President,,DEM,Write-ins,0
+Orleans,Town of Albion 1-6,President,,DEM,Under Votes,12
+Orleans,Town of Albion 1-6,President,,DEM,Over Votes,1
+Orleans,Town of Albion 1-6,President,,DEM,Write-in,0
 Orleans,Town of Barre 1-2,President,,DEM,Pete Buttigieg,1
 Orleans,Town of Barre 1-2,President,,DEM,Amy Klobuchar,0
 Orleans,Town of Barre 1-2,President,,DEM,Joseph R. Biden,44
@@ -158,9 +442,9 @@ Orleans,Town of Barre 1-2,President,,DEM,Michael Bennet,3
 Orleans,Town of Barre 1-2,President,,DEM,Elizabeth Warren,3
 Orleans,Town of Barre 1-2,President,,DEM,Andrew Yang,0
 Orleans,Town of Barre 1-2,President,,DEM,Deval Patrick,0
-Orleans,Town of Barre 1-2,President,,DEM,Undervotes,9
-Orleans,Town of Barre 1-2,President,,DEM,Overvotes,0
-Orleans,Town of Barre 1-2,President,,DEM,Write-ins,0
+Orleans,Town of Barre 1-2,President,,DEM,Under Votes,9
+Orleans,Town of Barre 1-2,President,,DEM,Over Votes,0
+Orleans,Town of Barre 1-2,President,,DEM,Write-in,0
 Orleans,Town of Carlton 1-3,President,,DEM,Pete Buttigieg,4
 Orleans,Town of Carlton 1-3,President,,DEM,Amy Klobuchar,2
 Orleans,Town of Carlton 1-3,President,,DEM,Joseph R. Biden,97
@@ -172,9 +456,9 @@ Orleans,Town of Carlton 1-3,President,,DEM,Michael Bennet,0
 Orleans,Town of Carlton 1-3,President,,DEM,Elizabeth Warren,4
 Orleans,Town of Carlton 1-3,President,,DEM,Andrew Yang,5
 Orleans,Town of Carlton 1-3,President,,DEM,Deval Patrick,3
-Orleans,Town of Carlton 1-3,President,,DEM,Undervotes,6
-Orleans,Town of Carlton 1-3,President,,DEM,Overvotes,0
-Orleans,Town of Carlton 1-3,President,,DEM,Write-ins,0
+Orleans,Town of Carlton 1-3,President,,DEM,Under Votes,6
+Orleans,Town of Carlton 1-3,President,,DEM,Over Votes,0
+Orleans,Town of Carlton 1-3,President,,DEM,Write-in,0
 Orleans,Town of Clarendon 1-3,President,,DEM,Pete Buttigieg,1
 Orleans,Town of Clarendon 1-3,President,,DEM,Amy Klobuchar,1
 Orleans,Town of Clarendon 1-3,President,,DEM,Joseph R. Biden,108
@@ -186,9 +470,9 @@ Orleans,Town of Clarendon 1-3,President,,DEM,Michael Bennet,0
 Orleans,Town of Clarendon 1-3,President,,DEM,Elizabeth Warren,6
 Orleans,Town of Clarendon 1-3,President,,DEM,Andrew Yang,2
 Orleans,Town of Clarendon 1-3,President,,DEM,Deval Patrick,0
-Orleans,Town of Clarendon 1-3,President,,DEM,Undervotes,7
-Orleans,Town of Clarendon 1-3,President,,DEM,Overvotes,2
-Orleans,Town of Clarendon 1-3,President,,DEM,Write-ins,0
+Orleans,Town of Clarendon 1-3,President,,DEM,Under Votes,7
+Orleans,Town of Clarendon 1-3,President,,DEM,Over Votes,2
+Orleans,Town of Clarendon 1-3,President,,DEM,Write-in,0
 Orleans,Town of Gaines 1-4,President,,DEM,Pete Buttigieg,5
 Orleans,Town of Gaines 1-4,President,,DEM,Amy Klobuchar,0
 Orleans,Town of Gaines 1-4,President,,DEM,Joseph R. Biden,99
@@ -200,9 +484,9 @@ Orleans,Town of Gaines 1-4,President,,DEM,Michael Bennet,1
 Orleans,Town of Gaines 1-4,President,,DEM,Elizabeth Warren,5
 Orleans,Town of Gaines 1-4,President,,DEM,Andrew Yang,0
 Orleans,Town of Gaines 1-4,President,,DEM,Deval Patrick,0
-Orleans,Town of Gaines 1-4,President,,DEM,Undervotes,5
-Orleans,Town of Gaines 1-4,President,,DEM,Overvotes,1
-Orleans,Town of Gaines 1-4,President,,DEM,Write-ins,0
+Orleans,Town of Gaines 1-4,President,,DEM,Under Votes,5
+Orleans,Town of Gaines 1-4,President,,DEM,Over Votes,1
+Orleans,Town of Gaines 1-4,President,,DEM,Write-in,0
 Orleans,Town of Kendall 1-3,President,,DEM,Pete Buttigieg,4
 Orleans,Town of Kendall 1-3,President,,DEM,Amy Klobuchar,2
 Orleans,Town of Kendall 1-3,President,,DEM,Joseph R. Biden,78
@@ -214,9 +498,9 @@ Orleans,Town of Kendall 1-3,President,,DEM,Michael Bennet,0
 Orleans,Town of Kendall 1-3,President,,DEM,Elizabeth Warren,5
 Orleans,Town of Kendall 1-3,President,,DEM,Andrew Yang,1
 Orleans,Town of Kendall 1-3,President,,DEM,Deval Patrick,1
-Orleans,Town of Kendall 1-3,President,,DEM,Undervotes,1
-Orleans,Town of Kendall 1-3,President,,DEM,Overvotes,0
-Orleans,Town of Kendall 1-3,President,,DEM,Write-ins,0
+Orleans,Town of Kendall 1-3,President,,DEM,Under Votes,1
+Orleans,Town of Kendall 1-3,President,,DEM,Over Votes,0
+Orleans,Town of Kendall 1-3,President,,DEM,Write-in,0
 Orleans,Town of Murray 1-6,President,,DEM,Pete Buttigieg,6
 Orleans,Town of Murray 1-6,President,,DEM,Amy Klobuchar,4
 Orleans,Town of Murray 1-6,President,,DEM,Joseph R. Biden,95
@@ -228,9 +512,9 @@ Orleans,Town of Murray 1-6,President,,DEM,Michael Bennet,0
 Orleans,Town of Murray 1-6,President,,DEM,Elizabeth Warren,6
 Orleans,Town of Murray 1-6,President,,DEM,Andrew Yang,0
 Orleans,Town of Murray 1-6,President,,DEM,Deval Patrick,0
-Orleans,Town of Murray 1-6,President,,DEM,Undervotes,6
-Orleans,Town of Murray 1-6,President,,DEM,Overvotes,0
-Orleans,Town of Murray 1-6,President,,DEM,Write-ins,0
+Orleans,Town of Murray 1-6,President,,DEM,Under Votes,6
+Orleans,Town of Murray 1-6,President,,DEM,Over Votes,0
+Orleans,Town of Murray 1-6,President,,DEM,Write-in,0
 Orleans,Town of Ridgeway 1-7,President,,DEM,Pete Buttigieg,6
 Orleans,Town of Ridgeway 1-7,President,,DEM,Amy Klobuchar,2
 Orleans,Town of Ridgeway 1-7,President,,DEM,Joseph R. Biden,161
@@ -242,9 +526,9 @@ Orleans,Town of Ridgeway 1-7,President,,DEM,Michael Bennet,1
 Orleans,Town of Ridgeway 1-7,President,,DEM,Elizabeth Warren,8
 Orleans,Town of Ridgeway 1-7,President,,DEM,Andrew Yang,1
 Orleans,Town of Ridgeway 1-7,President,,DEM,Deval Patrick,1
-Orleans,Town of Ridgeway 1-7,President,,DEM,Undervotes,7
-Orleans,Town of Ridgeway 1-7,President,,DEM,Overvotes,0
-Orleans,Town of Ridgeway 1-7,President,,DEM,Write-ins,0
+Orleans,Town of Ridgeway 1-7,President,,DEM,Under Votes,7
+Orleans,Town of Ridgeway 1-7,President,,DEM,Over Votes,0
+Orleans,Town of Ridgeway 1-7,President,,DEM,Write-in,0
 Orleans,Town of Shelby 1-4,President,,DEM,Pete Buttigieg,6
 Orleans,Town of Shelby 1-4,President,,DEM,Amy Klobuchar,4
 Orleans,Town of Shelby 1-4,President,,DEM,Joseph R. Biden,137
@@ -256,9 +540,9 @@ Orleans,Town of Shelby 1-4,President,,DEM,Michael Bennet,2
 Orleans,Town of Shelby 1-4,President,,DEM,Elizabeth Warren,4
 Orleans,Town of Shelby 1-4,President,,DEM,Andrew Yang,2
 Orleans,Town of Shelby 1-4,President,,DEM,Deval Patrick,1
-Orleans,Town of Shelby 1-4,President,,DEM,Undervotes,13
-Orleans,Town of Shelby 1-4,President,,DEM,Overvotes,1
-Orleans,Town of Shelby 1-4,President,,DEM,Write-ins,0
+Orleans,Town of Shelby 1-4,President,,DEM,Under Votes,13
+Orleans,Town of Shelby 1-4,President,,DEM,Over Votes,1
+Orleans,Town of Shelby 1-4,President,,DEM,Write-in,0
 Orleans,Town of Yates 1-2,President,,DEM,Pete Buttigieg,0
 Orleans,Town of Yates 1-2,President,,DEM,Amy Klobuchar,2
 Orleans,Town of Yates 1-2,President,,DEM,Joseph R. Biden,56
@@ -270,6 +554,276 @@ Orleans,Town of Yates 1-2,President,,DEM,Michael Bennet,0
 Orleans,Town of Yates 1-2,President,,DEM,Elizabeth Warren,2
 Orleans,Town of Yates 1-2,President,,DEM,Andrew Yang,1
 Orleans,Town of Yates 1-2,President,,DEM,Deval Patrick,1
-Orleans,Town of Yates 1-2,President,,DEM,Undervotes,2
-Orleans,Town of Yates 1-2,President,,DEM,Overvotes,0
-Orleans,Town of Yates 1-2,President,,DEM,Write-ins,0
+Orleans,Town of Yates 1-2,President,,DEM,Under Votes,2
+Orleans,Town of Yates 1-2,President,,DEM,Over Votes,0
+Orleans,Town of Yates 1-2,President,,DEM,Write-in,0
+Orleans,Town of Albion 1-6,Delegates to the DNC,27,DEM,Margaret A. Murphy,114
+Orleans,Town of Albion 1-6,Delegates to the DNC,27,DEM,Terrence L. Melvin,93
+Orleans,Town of Albion 1-6,Delegates to the DNC,27,DEM,Jacalyn F. Whiting,110
+Orleans,Town of Albion 1-6,Delegates to the DNC,27,DEM,Bradley T. Felton,94
+Orleans,Town of Albion 1-6,Delegates to the DNC,27,DEM,Jeanne M. Crane,115
+Orleans,Town of Albion 1-6,Delegates to the DNC,27,DEM,Craig R. Bucki,87
+Orleans,Town of Albion 1-6,Delegates to the DNC,27,DEM,Anne Elizabeth Carr,39
+Orleans,Town of Albion 1-6,Delegates to the DNC,27,DEM,Ryder Littlejohn,28
+Orleans,Town of Albion 1-6,Delegates to the DNC,27,DEM,Wendy Mitchell,48
+Orleans,Town of Albion 1-6,Delegates to the DNC,27,DEM,Jerome T. Janik,25
+Orleans,Town of Albion 1-6,Delegates to the DNC,27,DEM,Deborah Yeomans,34
+Orleans,Town of Albion 1-6,Delegates to the DNC,27,DEM,Zachary Van Den Bosch,23
+Orleans,Town of Albion 1-6,Delegates to the DNC,27,DEM,Cynthia M. Appleton,31
+Orleans,Town of Albion 1-6,Delegates to the DNC,27,DEM,Patrick B. Burke,21
+Orleans,Town of Albion 1-6,Delegates to the DNC,27,DEM,Kara M. Kane,30
+Orleans,Town of Albion 1-6,Delegates to the DNC,27,DEM,Luke E. Wochensky,6
+Orleans,Town of Albion 1-6,Delegates to the DNC,27,DEM,Jessica A. Schuster,20
+Orleans,Town of Albion 1-6,Delegates to the DNC,27,DEM,Matthew J. Kibler,12
+Orleans,Town of Albion 1-6,Delegates to the DNC,27,DEM,Matthew Chapman,12
+Orleans,Town of Albion 1-6,Delegates to the DNC,27,DEM,Courtenay Sharpe,12
+Orleans,Town of Albion 1-6,Delegates to the DNC,27,DEM,Kailen Bittner,3
+Orleans,Town of Albion 1-6,Delegates to the DNC,27,DEM,Jean Marie Gunner,15
+Orleans,Town of Albion 1-6,Delegates to the DNC,27,DEM,Michael Menard,10
+Orleans,Town of Albion 1-6,Delegates to the DNC,27,DEM,Yvona Nestorowicz,16
+Orleans,Town of Albion 1-6,Delegates to the DNC,27,DEM,Under Votes,550
+Orleans,Town of Albion 1-6,Delegates to the DNC,27,DEM,Over Votes,0
+Orleans,Town of Albion 1-6,Delegates to the DNC,27,DEM,Write-in,0
+Orleans,Town of Barre 1-2,Delegates to the DNC,27,DEM,Margaret A. Murphy,26
+Orleans,Town of Barre 1-2,Delegates to the DNC,27,DEM,Terrence L. Melvin,20
+Orleans,Town of Barre 1-2,Delegates to the DNC,27,DEM,Jacalyn F. Whiting,21
+Orleans,Town of Barre 1-2,Delegates to the DNC,27,DEM,Bradley T. Felton,17
+Orleans,Town of Barre 1-2,Delegates to the DNC,27,DEM,Jeanne M. Crane,31
+Orleans,Town of Barre 1-2,Delegates to the DNC,27,DEM,Craig R. Bucki,18
+Orleans,Town of Barre 1-2,Delegates to the DNC,27,DEM,Anne Elizabeth Carr,9
+Orleans,Town of Barre 1-2,Delegates to the DNC,27,DEM,Ryder Littlejohn,9
+Orleans,Town of Barre 1-2,Delegates to the DNC,27,DEM,Wendy Mitchell,9
+Orleans,Town of Barre 1-2,Delegates to the DNC,27,DEM,Jerome T. Janik,8
+Orleans,Town of Barre 1-2,Delegates to the DNC,27,DEM,Deborah Yeomans,9
+Orleans,Town of Barre 1-2,Delegates to the DNC,27,DEM,Zachary Van Den Bosch,8
+Orleans,Town of Barre 1-2,Delegates to the DNC,27,DEM,Cynthia M. Appleton,4
+Orleans,Town of Barre 1-2,Delegates to the DNC,27,DEM,Patrick B. Burke,4
+Orleans,Town of Barre 1-2,Delegates to the DNC,27,DEM,Kara M. Kane,2
+Orleans,Town of Barre 1-2,Delegates to the DNC,27,DEM,Luke E. Wochensky,0
+Orleans,Town of Barre 1-2,Delegates to the DNC,27,DEM,Jessica A. Schuster,3
+Orleans,Town of Barre 1-2,Delegates to the DNC,27,DEM,Matthew J. Kibler,2
+Orleans,Town of Barre 1-2,Delegates to the DNC,27,DEM,Matthew Chapman,2
+Orleans,Town of Barre 1-2,Delegates to the DNC,27,DEM,Courtenay Sharpe,3
+Orleans,Town of Barre 1-2,Delegates to the DNC,27,DEM,Kailen Bittner,3
+Orleans,Town of Barre 1-2,Delegates to the DNC,27,DEM,Jean Marie Gunner,3
+Orleans,Town of Barre 1-2,Delegates to the DNC,27,DEM,Michael Menard,1
+Orleans,Town of Barre 1-2,Delegates to the DNC,27,DEM,Yvona Nestorowicz,4
+Orleans,Town of Barre 1-2,Delegates to the DNC,27,DEM,Under Votes,204
+Orleans,Town of Barre 1-2,Delegates to the DNC,27,DEM,Over Votes,0
+Orleans,Town of Barre 1-2,Delegates to the DNC,27,DEM,Write-in,0
+Orleans,Town of Carlton 1-3,Delegates to the DNC,27,DEM,Margaret A. Murphy,78
+Orleans,Town of Carlton 1-3,Delegates to the DNC,27,DEM,Terrence L. Melvin,62
+Orleans,Town of Carlton 1-3,Delegates to the DNC,27,DEM,Jacalyn F. Whiting,72
+Orleans,Town of Carlton 1-3,Delegates to the DNC,27,DEM,Bradley T. Felton,63
+Orleans,Town of Carlton 1-3,Delegates to the DNC,27,DEM,Jeanne M. Crane,80
+Orleans,Town of Carlton 1-3,Delegates to the DNC,27,DEM,Craig R. Bucki,59
+Orleans,Town of Carlton 1-3,Delegates to the DNC,27,DEM,Anne Elizabeth Carr,29
+Orleans,Town of Carlton 1-3,Delegates to the DNC,27,DEM,Ryder Littlejohn,15
+Orleans,Town of Carlton 1-3,Delegates to the DNC,27,DEM,Wendy Mitchell,26
+Orleans,Town of Carlton 1-3,Delegates to the DNC,27,DEM,Jerome T. Janik,14
+Orleans,Town of Carlton 1-3,Delegates to the DNC,27,DEM,Deborah Yeomans,19
+Orleans,Town of Carlton 1-3,Delegates to the DNC,27,DEM,Zachary Van Den Bosch,19
+Orleans,Town of Carlton 1-3,Delegates to the DNC,27,DEM,Cynthia M. Appleton,13
+Orleans,Town of Carlton 1-3,Delegates to the DNC,27,DEM,Patrick B. Burke,11
+Orleans,Town of Carlton 1-3,Delegates to the DNC,27,DEM,Kara M. Kane,9
+Orleans,Town of Carlton 1-3,Delegates to the DNC,27,DEM,Luke E. Wochensky,4
+Orleans,Town of Carlton 1-3,Delegates to the DNC,27,DEM,Jessica A. Schuster,11
+Orleans,Town of Carlton 1-3,Delegates to the DNC,27,DEM,Matthew J. Kibler,4
+Orleans,Town of Carlton 1-3,Delegates to the DNC,27,DEM,Matthew Chapman,10
+Orleans,Town of Carlton 1-3,Delegates to the DNC,27,DEM,Courtenay Sharpe,9
+Orleans,Town of Carlton 1-3,Delegates to the DNC,27,DEM,Kailen Bittner,4
+Orleans,Town of Carlton 1-3,Delegates to the DNC,27,DEM,Jean Marie Gunner,9
+Orleans,Town of Carlton 1-3,Delegates to the DNC,27,DEM,Michael Menard,6
+Orleans,Town of Carlton 1-3,Delegates to the DNC,27,DEM,Yvona Nestorowicz,9
+Orleans,Town of Carlton 1-3,Delegates to the DNC,27,DEM,Under Votes,193
+Orleans,Town of Carlton 1-3,Delegates to the DNC,27,DEM,Over Votes,0
+Orleans,Town of Carlton 1-3,Delegates to the DNC,27,DEM,Write-in,0
+Orleans,Town of Clarendon 1-3,Delegates to the DNC,27,DEM,Margaret A. Murphy,77
+Orleans,Town of Clarendon 1-3,Delegates to the DNC,27,DEM,Terrence L. Melvin,66
+Orleans,Town of Clarendon 1-3,Delegates to the DNC,27,DEM,Jacalyn F. Whiting,71
+Orleans,Town of Clarendon 1-3,Delegates to the DNC,27,DEM,Bradley T. Felton,60
+Orleans,Town of Clarendon 1-3,Delegates to the DNC,27,DEM,Jeanne M. Crane,75
+Orleans,Town of Clarendon 1-3,Delegates to the DNC,27,DEM,Craig R. Bucki,65
+Orleans,Town of Clarendon 1-3,Delegates to the DNC,27,DEM,Anne Elizabeth Carr,22
+Orleans,Town of Clarendon 1-3,Delegates to the DNC,27,DEM,Ryder Littlejohn,20
+Orleans,Town of Clarendon 1-3,Delegates to the DNC,27,DEM,Wendy Mitchell,25
+Orleans,Town of Clarendon 1-3,Delegates to the DNC,27,DEM,Jerome T. Janik,14
+Orleans,Town of Clarendon 1-3,Delegates to the DNC,27,DEM,Deborah Yeomans,21
+Orleans,Town of Clarendon 1-3,Delegates to the DNC,27,DEM,Zachary Van Den Bosch,15
+Orleans,Town of Clarendon 1-3,Delegates to the DNC,27,DEM,Cynthia M. Appleton,18
+Orleans,Town of Clarendon 1-3,Delegates to the DNC,27,DEM,Patrick B. Burke,8
+Orleans,Town of Clarendon 1-3,Delegates to the DNC,27,DEM,Kara M. Kane,16
+Orleans,Town of Clarendon 1-3,Delegates to the DNC,27,DEM,Luke E. Wochensky,6
+Orleans,Town of Clarendon 1-3,Delegates to the DNC,27,DEM,Jessica A. Schuster,12
+Orleans,Town of Clarendon 1-3,Delegates to the DNC,27,DEM,Matthew J. Kibler,9
+Orleans,Town of Clarendon 1-3,Delegates to the DNC,27,DEM,Matthew Chapman,10
+Orleans,Town of Clarendon 1-3,Delegates to the DNC,27,DEM,Courtenay Sharpe,11
+Orleans,Town of Clarendon 1-3,Delegates to the DNC,27,DEM,Kailen Bittner,1
+Orleans,Town of Clarendon 1-3,Delegates to the DNC,27,DEM,Jean Marie Gunner,8
+Orleans,Town of Clarendon 1-3,Delegates to the DNC,27,DEM,Michael Menard,7
+Orleans,Town of Clarendon 1-3,Delegates to the DNC,27,DEM,Yvona Nestorowicz,3
+Orleans,Town of Clarendon 1-3,Delegates to the DNC,27,DEM,Under Votes,284
+Orleans,Town of Clarendon 1-3,Delegates to the DNC,27,DEM,Over Votes,0
+Orleans,Town of Clarendon 1-3,Delegates to the DNC,27,DEM,Write-in,0
+Orleans,Town of Gaines 1-4,Delegates to the DNC,27,DEM,Margaret A. Murphy,51
+Orleans,Town of Gaines 1-4,Delegates to the DNC,27,DEM,Terrence L. Melvin,40
+Orleans,Town of Gaines 1-4,Delegates to the DNC,27,DEM,Jacalyn F. Whiting,41
+Orleans,Town of Gaines 1-4,Delegates to the DNC,27,DEM,Bradley T. Felton,39
+Orleans,Town of Gaines 1-4,Delegates to the DNC,27,DEM,Jeanne M. Crane,59
+Orleans,Town of Gaines 1-4,Delegates to the DNC,27,DEM,Craig R. Bucki,41
+Orleans,Town of Gaines 1-4,Delegates to the DNC,27,DEM,Anne Elizabeth Carr,19
+Orleans,Town of Gaines 1-4,Delegates to the DNC,27,DEM,Ryder Littlejohn,18
+Orleans,Town of Gaines 1-4,Delegates to the DNC,27,DEM,Wendy Mitchell,24
+Orleans,Town of Gaines 1-4,Delegates to the DNC,27,DEM,Jerome T. Janik,20
+Orleans,Town of Gaines 1-4,Delegates to the DNC,27,DEM,Deborah Yeomans,19
+Orleans,Town of Gaines 1-4,Delegates to the DNC,27,DEM,Zachary Van Den Bosch,15
+Orleans,Town of Gaines 1-4,Delegates to the DNC,27,DEM,Cynthia M. Appleton,12
+Orleans,Town of Gaines 1-4,Delegates to the DNC,27,DEM,Patrick B. Burke,3
+Orleans,Town of Gaines 1-4,Delegates to the DNC,27,DEM,Kara M. Kane,10
+Orleans,Town of Gaines 1-4,Delegates to the DNC,27,DEM,Luke E. Wochensky,2
+Orleans,Town of Gaines 1-4,Delegates to the DNC,27,DEM,Jessica A. Schuster,8
+Orleans,Town of Gaines 1-4,Delegates to the DNC,27,DEM,Matthew J. Kibler,3
+Orleans,Town of Gaines 1-4,Delegates to the DNC,27,DEM,Matthew Chapman,6
+Orleans,Town of Gaines 1-4,Delegates to the DNC,27,DEM,Courtenay Sharpe,8
+Orleans,Town of Gaines 1-4,Delegates to the DNC,27,DEM,Kailen Bittner,3
+Orleans,Town of Gaines 1-4,Delegates to the DNC,27,DEM,Jean Marie Gunner,6
+Orleans,Town of Gaines 1-4,Delegates to the DNC,27,DEM,Michael Menard,5
+Orleans,Town of Gaines 1-4,Delegates to the DNC,27,DEM,Yvona Nestorowicz,6
+Orleans,Town of Gaines 1-4,Delegates to the DNC,27,DEM,Under Votes,382
+Orleans,Town of Gaines 1-4,Delegates to the DNC,27,DEM,Over Votes,0
+Orleans,Town of Gaines 1-4,Delegates to the DNC,27,DEM,Write-in,0
+Orleans,Town of Kendall 1-3,Delegates to the DNC,27,DEM,Margaret A. Murphy,58
+Orleans,Town of Kendall 1-3,Delegates to the DNC,27,DEM,Terrence L. Melvin,47
+Orleans,Town of Kendall 1-3,Delegates to the DNC,27,DEM,Jacalyn F. Whiting,48
+Orleans,Town of Kendall 1-3,Delegates to the DNC,27,DEM,Bradley T. Felton,48
+Orleans,Town of Kendall 1-3,Delegates to the DNC,27,DEM,Jeanne M. Crane,57
+Orleans,Town of Kendall 1-3,Delegates to the DNC,27,DEM,Craig R. Bucki,46
+Orleans,Town of Kendall 1-3,Delegates to the DNC,27,DEM,Anne Elizabeth Carr,12
+Orleans,Town of Kendall 1-3,Delegates to the DNC,27,DEM,Ryder Littlejohn,12
+Orleans,Town of Kendall 1-3,Delegates to the DNC,27,DEM,Wendy Mitchell,18
+Orleans,Town of Kendall 1-3,Delegates to the DNC,27,DEM,Jerome T. Janik,12
+Orleans,Town of Kendall 1-3,Delegates to the DNC,27,DEM,Deborah Yeomans,12
+Orleans,Town of Kendall 1-3,Delegates to the DNC,27,DEM,Zachary Van Den Bosch,11
+Orleans,Town of Kendall 1-3,Delegates to the DNC,27,DEM,Cynthia M. Appleton,9
+Orleans,Town of Kendall 1-3,Delegates to the DNC,27,DEM,Patrick B. Burke,12
+Orleans,Town of Kendall 1-3,Delegates to the DNC,27,DEM,Kara M. Kane,5
+Orleans,Town of Kendall 1-3,Delegates to the DNC,27,DEM,Luke E. Wochensky,8
+Orleans,Town of Kendall 1-3,Delegates to the DNC,27,DEM,Jessica A. Schuster,9
+Orleans,Town of Kendall 1-3,Delegates to the DNC,27,DEM,Matthew J. Kibler,12
+Orleans,Town of Kendall 1-3,Delegates to the DNC,27,DEM,Matthew Chapman,5
+Orleans,Town of Kendall 1-3,Delegates to the DNC,27,DEM,Courtenay Sharpe,8
+Orleans,Town of Kendall 1-3,Delegates to the DNC,27,DEM,Kailen Bittner,1
+Orleans,Town of Kendall 1-3,Delegates to the DNC,27,DEM,Jean Marie Gunner,2
+Orleans,Town of Kendall 1-3,Delegates to the DNC,27,DEM,Michael Menard,4
+Orleans,Town of Kendall 1-3,Delegates to the DNC,27,DEM,Yvona Nestorowicz,3
+Orleans,Town of Kendall 1-3,Delegates to the DNC,27,DEM,Under Votes,159
+Orleans,Town of Kendall 1-3,Delegates to the DNC,27,DEM,Over Votes,0
+Orleans,Town of Kendall 1-3,Delegates to the DNC,27,DEM,Write-in,0
+Orleans,Town of Murray 1-6,Delegates to the DNC,27,DEM,Margaret A. Murphy,73
+Orleans,Town of Murray 1-6,Delegates to the DNC,27,DEM,Terrence L. Melvin,63
+Orleans,Town of Murray 1-6,Delegates to the DNC,27,DEM,Jacalyn F. Whiting,67
+Orleans,Town of Murray 1-6,Delegates to the DNC,27,DEM,Bradley T. Felton,66
+Orleans,Town of Murray 1-6,Delegates to the DNC,27,DEM,Jeanne M. Crane,69
+Orleans,Town of Murray 1-6,Delegates to the DNC,27,DEM,Craig R. Bucki,64
+Orleans,Town of Murray 1-6,Delegates to the DNC,27,DEM,Anne Elizabeth Carr,35
+Orleans,Town of Murray 1-6,Delegates to the DNC,27,DEM,Ryder Littlejohn,25
+Orleans,Town of Murray 1-6,Delegates to the DNC,27,DEM,Wendy Mitchell,32
+Orleans,Town of Murray 1-6,Delegates to the DNC,27,DEM,Jerome T. Janik,24
+Orleans,Town of Murray 1-6,Delegates to the DNC,27,DEM,Deborah Yeomans,30
+Orleans,Town of Murray 1-6,Delegates to the DNC,27,DEM,Zachary Van Den Bosch,27
+Orleans,Town of Murray 1-6,Delegates to the DNC,27,DEM,Cynthia M. Appleton,18
+Orleans,Town of Murray 1-6,Delegates to the DNC,27,DEM,Patrick B. Burke,13
+Orleans,Town of Murray 1-6,Delegates to the DNC,27,DEM,Kara M. Kane,17
+Orleans,Town of Murray 1-6,Delegates to the DNC,27,DEM,Luke E. Wochensky,8
+Orleans,Town of Murray 1-6,Delegates to the DNC,27,DEM,Jessica A. Schuster,12
+Orleans,Town of Murray 1-6,Delegates to the DNC,27,DEM,Matthew J. Kibler,8
+Orleans,Town of Murray 1-6,Delegates to the DNC,27,DEM,Matthew Chapman,5
+Orleans,Town of Murray 1-6,Delegates to the DNC,27,DEM,Courtenay Sharpe,9
+Orleans,Town of Murray 1-6,Delegates to the DNC,27,DEM,Kailen Bittner,4
+Orleans,Town of Murray 1-6,Delegates to the DNC,27,DEM,Jean Marie Gunner,8
+Orleans,Town of Murray 1-6,Delegates to the DNC,27,DEM,Michael Menard,3
+Orleans,Town of Murray 1-6,Delegates to the DNC,27,DEM,Yvona Nestorowicz,11
+Orleans,Town of Murray 1-6,Delegates to the DNC,27,DEM,Under Votes,203
+Orleans,Town of Murray 1-6,Delegates to the DNC,27,DEM,Over Votes,0
+Orleans,Town of Murray 1-6,Delegates to the DNC,27,DEM,Write-in,0
+Orleans,Town of Ridgeway 1-7,Delegates to the DNC,27,DEM,Margaret A. Murphy,102
+Orleans,Town of Ridgeway 1-7,Delegates to the DNC,27,DEM,Terrence L. Melvin,79
+Orleans,Town of Ridgeway 1-7,Delegates to the DNC,27,DEM,Jacalyn F. Whiting,86
+Orleans,Town of Ridgeway 1-7,Delegates to the DNC,27,DEM,Bradley T. Felton,81
+Orleans,Town of Ridgeway 1-7,Delegates to the DNC,27,DEM,Jeanne M. Crane,110
+Orleans,Town of Ridgeway 1-7,Delegates to the DNC,27,DEM,Craig R. Bucki,78
+Orleans,Town of Ridgeway 1-7,Delegates to the DNC,27,DEM,Anne Elizabeth Carr,49
+Orleans,Town of Ridgeway 1-7,Delegates to the DNC,27,DEM,Ryder Littlejohn,39
+Orleans,Town of Ridgeway 1-7,Delegates to the DNC,27,DEM,Wendy Mitchell,50
+Orleans,Town of Ridgeway 1-7,Delegates to the DNC,27,DEM,Jerome T. Janik,36
+Orleans,Town of Ridgeway 1-7,Delegates to the DNC,27,DEM,Deborah Yeomans,35
+Orleans,Town of Ridgeway 1-7,Delegates to the DNC,27,DEM,Zachary Van Den Bosch,37
+Orleans,Town of Ridgeway 1-7,Delegates to the DNC,27,DEM,Cynthia M. Appleton,24
+Orleans,Town of Ridgeway 1-7,Delegates to the DNC,27,DEM,Patrick B. Burke,24
+Orleans,Town of Ridgeway 1-7,Delegates to the DNC,27,DEM,Kara M. Kane,12
+Orleans,Town of Ridgeway 1-7,Delegates to the DNC,27,DEM,Luke E. Wochensky,6
+Orleans,Town of Ridgeway 1-7,Delegates to the DNC,27,DEM,Jessica A. Schuster,14
+Orleans,Town of Ridgeway 1-7,Delegates to the DNC,27,DEM,Matthew J. Kibler,14
+Orleans,Town of Ridgeway 1-7,Delegates to the DNC,27,DEM,Matthew Chapman,6
+Orleans,Town of Ridgeway 1-7,Delegates to the DNC,27,DEM,Courtenay Sharpe,13
+Orleans,Town of Ridgeway 1-7,Delegates to the DNC,27,DEM,Kailen Bittner,6
+Orleans,Town of Ridgeway 1-7,Delegates to the DNC,27,DEM,Jean Marie Gunner,10
+Orleans,Town of Ridgeway 1-7,Delegates to the DNC,27,DEM,Michael Menard,6
+Orleans,Town of Ridgeway 1-7,Delegates to the DNC,27,DEM,Yvona Nestorowicz,10
+Orleans,Town of Ridgeway 1-7,Delegates to the DNC,27,DEM,Under Votes,453
+Orleans,Town of Ridgeway 1-7,Delegates to the DNC,27,DEM,Over Votes,0
+Orleans,Town of Ridgeway 1-7,Delegates to the DNC,27,DEM,Write-in,0
+Orleans,Town of Shelby 1-4,Delegates to the DNC,27,DEM,Margaret A. Murphy,90
+Orleans,Town of Shelby 1-4,Delegates to the DNC,27,DEM,Terrence L. Melvin,73
+Orleans,Town of Shelby 1-4,Delegates to the DNC,27,DEM,Jacalyn F. Whiting,77
+Orleans,Town of Shelby 1-4,Delegates to the DNC,27,DEM,Bradley T. Felton,75
+Orleans,Town of Shelby 1-4,Delegates to the DNC,27,DEM,Jeanne M. Crane,114
+Orleans,Town of Shelby 1-4,Delegates to the DNC,27,DEM,Craig R. Bucki,76
+Orleans,Town of Shelby 1-4,Delegates to the DNC,27,DEM,Anne Elizabeth Carr,25
+Orleans,Town of Shelby 1-4,Delegates to the DNC,27,DEM,Ryder Littlejohn,21
+Orleans,Town of Shelby 1-4,Delegates to the DNC,27,DEM,Wendy Mitchell,22
+Orleans,Town of Shelby 1-4,Delegates to the DNC,27,DEM,Jerome T. Janik,17
+Orleans,Town of Shelby 1-4,Delegates to the DNC,27,DEM,Deborah Yeomans,13
+Orleans,Town of Shelby 1-4,Delegates to the DNC,27,DEM,Zachary Van Den Bosch,19
+Orleans,Town of Shelby 1-4,Delegates to the DNC,27,DEM,Cynthia M. Appleton,14
+Orleans,Town of Shelby 1-4,Delegates to the DNC,27,DEM,Patrick B. Burke,18
+Orleans,Town of Shelby 1-4,Delegates to the DNC,27,DEM,Kara M. Kane,11
+Orleans,Town of Shelby 1-4,Delegates to the DNC,27,DEM,Luke E. Wochensky,7
+Orleans,Town of Shelby 1-4,Delegates to the DNC,27,DEM,Jessica A. Schuster,13
+Orleans,Town of Shelby 1-4,Delegates to the DNC,27,DEM,Matthew J. Kibler,4
+Orleans,Town of Shelby 1-4,Delegates to the DNC,27,DEM,Matthew Chapman,9
+Orleans,Town of Shelby 1-4,Delegates to the DNC,27,DEM,Courtenay Sharpe,10
+Orleans,Town of Shelby 1-4,Delegates to the DNC,27,DEM,Kailen Bittner,7
+Orleans,Town of Shelby 1-4,Delegates to the DNC,27,DEM,Jean Marie Gunner,13
+Orleans,Town of Shelby 1-4,Delegates to the DNC,27,DEM,Michael Menard,5
+Orleans,Town of Shelby 1-4,Delegates to the DNC,27,DEM,Yvona Nestorowicz,12
+Orleans,Town of Shelby 1-4,Delegates to the DNC,27,DEM,Under Votes,395
+Orleans,Town of Shelby 1-4,Delegates to the DNC,27,DEM,Over Votes,0
+Orleans,Town of Shelby 1-4,Delegates to the DNC,27,DEM,Write-in,0
+Orleans,Town of Yates 1-2,Delegates to the DNC,27,DEM,Margaret A. Murphy,43
+Orleans,Town of Yates 1-2,Delegates to the DNC,27,DEM,Terrence L. Melvin,39
+Orleans,Town of Yates 1-2,Delegates to the DNC,27,DEM,Jacalyn F. Whiting,42
+Orleans,Town of Yates 1-2,Delegates to the DNC,27,DEM,Bradley T. Felton,41
+Orleans,Town of Yates 1-2,Delegates to the DNC,27,DEM,Jeanne M. Crane,46
+Orleans,Town of Yates 1-2,Delegates to the DNC,27,DEM,Craig R. Bucki,38
+Orleans,Town of Yates 1-2,Delegates to the DNC,27,DEM,Anne Elizabeth Carr,9
+Orleans,Town of Yates 1-2,Delegates to the DNC,27,DEM,Ryder Littlejohn,12
+Orleans,Town of Yates 1-2,Delegates to the DNC,27,DEM,Wendy Mitchell,9
+Orleans,Town of Yates 1-2,Delegates to the DNC,27,DEM,Jerome T. Janik,11
+Orleans,Town of Yates 1-2,Delegates to the DNC,27,DEM,Deborah Yeomans,8
+Orleans,Town of Yates 1-2,Delegates to the DNC,27,DEM,Zachary Van Den Bosch,8
+Orleans,Town of Yates 1-2,Delegates to the DNC,27,DEM,Cynthia M. Appleton,6
+Orleans,Town of Yates 1-2,Delegates to the DNC,27,DEM,Patrick B. Burke,5
+Orleans,Town of Yates 1-2,Delegates to the DNC,27,DEM,Kara M. Kane,6
+Orleans,Town of Yates 1-2,Delegates to the DNC,27,DEM,Luke E. Wochensky,3
+Orleans,Town of Yates 1-2,Delegates to the DNC,27,DEM,Jessica A. Schuster,6
+Orleans,Town of Yates 1-2,Delegates to the DNC,27,DEM,Matthew J. Kibler,2
+Orleans,Town of Yates 1-2,Delegates to the DNC,27,DEM,Matthew Chapman,4
+Orleans,Town of Yates 1-2,Delegates to the DNC,27,DEM,Courtenay Sharpe,3
+Orleans,Town of Yates 1-2,Delegates to the DNC,27,DEM,Kailen Bittner,3
+Orleans,Town of Yates 1-2,Delegates to the DNC,27,DEM,Jean Marie Gunner,2
+Orleans,Town of Yates 1-2,Delegates to the DNC,27,DEM,Michael Menard,4
+Orleans,Town of Yates 1-2,Delegates to the DNC,27,DEM,Yvona Nestorowicz,6
+Orleans,Town of Yates 1-2,Delegates to the DNC,27,DEM,Under Votes,118
+Orleans,Town of Yates 1-2,Delegates to the DNC,27,DEM,Over Votes,0
+Orleans,Town of Yates 1-2,Delegates to the DNC,27,DEM,Write-in,0

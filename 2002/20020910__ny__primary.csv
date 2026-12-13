@@ -77,8 +77,6 @@ Rensselaer,Governor,,DEM,Andrew M. Cuomo,285
 Rensselaer,Governor,,DEM,H. Carl McCall,2452
 Rockland,Governor,,DEM,Andrew M. Cuomo,1935
 Rockland,Governor,,DEM,H. Carl McCall,9917
-St. Lawrence,Governor,,DEM,Andrew M. Cuomo,460
-St. Lawrence,Governor,,DEM,H. Carl McCall,1485
 Saratoga,Governor,,DEM,Andrew M. Cuomo,313
 Saratoga,Governor,,DEM,H. Carl McCall,2547
 Schenectady,Governor,,DEM,Andrew M. Cuomo,382
@@ -89,8 +87,10 @@ Schuyler,Governor,,DEM,Andrew M. Cuomo,35
 Schuyler,Governor,,DEM,H. Carl McCall,172
 Seneca,Governor,,DEM,Andrew M. Cuomo,75
 Seneca,Governor,,DEM,H. Carl McCall,455
-St. Lawrence,Governor,,DEM,Andrew M. Cuomo,218
-St. Lawrence,Governor,,DEM,H. Carl McCall,843
+St. Lawrence,Governor,,DEM,Andrew M. Cuomo,460
+St. Lawrence,Governor,,DEM,H. Carl McCall,1485
+Steuben,Governor,,DEM,Andrew M. Cuomo,218
+Steuben,Governor,,DEM,H. Carl McCall,843
 Suffolk,Governor,,DEM,Andrew M. Cuomo,2930
 Suffolk,Governor,,DEM,H. Carl McCall,12759
 Sullivan,Governor,,DEM,Andrew M. Cuomo,175
@@ -201,8 +201,6 @@ Rensselaer,Governor,,IND,George E. Pataki,193
 Rensselaer,Governor,,IND,B. Thomas Golisano,150
 Rockland,Governor,,IND,George E. Pataki,191
 Rockland,Governor,,IND,B. Thomas Golisano,106
-St. Lawrence,Governor,,IND,George E. Pataki,60
-St. Lawrence,Governor,,IND,B. Thomas Golisano,71
 Saratoga,Governor,,IND,George E. Pataki,106
 Saratoga,Governor,,IND,B. Thomas Golisano,215
 Schenectady,Governor,,IND,George E. Pataki,192
@@ -213,8 +211,10 @@ Schuyler,Governor,,IND,George E. Pataki,11
 Schuyler,Governor,,IND,B. Thomas Golisano,11
 Seneca,Governor,,IND,George E. Pataki,19
 Seneca,Governor,,IND,B. Thomas Golisano,32
-St. Lawrence,Governor,,IND,George E. Pataki,43
-St. Lawrence,Governor,,IND,B. Thomas Golisano,64
+St. Lawrence,Governor,,IND,George E. Pataki,60
+St. Lawrence,Governor,,IND,B. Thomas Golisano,71
+Steuben,Governor,,IND,George E. Pataki,43
+Steuben,Governor,,IND,B. Thomas Golisano,64
 Suffolk,Governor,,IND,George E. Pataki,673
 Suffolk,Governor,,IND,B. Thomas Golisano,662
 Sullivan,Governor,,IND,George E. Pataki,30
@@ -325,8 +325,6 @@ Rensselaer,Governor,,CON,George E. Pataki,720
 Rensselaer,Governor,,CON,B. Thomas Golisano,112
 Rockland,Governor,,CON,George E. Pataki,749
 Rockland,Governor,,CON,B. Thomas Golisano,9
-St. Lawrence,Governor,,CON,George E. Pataki,112
-St. Lawrence,Governor,,CON,B. Thomas Golisano,10
 Saratoga,Governor,,CON,George E. Pataki,152
 Saratoga,Governor,,CON,B. Thomas Golisano,38
 Schenectady,Governor,,CON,George E. Pataki,263
@@ -337,8 +335,10 @@ Schuyler,Governor,,CON,George E. Pataki,26
 Schuyler,Governor,,CON,B. Thomas Golisano,5
 Seneca,Governor,,CON,George E. Pataki,76
 Seneca,Governor,,CON,B. Thomas Golisano,13
-St. Lawrence,Governor,,CON,George E. Pataki,59
-St. Lawrence,Governor,,CON,B. Thomas Golisano,17
+St. Lawrence,Governor,,CON,George E. Pataki,112
+St. Lawrence,Governor,,CON,B. Thomas Golisano,10
+Steuben,Governor,,CON,George E. Pataki,59
+Steuben,Governor,,CON,B. Thomas Golisano,17
 Suffolk,Governor,,CON,George E. Pataki,2641
 Suffolk,Governor,,CON,B. Thomas Golisano,230
 Sullivan,Governor,,CON,George E. Pataki,90
@@ -449,8 +449,6 @@ Rensselaer,Lieutenant Governor,,DEM,Dennis Mehiel,1646
 Rensselaer,Lieutenant Governor,,DEM,Charles G. King,428
 Rockland,Lieutenant Governor,,DEM,Dennis Mehiel,4776
 Rockland,Lieutenant Governor,,DEM,Charles G. King,1920
-St. Lawrence,Lieutenant Governor,,DEM,Dennis Mehiel,682
-St. Lawrence,Lieutenant Governor,,DEM,Charles G. King,505
 Saratoga,Lieutenant Governor,,DEM,Dennis Mehiel,1546
 Saratoga,Lieutenant Governor,,DEM,Charles G. King,586
 Schenectady,Lieutenant Governor,,DEM,Dennis Mehiel,1861
@@ -461,8 +459,10 @@ Schuyler,Lieutenant Governor,,DEM,Dennis Mehiel,106
 Schuyler,Lieutenant Governor,,DEM,Charles G. King,52
 Seneca,Lieutenant Governor,,DEM,Dennis Mehiel,252
 Seneca,Lieutenant Governor,,DEM,Charles G. King,123
-St. Lawrence,Lieutenant Governor,,DEM,Dennis Mehiel,510
-St. Lawrence,Lieutenant Governor,,DEM,Charles G. King,304
+St. Lawrence,Lieutenant Governor,,DEM,Dennis Mehiel,682
+St. Lawrence,Lieutenant Governor,,DEM,Charles G. King,505
+Steuben,Lieutenant Governor,,DEM,Dennis Mehiel,510
+Steuben,Lieutenant Governor,,DEM,Charles G. King,304
 Suffolk,Lieutenant Governor,,DEM,Dennis Mehiel,9464
 Suffolk,Lieutenant Governor,,DEM,Charles G. King,2825
 Sullivan,Lieutenant Governor,,DEM,Dennis Mehiel,649
@@ -573,8 +573,6 @@ Rensselaer,Lieutenant Governor,,IND,Mary O. Donohue,199
 Rensselaer,Lieutenant Governor,,IND,William J. Neild,79
 Rockland,Lieutenant Governor,,IND,Mary O. Donohue,166
 Rockland,Lieutenant Governor,,IND,William J. Neild,42
-St. Lawrence,Lieutenant Governor,,IND,Mary O. Donohue,49
-St. Lawrence,Lieutenant Governor,,IND,William J. Neild,34
 Saratoga,Lieutenant Governor,,IND,Mary O. Donohue,114
 Saratoga,Lieutenant Governor,,IND,William J. Neild,120
 Schenectady,Lieutenant Governor,,IND,Mary O. Donohue,187
@@ -585,8 +583,10 @@ Schuyler,Lieutenant Governor,,IND,Mary O. Donohue,10
 Schuyler,Lieutenant Governor,,IND,William J. Neild,4
 Seneca,Lieutenant Governor,,IND,Mary O. Donohue,15
 Seneca,Lieutenant Governor,,IND,William J. Neild,13
-St. Lawrence,Lieutenant Governor,,IND,Mary O. Donohue,44
+St. Lawrence,Lieutenant Governor,,IND,Mary O. Donohue,49
 St. Lawrence,Lieutenant Governor,,IND,William J. Neild,34
+Steuben,Lieutenant Governor,,IND,Mary O. Donohue,44
+Steuben,Lieutenant Governor,,IND,William J. Neild,34
 Suffolk,Lieutenant Governor,,IND,Mary O. Donohue,627
 Suffolk,Lieutenant Governor,,IND,William J. Neild,478
 Sullivan,Lieutenant Governor,,IND,Mary O. Donohue,34
@@ -736,9 +736,6 @@ Rensselaer,Lieutenant Governor,,WOR,Dennis Mehiel,16
 Rockland,Lieutenant Governor,,WOR,Elon Harpaz,2
 Rockland,Lieutenant Governor,,WOR,Charles G. King,0
 Rockland,Lieutenant Governor,,WOR,Dennis Mehiel,10
-St. Lawrence,Lieutenant Governor,,WOR,Elon Harpaz,0
-St. Lawrence,Lieutenant Governor,,WOR,Charles G. King,1
-St. Lawrence,Lieutenant Governor,,WOR,Dennis Mehiel,0
 Saratoga,Lieutenant Governor,,WOR,Elon Harpaz,0
 Saratoga,Lieutenant Governor,,WOR,Charles G. King,0
 Saratoga,Lieutenant Governor,,WOR,Dennis Mehiel,3
@@ -757,6 +754,9 @@ Seneca,Lieutenant Governor,,WOR,Dennis Mehiel,1
 St. Lawrence,Lieutenant Governor,,WOR,Elon Harpaz,0
 St. Lawrence,Lieutenant Governor,,WOR,Charles G. King,1
 St. Lawrence,Lieutenant Governor,,WOR,Dennis Mehiel,0
+Steuben,Lieutenant Governor,,WOR,Elon Harpaz,0
+Steuben,Lieutenant Governor,,WOR,Charles G. King,1
+Steuben,Lieutenant Governor,,WOR,Dennis Mehiel,0
 Suffolk,Lieutenant Governor,,WOR,Elon Harpaz,11
 Suffolk,Lieutenant Governor,,WOR,Charles G. King,13
 Suffolk,Lieutenant Governor,,WOR,Dennis Mehiel,20
@@ -883,8 +883,6 @@ Rensselaer,Comptroller,,DEM,Alan G. Hevesi,1127
 Rensselaer,Comptroller,,DEM,William J. Mulrow,1269
 Rockland,Comptroller,,DEM,Alan G. Hevesi,7538
 Rockland,Comptroller,,DEM,William J. Mulrow,3046
-St. Lawrence,Comptroller,,DEM,Alan G. Hevesi,481
-St. Lawrence,Comptroller,,DEM,William J. Mulrow,956
 Saratoga,Comptroller,,DEM,Alan G. Hevesi,1080
 Saratoga,Comptroller,,DEM,William J. Mulrow,1200
 Schenectady,Comptroller,,DEM,Alan G. Hevesi,1402
@@ -895,8 +893,10 @@ Schuyler,Comptroller,,DEM,Alan G. Hevesi,46
 Schuyler,Comptroller,,DEM,William J. Mulrow,122
 Seneca,Comptroller,,DEM,Alan G. Hevesi,153
 Seneca,Comptroller,,DEM,William J. Mulrow,287
-St. Lawrence,Comptroller,,DEM,Alan G. Hevesi,310
-St. Lawrence,Comptroller,,DEM,William J. Mulrow,551
+St. Lawrence,Comptroller,,DEM,Alan G. Hevesi,481
+St. Lawrence,Comptroller,,DEM,William J. Mulrow,956
+Steuben,Comptroller,,DEM,Alan G. Hevesi,310
+Steuben,Comptroller,,DEM,William J. Mulrow,551
 Suffolk,Comptroller,,DEM,Alan G. Hevesi,8654
 Suffolk,Comptroller,,DEM,William J. Mulrow,4621
 Sullivan,Comptroller,,DEM,Alan G. Hevesi,717
@@ -1007,8 +1007,6 @@ Rensselaer,Comptroller,,RTL,John W. Berry,12
 Rensselaer,Comptroller,,RTL,Garifalia Christea,2
 Rockland,Comptroller,,RTL,John W. Berry,25
 Rockland,Comptroller,,RTL,Garifalia Christea,44
-St. Lawrence,Comptroller,,RTL,John W. Berry,1
-St. Lawrence,Comptroller,,RTL,Garifalia Christea,11
 Saratoga,Comptroller,,RTL,John W. Berry,5
 Saratoga,Comptroller,,RTL,Garifalia Christea,11
 Schenectady,Comptroller,,RTL,John W. Berry,3
@@ -1019,8 +1017,10 @@ Schuyler,Comptroller,,RTL,John W. Berry,2
 Schuyler,Comptroller,,RTL,Garifalia Christea,0
 Seneca,Comptroller,,RTL,John W. Berry,4
 Seneca,Comptroller,,RTL,Garifalia Christea,10
-St. Lawrence,Comptroller,,RTL,John W. Berry,2
-St. Lawrence,Comptroller,,RTL,Garifalia Christea,8
+St. Lawrence,Comptroller,,RTL,John W. Berry,1
+St. Lawrence,Comptroller,,RTL,Garifalia Christea,11
+Steuben,Comptroller,,RTL,John W. Berry,2
+Steuben,Comptroller,,RTL,Garifalia Christea,8
 Suffolk,Comptroller,,RTL,John W. Berry,154
 Suffolk,Comptroller,,RTL,Garifalia Christea,102
 Sullivan,Comptroller,,RTL,John W. Berry,5
@@ -1131,8 +1131,6 @@ Rensselaer,Comptroller,,WOR,Alan G. Hevesi,10
 Rensselaer,Comptroller,,WOR,William J. Mulrow,12
 Rockland,Comptroller,,WOR,Alan G. Hevesi,14
 Rockland,Comptroller,,WOR,William J. Mulrow,7
-St. Lawrence,Comptroller,,WOR,Alan G. Hevesi,0
-St. Lawrence,Comptroller,,WOR,William J. Mulrow,2
 Saratoga,Comptroller,,WOR,Alan G. Hevesi,1
 Saratoga,Comptroller,,WOR,William J. Mulrow,5
 Schenectady,Comptroller,,WOR,Alan G. Hevesi,3
@@ -1144,7 +1142,9 @@ Schuyler,Comptroller,,WOR,William J. Mulrow,0
 Seneca,Comptroller,,WOR,Alan G. Hevesi,0
 Seneca,Comptroller,,WOR,William J. Mulrow,0
 St. Lawrence,Comptroller,,WOR,Alan G. Hevesi,0
-St. Lawrence,Comptroller,,WOR,William J. Mulrow,1
+St. Lawrence,Comptroller,,WOR,William J. Mulrow,2
+Steuben,Comptroller,,WOR,Alan G. Hevesi,0
+Steuben,Comptroller,,WOR,William J. Mulrow,1
 Suffolk,Comptroller,,WOR,Alan G. Hevesi,28
 Suffolk,Comptroller,,WOR,William J. Mulrow,20
 Sullivan,Comptroller,,WOR,Alan G. Hevesi,0

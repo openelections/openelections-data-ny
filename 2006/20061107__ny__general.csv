@@ -1854,6 +1854,8 @@ Orange,State Assembly,97,REP,Ann G. Rabbitt,15199
 Orange,State Assembly,97,DEM,Michael D. Paduch,13770
 Orange,State Assembly,97,IND,Ann G. Rabbitt,1078
 Orange,State Assembly,97,CON,Ann G. Rabbitt,1560
+Orange,State Assembly,97,WOR,Michael D. Paduch,566
+Orange,State Assembly,97,"Blank, Void, Scattering","Blank, Void, Scattering",5393
 Orange,State Assembly,98,DEM,Aileen M. Gunther,7128
 Orange,State Assembly,98,CON,Aileen M. Gunther,801
 Orange,State Assembly,98,"Blank, Void, Scattering","Blank, Void, Scattering",5734
@@ -2026,8 +2028,6 @@ Rockland,State Assembly,96,IND,Richard Randazzo,103
 Rockland,State Assembly,96,CON,Nancy Calhoun,397
 Rockland,State Assembly,96,WOR,Richard Randazzo,86
 Rockland,State Assembly,96,"Blank, Void, Scattering","Blank, Void, Scattering",438
-Rockland,State Assembly,97,WOR,Michael D. Paduch,566
-Rockland,State Assembly,97,"Blank, Void, Scattering","Blank, Void, Scattering",5393
 Rockland,State Assembly,97,REP,Ann G. Rabbitt,1581
 Rockland,State Assembly,97,DEM,Michael D. Paduch,1946
 Rockland,State Assembly,97,IND,Ann G. Rabbitt,199
@@ -2051,6 +2051,7 @@ Saratoga,State Assembly,110,DEM,Michael C. Eidens,8074
 Saratoga,State Assembly,110,IND,James N. Tedisco,1637
 Saratoga,State Assembly,110,CON,James N. Tedisco,1203
 Saratoga,State Assembly,110,WOR,Michael C. Eidens,610
+Saratoga,State Assembly,110,"Blank, Void, Scattering","Blank, Void, Scattering",2171
 Saratoga,State Assembly,112,REP,Roy J. McDonald,9619
 Saratoga,State Assembly,112,DEM,David J. Carter,6067
 Saratoga,State Assembly,112,IND,Roy J. McDonald,1007
@@ -2067,7 +2068,6 @@ Schenectady,State Assembly,105,IND,Paul D. Tonko,1946
 Schenectady,State Assembly,105,CON,John R. Mertz,989
 Schenectady,State Assembly,105,WOR,Paul D. Tonko,830
 Schenectady,State Assembly,105,"Blank, Void, Scattering","Blank, Void, Scattering",1776
-Schenectady,State Assembly,110,"Blank, Void, Scattering","Blank, Void, Scattering",2171
 Schenectady,State Assembly,110,REP,James N. Tedisco,12499
 Schenectady,State Assembly,110,DEM,Michael C. Eidens,9368
 Schenectady,State Assembly,110,IND,James N. Tedisco,1961
@@ -2835,10 +2835,10 @@ Bronx,U.S. House,7,DEM,Joseph Crowley,38859
 Bronx,U.S. House,7,CON,Kevin Brawley,1155
 Bronx,U.S. House,7,WOR,Joseph Crowley,2379
 Bronx,U.S. House,7,"Blank, Void, Scattering","Blank, Void, Scattering",15139
-Bronx,U.S. House,14,REP,Edward Daniels,0
-Bronx,U.S. House,14,DEM,Charles B. Rangel,0
-Bronx,U.S. House,14,WOR,Charles B. Rangel,0
-Bronx,U.S. House,14,"Blank, Void, Scattering","Blank, Void, Scattering",0
+Bronx,U.S. House,15,REP,Edward Daniels,0
+Bronx,U.S. House,15,DEM,Charles B. Rangel,0
+Bronx,U.S. House,15,WOR,Charles B. Rangel,0
+Bronx,U.S. House,15,"Blank, Void, Scattering","Blank, Void, Scattering",0
 Bronx,U.S. House,16,REP,Ali Mohamed,2045
 Bronx,U.S. House,16,DEM,Jose E. Serrano,53179
 Bronx,U.S. House,16,CON,Ali Mohamed,714
@@ -2922,6 +2922,7 @@ Delaware,U.S. House,20,DEM,Kirsten E. Gillibrand,5501
 Delaware,U.S. House,20,IND,John E. Sweeney,416
 Delaware,U.S. House,20,CON,John E. Sweeney,462
 Delaware,U.S. House,20,WOR,Kirsten E. Gillibrand,322
+Delaware,U.S. House,20,"Blank, Void, Scattering","Blank, Void, Scattering",1054
 Delaware,U.S. House,22,DEM,Maurice D. Hinchey,674
 Delaware,U.S. House,22,IND,Maurice D. Hinchey,77
 Delaware,U.S. House,22,WOR,Maurice D. Hinchey,48
@@ -2931,7 +2932,6 @@ Dutchess,U.S. House,19,DEM,John Hall,21078
 Dutchess,U.S. House,19,IND,Sue W. Kelly,1349
 Dutchess,U.S. House,19,CON,Sue W. Kelly,2197
 Dutchess,U.S. House,19,"Blank, Void, Scattering","Blank, Void, Scattering",2229
-Dutchess,U.S. House,20,"Blank, Void, Scattering","Blank, Void, Scattering",1054
 Dutchess,U.S. House,20,REP,John E. Sweeney,12116
 Dutchess,U.S. House,20,DEM,Kirsten E. Gillibrand,16485
 Dutchess,U.S. House,20,IND,John E. Sweeney,768
@@ -3135,10 +3135,10 @@ New York,U.S. House,14,DEM,Carolyn B. Maloney,88379
 New York,U.S. House,14,IND,Carolyn B. Maloney,3634
 New York,U.S. House,14,WOR,Carolyn B. Maloney,6798
 New York,U.S. House,14,"Blank, Void, Scattering","Blank, Void, Scattering",7858
-New York,U.S. House,14,REP,Edward Daniels,6592
-New York,U.S. House,14,DEM,Charles B. Rangel,93857
-New York,U.S. House,14,WOR,Charles B. Rangel,10059
-New York,U.S. House,14,"Blank, Void, Scattering","Blank, Void, Scattering",18681
+New York,U.S. House,15,REP,Edward Daniels,6592
+New York,U.S. House,15,DEM,Charles B. Rangel,93857
+New York,U.S. House,15,WOR,Charles B. Rangel,10059
+New York,U.S. House,15,"Blank, Void, Scattering","Blank, Void, Scattering",18681
 Niagara,U.S. House,26,REP,Thomas M. Reynolds,13962
 Niagara,U.S. House,26,DEM,Jack Davis,15042
 Niagara,U.S. House,26,IND,Jack Davis,1712
@@ -3252,10 +3252,10 @@ Queens,U.S. House,14,DEM,Carolyn B. Maloney,18716
 Queens,U.S. House,14,IND,Carolyn B. Maloney,753
 Queens,U.S. House,14,WOR,Carolyn B. Maloney,1302
 Queens,U.S. House,14,"Blank, Void, Scattering","Blank, Void, Scattering",4474
-Queens,U.S. House,14,REP,Edward Daniels,0
-Queens,U.S. House,14,DEM,Charles B. Rangel,0
-Queens,U.S. House,14,WOR,Charles B. Rangel,0
-Queens,U.S. House,14,"Blank, Void, Scattering","Blank, Void, Scattering",0
+Queens,U.S. House,15,REP,Edward Daniels,0
+Queens,U.S. House,15,DEM,Charles B. Rangel,0
+Queens,U.S. House,15,WOR,Charles B. Rangel,0
+Queens,U.S. House,15,"Blank, Void, Scattering","Blank, Void, Scattering",0
 Rensselaer,U.S. House,20,REP,John E. Sweeney,9139
 Rensselaer,U.S. House,20,DEM,Kirsten E. Gillibrand,11821
 Rensselaer,U.S. House,20,IND,John E. Sweeney,858

@@ -525,13 +525,27 @@ def _read_canvass(cfg):
                     if not contest_party and code:
                         contest_party = code
                     colspec.append((ci, "cand", name))
+            in_recap = False
             for r in rows[1:]:
                 c0 = _s(r[0]) if r and r[0] is not None else ""
-                if not c0 or c0.lower().endswith("total") or c0 == "Office Total":
+                if c0.lower().endswith("recapitulation"):
+                    # the town/city recapitulation section repeats ward /
+                    # town-level subtotals that other sections elsewhere in
+                    # the county carry under identical labels (Erie: both
+                    # Lackawanna and Tonawanda have a "First Ward"); skip the
+                    # whole section, ED-level rows already cover the data.
+                    in_recap = True
                     continue
-                # precinct rows have a numeric first-candidate cell; town
-                # headers have None there
-                if not any(isinstance(r[ci], (int, float)) for ci, _, _ in colspec):
+                numeric_row = any(isinstance(r[ci], (int, float))
+                                  for ci, _, _ in colspec if ci < len(r))
+                if not numeric_row:
+                    # a label-only row is a section header: it ends the
+                    # current recap zone and is skipped like any header
+                    in_recap = False
+                    continue
+                if in_recap:
+                    continue
+                if not c0 or c0.lower().endswith("total") or c0 == "Office Total":
                     continue
                 for ci, kind, label in colspec:
                     raw = r[ci] if ci < len(r) else None
@@ -3290,6 +3304,30 @@ def parse(cfg: CountyConfig) -> ParseResult:
         acc.notes.append(f"{arith} per-precinct arithmetic mismatch(es) "
                          f"(source-data gaps; review)")
     acc.ed_total.clear()
+
+    # -- collapse duplicate blank-party over/under rows ----------------------
+    # A party-split contest (e.g. U.S. House with both a DEM and a REP table)
+    # makes each party's table contribute its own blank-party Under Votes (or
+    # Over Votes) row; the dataset carries one blank-party summary row per
+    # (precinct, contest), so fold the copies by summation.  Candidate and
+    # Write-in rows are keyed by party and stay split.
+    merged: list = []
+    ovs_pos: dict[tuple, int] = {}
+    for row in acc.rows:
+        prec, office, district, party, cand, votes = row
+        if party == "" and str(cand) in ("Over Votes", "Under Votes"):
+            k = (prec, office, district, party, cand)
+            pos = ovs_pos.get(k)
+            if pos is None:
+                ovs_pos[k] = len(merged)
+                merged.append(row)
+            else:
+                base = merged[pos]
+                merged[pos] = base[:5] + (base[5] + votes,)
+                continue
+        else:
+            merged.append(row)
+    acc.rows = merged
 
     res = acc.result()
 

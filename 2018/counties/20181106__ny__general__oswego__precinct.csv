@@ -6950,15 +6950,15 @@ Oswego,Williamstown 1,U.S. House,22,Anthony J Brindisi,WEP,4
 Oswego,Williamstown 1,U.S. House,22,Claudia Tenney,REF,1
 Oswego,Williamstown 1,U.S. House,22,Write-ins,,0
 Oswego,Williamstown 1,U.S. House,22,Voids/Blanks,,10
-Oswego,Williamstown 1,U.S. House,22,Anthony J Brindisi,DEM,"5,164"
-Oswego,Williamstown 1,U.S. House,22,Claudia Tenney,REP,"8,442"
-Oswego,Williamstown 1,U.S. House,22,Claudia Tenney,CON,"1,069"
-Oswego,Williamstown 1,U.S. House,22,Anthony J Brindisi,WOR,238
-Oswego,Williamstown 1,U.S. House,22,Anthony J Brindisi,IND,297
-Oswego,Williamstown 1,U.S. House,22,Anthony J Brindisi,WEP,71
-Oswego,Williamstown 1,U.S. House,22,Claudia Tenney,REF,77
-Oswego,Williamstown 1,U.S. House,22,Write-ins,,2
-Oswego,Williamstown 1,U.S. House,22,Voids/Blanks,,462
+Oswego,Totals,U.S. House,22,Anthony J Brindisi,DEM,"5,164"
+Oswego,Totals,U.S. House,22,Claudia Tenney,REP,"8,442"
+Oswego,Totals,U.S. House,22,Claudia Tenney,CON,"1,069"
+Oswego,Totals,U.S. House,22,Anthony J Brindisi,WOR,238
+Oswego,Totals,U.S. House,22,Anthony J Brindisi,IND,297
+Oswego,Totals,U.S. House,22,Anthony J Brindisi,WEP,71
+Oswego,Totals,U.S. House,22,Claudia Tenney,REF,77
+Oswego,Totals,U.S. House,22,Write-ins,,2
+Oswego,Totals,U.S. House,22,Voids/Blanks,,462
 Oswego,Granby 1,U.S. House,24,Dana Balter,DEM,150
 Oswego,Granby 1,U.S. House,24,John M Katko,REP,249
 Oswego,Granby 1,U.S. House,24,John M Katko,CON,29
@@ -9125,14 +9125,14 @@ Oswego,Oswego Town 7,State Assembly,130,Brian D Manktelow,IND,15
 Oswego,Oswego Town 7,State Assembly,130,Brian D Manktelow,REF,1
 Oswego,Oswego Town 7,State Assembly,130,Write-ins,,0
 Oswego,Oswego Town 7,State Assembly,130,Voids/Blanks,,47
-Oswego,Oswego Town 7,State Assembly,130,Scott Comegys,DEM,"1,520"
-Oswego,Oswego Town 7,State Assembly,130,Brian D Manktelow,REP,"1,936"
-Oswego,Oswego Town 7,State Assembly,130,Brian D Manktelow,CON,299
-Oswego,Oswego Town 7,State Assembly,130,Scott Comegys,WOR,88
-Oswego,Oswego Town 7,State Assembly,130,Brian D Manktelow,IND,88
-Oswego,Oswego Town 7,State Assembly,130,Brian D Manktelow,REF,13
-Oswego,Oswego Town 7,State Assembly,130,Write-ins,,0
-Oswego,Oswego Town 7,State Assembly,130,Voids/Blanks,,457
+Oswego,Totals,State Assembly,130,Scott Comegys,DEM,"1,520"
+Oswego,Totals,State Assembly,130,Brian D Manktelow,REP,"1,936"
+Oswego,Totals,State Assembly,130,Brian D Manktelow,CON,299
+Oswego,Totals,State Assembly,130,Scott Comegys,WOR,88
+Oswego,Totals,State Assembly,130,Brian D Manktelow,IND,88
+Oswego,Totals,State Assembly,130,Brian D Manktelow,REF,13
+Oswego,Totals,State Assembly,130,Write-ins,,0
+Oswego,Totals,State Assembly,130,Voids/Blanks,,457
 Oswego,Albion 1,FAMILY COURT JUDGE for OSWEGO,,Allison Nelson,REP,124
 Oswego,Albion 1,FAMILY COURT JUDGE for OSWEGO,,Thomas Benedetto,CON,126
 Oswego,Albion 1,FAMILY COURT JUDGE for OSWEGO,,Allison Nelson,IND,4
@@ -10693,19 +10693,16 @@ Oswego,Palermo 3,"COUNTY LEGISLATOR for Legislative District 8, OSWEGO",,Paul Ho
 Oswego,Palermo 3,"COUNTY LEGISLATOR for Legislative District 8, OSWEGO",,Paul House,CON,47
 Oswego,Palermo 3,"COUNTY LEGISLATOR for Legislative District 8, OSWEGO",,Write-ins,,0
 Oswego,Palermo 3,"COUNTY LEGISLATOR for Legislative District 8, OSWEGO",,Voids/Blanks,,67
-Oswego,Palermo 3,"COUNTY LEGISLATOR for Legislative District 8, OSWEGO",,Paul House,REP,"1,119"
-Oswego,Palermo 3,"COUNTY LEGISLATOR for Legislative District 8, OSWEGO",,Paul House,CON,255
-Oswego,Palermo 3,"COUNTY LEGISLATOR for Legislative District 8, OSWEGO",,Write-ins,,2
-Oswego,Palermo 3,"COUNTY LEGISLATOR for Legislative District 8, OSWEGO",,Voids/Blanks,,327
+Oswego,Totals,"COUNTY LEGISLATOR for Legislative District 8, OSWEGO",,Paul House,REP,"1,119"
+Oswego,Totals,"COUNTY LEGISLATOR for Legislative District 8, OSWEGO",,Paul House,CON,255
+Oswego,Totals,"COUNTY LEGISLATOR for Legislative District 8, OSWEGO",,Write-ins,,2
+Oswego,Totals,"COUNTY LEGISLATOR for Legislative District 8, OSWEGO",,Voids/Blanks,,327
 Oswego,Albion 1,ALBION HIGHWAY SUPERINTENDENT,,Ted Bennett,SNOW PLOW,126
 Oswego,Albion 1,ALBION HIGHWAY SUPERINTENDENT,,Write-ins,,1
 Oswego,Albion 1,ALBION HIGHWAY SUPERINTENDENT,,Voids/Blanks,,152
 Oswego,Albion 2,ALBION HIGHWAY SUPERINTENDENT,,Ted Bennett,SNOW PLOW,165
 Oswego,Albion 2,ALBION HIGHWAY SUPERINTENDENT,,Write-ins,,3
 Oswego,Albion 2,ALBION HIGHWAY SUPERINTENDENT,,Voids/Blanks,,162
-Oswego,Albion 2,ALBION HIGHWAY SUPERINTENDENT,,Ted Bennett,SNOW PLOW,291
-Oswego,Albion 2,ALBION HIGHWAY SUPERINTENDENT,,Write-ins,,4
-Oswego,Albion 2,ALBION HIGHWAY SUPERINTENDENT,,Voids/Blanks,,314
 Oswego,Albion,ALBION HIGHWAY SUPERINTENDENT,,Ted Bennett,SNOW PLOW,291
 Oswego,Albion,ALBION HIGHWAY SUPERINTENDENT,,Write-ins,,4
 Oswego,Albion,ALBION HIGHWAY SUPERINTENDENT,,Voids/Blanks,,314
@@ -10725,10 +10722,6 @@ Oswego,Constantia 4,CONSTANTIA TOWN JUSTICE,,Stephen T Pelon,REP,445
 Oswego,Constantia 4,CONSTANTIA TOWN JUSTICE,,Mark D Simpson,REP,429
 Oswego,Constantia 4,CONSTANTIA TOWN JUSTICE,,Write-ins,,3
 Oswego,Constantia 4,CONSTANTIA TOWN JUSTICE,,Voids/Blanks,,325
-Oswego,Constantia 4,CONSTANTIA TOWN JUSTICE,,Stephen T Pelon,REP,"1,381"
-Oswego,Constantia 4,CONSTANTIA TOWN JUSTICE,,Mark D Simpson,REP,"1,339"
-Oswego,Constantia 4,CONSTANTIA TOWN JUSTICE,,Write-ins,,3
-Oswego,Constantia 4,CONSTANTIA TOWN JUSTICE,,Voids/Blanks,,881
 Oswego,Constantia,CONSTANTIA TOWN JUSTICE,,Stephen T Pelon,REP,"1,381"
 Oswego,Constantia,CONSTANTIA TOWN JUSTICE,,Mark D Simpson,REP,"1,339"
 Oswego,Constantia,CONSTANTIA TOWN JUSTICE,,Write-ins,,3
@@ -10753,10 +10746,6 @@ Oswego,Granby 5,GRANBY COUNCILMAN,,Cheryl A Holmes,REP,336
 Oswego,Granby 5,GRANBY COUNCILMAN,,Stephen Abraham,GRANBY FIRST,127
 Oswego,Granby 5,GRANBY COUNCILMAN,,Write-ins,,0
 Oswego,Granby 5,GRANBY COUNCILMAN,,Voids/Blanks,,89
-Oswego,Granby 5,GRANBY COUNCILMAN,,Cheryl A Holmes,REP,"1,183"
-Oswego,Granby 5,GRANBY COUNCILMAN,,Stephen Abraham,GRANBY FIRST,644
-Oswego,Granby 5,GRANBY COUNCILMAN,,Write-ins,,1
-Oswego,Granby 5,GRANBY COUNCILMAN,,Voids/Blanks,,351
 Oswego,Granby,GRANBY COUNCILMAN,,Cheryl A Holmes,REP,"1,183"
 Oswego,Granby,GRANBY COUNCILMAN,,Stephen Abraham,GRANBY FIRST,644
 Oswego,Granby,GRANBY COUNCILMAN,,Write-ins,,1
@@ -10777,10 +10766,6 @@ Oswego,Hannibal 4,HANNIBAL COUNCILMAN,,Brenda Travis Wilson,REP,360
 Oswego,Hannibal 4,HANNIBAL COUNCILMAN,,George Ritchie,CON,132
 Oswego,Hannibal 4,HANNIBAL COUNCILMAN,,Write-ins,,0
 Oswego,Hannibal 4,HANNIBAL COUNCILMAN,,Voids/Blanks,,37
-Oswego,Hannibal 4,HANNIBAL COUNCILMAN,,Brenda Travis Wilson,REP,"1,008"
-Oswego,Hannibal 4,HANNIBAL COUNCILMAN,,George Ritchie,CON,366
-Oswego,Hannibal 4,HANNIBAL COUNCILMAN,,Write-ins,,3
-Oswego,Hannibal 4,HANNIBAL COUNCILMAN,,Voids/Blanks,,103
 Oswego,Hannibal,HANNIBAL COUNCILMAN,,Brenda Travis Wilson,REP,"1,008"
 Oswego,Hannibal,HANNIBAL COUNCILMAN,,George Ritchie,CON,366
 Oswego,Hannibal,HANNIBAL COUNCILMAN,,Write-ins,,3
@@ -10833,12 +10818,6 @@ Oswego,Hastings 8,HASTINGS TOWN JUSTICE,,Jason Beardsley,REF,5
 Oswego,Hastings 8,HASTINGS TOWN JUSTICE,,Stephanie O'Connell,JUSTICE FOR ALL,117
 Oswego,Hastings 8,HASTINGS TOWN JUSTICE,,Write-ins,,0
 Oswego,Hastings 8,HASTINGS TOWN JUSTICE,,Voids/Blanks,,81
-Oswego,Hastings 8,HASTINGS TOWN JUSTICE,,Allison Lynn Pardee,REP,"1,998"
-Oswego,Hastings 8,HASTINGS TOWN JUSTICE,,Jason Beardsley,IND,531
-Oswego,Hastings 8,HASTINGS TOWN JUSTICE,,Jason Beardsley,REF,36
-Oswego,Hastings 8,HASTINGS TOWN JUSTICE,,Stephanie O'Connell,JUSTICE FOR ALL,401
-Oswego,Hastings 8,HASTINGS TOWN JUSTICE,,Write-ins,,6
-Oswego,Hastings 8,HASTINGS TOWN JUSTICE,,Voids/Blanks,,364
 Oswego,Hastings,HASTINGS TOWN JUSTICE,,Allison Lynn Pardee,REP,"1,998"
 Oswego,Hastings,HASTINGS TOWN JUSTICE,,Jason Beardsley,IND,531
 Oswego,Hastings,HASTINGS TOWN JUSTICE,,Jason Beardsley,REF,36
@@ -10857,9 +10836,6 @@ Oswego,Palermo 3,PALERMO COUNCILMAN,,Voids/Blanks,,232
 Oswego,Palermo 4,PALERMO COUNCILMAN,,Belinda Ingersoll,EQUALITY,23
 Oswego,Palermo 4,PALERMO COUNCILMAN,,Write-ins,,1
 Oswego,Palermo 4,PALERMO COUNCILMAN,,Voids/Blanks,,47
-Oswego,Palermo 4,PALERMO COUNCILMAN,,Belinda Ingersoll,EQUALITY,374
-Oswego,Palermo 4,PALERMO COUNCILMAN,,Write-ins,,1
-Oswego,Palermo 4,PALERMO COUNCILMAN,,Voids/Blanks,,804
 Oswego,Palermo,PALERMO COUNCILMAN,,Belinda Ingersoll,EQUALITY,374
 Oswego,Palermo,PALERMO COUNCILMAN,,Write-ins,,1
 Oswego,Palermo,PALERMO COUNCILMAN,,Voids/Blanks,,804
@@ -10873,11 +10849,6 @@ Oswego,Richland 2,PULASKI VILLAGE TRUSTEE,,Alan J Engelbrekt,REP,227
 Oswego,Richland 2,PULASKI VILLAGE TRUSTEE,,Robin E Ford,PEOPLE FOR PULASKI,18
 Oswego,Richland 2,PULASKI VILLAGE TRUSTEE,,Write-ins,,4
 Oswego,Richland 2,PULASKI VILLAGE TRUSTEE,,Voids/Blanks,,173
-Oswego,Richland 2,PULASKI VILLAGE TRUSTEE,,Robin E Ford,REP,533
-Oswego,Richland 2,PULASKI VILLAGE TRUSTEE,,Alan J Engelbrekt,REP,497
-Oswego,Richland 2,PULASKI VILLAGE TRUSTEE,,Robin E Ford,PEOPLE FOR PULASKI,49
-Oswego,Richland 2,PULASKI VILLAGE TRUSTEE,,Write-ins,,10
-Oswego,Richland 2,PULASKI VILLAGE TRUSTEE,,Voids/Blanks,,365
 Oswego,Village of Pulaski,PULASKI VILLAGE TRUSTEE,,Robin E Ford,REP,533
 Oswego,Village of Pulaski,PULASKI VILLAGE TRUSTEE,,Alan J Engelbrekt,REP,497
 Oswego,Village of Pulaski,PULASKI VILLAGE TRUSTEE,,Robin E Ford,PEOPLE FOR PULASKI,49
@@ -10908,11 +10879,6 @@ Oswego,Volney 5,VOLNEY TOWN CLERK,,Sandra L Austin,CON,27
 Oswego,Volney 5,VOLNEY TOWN CLERK,,Vicki Leroux,LEROUX,13
 Oswego,Volney 5,VOLNEY TOWN CLERK,,Write-ins,,0
 Oswego,Volney 5,VOLNEY TOWN CLERK,,Voids/Blanks,,25
-Oswego,Volney 5,VOLNEY TOWN CLERK,,Sandra L Austin,REP,"1,358"
-Oswego,Volney 5,VOLNEY TOWN CLERK,,Sandra L Austin,CON,269
-Oswego,Volney 5,VOLNEY TOWN CLERK,,Vicki Leroux,LEROUX,216
-Oswego,Volney 5,VOLNEY TOWN CLERK,,Write-ins,,1
-Oswego,Volney 5,VOLNEY TOWN CLERK,,Voids/Blanks,,254
 Oswego,Volney,VOLNEY TOWN CLERK,,Sandra L Austin,REP,"1,358"
 Oswego,Volney,VOLNEY TOWN CLERK,,Sandra L Austin,CON,269
 Oswego,Volney,VOLNEY TOWN CLERK,,Vicki Leroux,LEROUX,216
@@ -10938,10 +10904,6 @@ Oswego,Volney 5,VOLNEY TOWN JUSTICE,,James A Aluzzi,REP,115
 Oswego,Volney 5,VOLNEY TOWN JUSTICE,,Kelvin K Kio,REP,95
 Oswego,Volney 5,VOLNEY TOWN JUSTICE,,Write-ins,,0
 Oswego,Volney 5,VOLNEY TOWN JUSTICE,,Voids/Blanks,,96
-Oswego,Volney 5,VOLNEY TOWN JUSTICE,,James A Aluzzi,REP,"1,656"
-Oswego,Volney 5,VOLNEY TOWN JUSTICE,,Kelvin K Kio,REP,"1,434"
-Oswego,Volney 5,VOLNEY TOWN JUSTICE,,Write-ins,,6
-Oswego,Volney 5,VOLNEY TOWN JUSTICE,,Voids/Blanks,,"1,100"
 Oswego,Volney,VOLNEY TOWN JUSTICE,,James A Aluzzi,REP,"1,656"
 Oswego,Volney,VOLNEY TOWN JUSTICE,,Kelvin K Kio,REP,"1,434"
 Oswego,Volney,VOLNEY TOWN JUSTICE,,Write-ins,,6
@@ -10966,10 +10928,6 @@ Oswego,Volney 5,VOLNEY COUNCILMAN,,Margaret R Rusaw,REP,92
 Oswego,Volney 5,VOLNEY COUNCILMAN,,Margaret R Rusaw,CON,26
 Oswego,Volney 5,VOLNEY COUNCILMAN,,Write-ins,,0
 Oswego,Volney 5,VOLNEY COUNCILMAN,,Voids/Blanks,,35
-Oswego,Volney 5,VOLNEY COUNCILMAN,,Margaret R Rusaw,REP,"1,434"
-Oswego,Volney 5,VOLNEY COUNCILMAN,,Margaret R Rusaw,CON,275
-Oswego,Volney 5,VOLNEY COUNCILMAN,,Write-ins,,3
-Oswego,Volney 5,VOLNEY COUNCILMAN,,Voids/Blanks,,386
 Oswego,Volney,VOLNEY COUNCILMAN,,Margaret R Rusaw,REP,"1,434"
 Oswego,Volney,VOLNEY COUNCILMAN,,Margaret R Rusaw,CON,275
 Oswego,Volney,VOLNEY COUNCILMAN,,Write-ins,,3
@@ -10983,9 +10941,6 @@ Oswego,West Monroe 2,WEST MONROE TOWN JUSTICE,,Voids/Blanks,,125
 Oswego,West Monroe 3,WEST MONROE TOWN JUSTICE,,Kimberly Inman,REP,560
 Oswego,West Monroe 3,WEST MONROE TOWN JUSTICE,,Write-ins,,3
 Oswego,West Monroe 3,WEST MONROE TOWN JUSTICE,,Voids/Blanks,,139
-Oswego,West Monroe 3,WEST MONROE TOWN JUSTICE,,Kimberly Inman,REP,"1,135"
-Oswego,West Monroe 3,WEST MONROE TOWN JUSTICE,,Write-ins,,12
-Oswego,West Monroe 3,WEST MONROE TOWN JUSTICE,,Voids/Blanks,,302
 Oswego,West Monroe,WEST MONROE TOWN JUSTICE,,Kimberly Inman,REP,"1,135"
 Oswego,West Monroe,WEST MONROE TOWN JUSTICE,,Write-ins,,12
 Oswego,West Monroe,WEST MONROE TOWN JUSTICE,,Voids/Blanks,,302
