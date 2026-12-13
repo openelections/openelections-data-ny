@@ -376,64 +376,64 @@ Seneca,Town of Waterloo 4 LD 1,Governor,,,Zephyr Teachout/David Woo,0,0,0
 Seneca,Town of Waterloo 5 LD 1,Governor,,,Zephyr Teachout/David Woo,0,0,0
 Seneca,Cumulative,Governor,,,Zephyr Teachout/David Woo,0,0,0
 Seneca,TOTAL,Governor,,,Zephyr Teachout/David Woo,1,1,0
-Seneca,Town of Covert 1 LD 1,Governor,,,Under Votes,5,0,5
-Seneca,Town of Covert 2 LD 1,Governor,,,Under Votes,7,0,7
-Seneca,Town of Fayette 1 LD 1,Governor,,,Under Votes,13,1,12
-Seneca,Town of Fayette 2 LD 1,Governor,,,Under Votes,2,0,2
-Seneca,Town of Fayette 3 LD 1,Governor,,,Under Votes,0,0,0
-Seneca,Town of Junius 1 LD 1,Governor,,,Under Votes,6,0,6
-Seneca,Town of Lodi 1 LD 1,Governor,,,Under Votes,7,0,7
-Seneca,Town of Ovid 1 LD 1,Governor,,,Under Votes,7,0,7
-Seneca,Town of Ovid 2 LD 1,Governor,,,Under Votes,4,0,4
-Seneca,Town of Romulus 1 LD 1,Governor,,,Under Votes,0,0,0
-Seneca,Town of Romulus 2 LD 1,Governor,,,Under Votes,2,0,2
-Seneca,Town of Romulus 3 LD 1,Governor,,,Under Votes,1,0,1
-Seneca,Town of Seneca Falls 1 LD 1,Governor,,,Under Votes,7,2,5
-Seneca,Town of Seneca Falls 2 LD 1,Governor,,,Under Votes,6,1,5
-Seneca,Town of Seneca Falls 3 LD 1,Governor,,,Under Votes,1,0,1
-Seneca,Town of Seneca Falls 4 LD 1,Governor,,,Under Votes,6,0,6
-Seneca,Town of Seneca Falls 5 LD 1,Governor,,,Under Votes,2,0,2
-Seneca,Town of Seneca Falls 6 LD 1,Governor,,,Under Votes,3,0,3
-Seneca,Town of Seneca Falls 7 LD 1,Governor,,,Under Votes,7,0,7
-Seneca,Town of Seneca Falls 8 LD 1,Governor,,,Under Votes,3,0,3
-Seneca,Town of Tyre 1 LD 1,Governor,,,Under Votes,3,0,3
-Seneca,Town of Varick 1 LD 1,Governor,,,Under Votes,11,2,9
-Seneca,Town of Waterloo 1 LD 1,Governor,,,Under Votes,5,1,4
-Seneca,Town of Waterloo 2 LD 1,Governor,,,Under Votes,5,0,5
-Seneca,Town of Waterloo 3 LD 1,Governor,,,Under Votes,3,0,3
-Seneca,Town of Waterloo 4 LD 1,Governor,,,Under Votes,8,0,8
-Seneca,Town of Waterloo 5 LD 1,Governor,,,Under Votes,4,0,4
-Seneca,Cumulative,Governor,,,Under Votes,0,0,0
-Seneca,TOTAL,Governor,,,Under Votes,128,7,121
-Seneca,Town of Covert 1 LD 1,Governor,,,Over Votes,0,0,0
-Seneca,Town of Covert 2 LD 1,Governor,,,Over Votes,0,0,0
-Seneca,Town of Fayette 1 LD 1,Governor,,,Over Votes,0,0,0
-Seneca,Town of Fayette 2 LD 1,Governor,,,Over Votes,3,0,3
-Seneca,Town of Fayette 3 LD 1,Governor,,,Over Votes,1,1,0
-Seneca,Town of Junius 1 LD 1,Governor,,,Over Votes,0,0,0
-Seneca,Town of Lodi 1 LD 1,Governor,,,Over Votes,1,0,1
-Seneca,Town of Ovid 1 LD 1,Governor,,,Over Votes,0,0,0
-Seneca,Town of Ovid 2 LD 1,Governor,,,Over Votes,0,0,0
-Seneca,Town of Romulus 1 LD 1,Governor,,,Over Votes,0,0,0
-Seneca,Town of Romulus 2 LD 1,Governor,,,Over Votes,0,0,0
-Seneca,Town of Romulus 3 LD 1,Governor,,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 1 LD 1,Governor,,,Over Votes,1,0,1
-Seneca,Town of Seneca Falls 2 LD 1,Governor,,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 3 LD 1,Governor,,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 4 LD 1,Governor,,,Over Votes,1,0,1
-Seneca,Town of Seneca Falls 5 LD 1,Governor,,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 6 LD 1,Governor,,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 7 LD 1,Governor,,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 8 LD 1,Governor,,,Over Votes,0,0,0
-Seneca,Town of Tyre 1 LD 1,Governor,,,Over Votes,0,0,0
-Seneca,Town of Varick 1 LD 1,Governor,,,Over Votes,2,0,2
-Seneca,Town of Waterloo 1 LD 1,Governor,,,Over Votes,3,0,3
-Seneca,Town of Waterloo 2 LD 1,Governor,,,Over Votes,2,2,0
-Seneca,Town of Waterloo 3 LD 1,Governor,,,Over Votes,0,0,0
-Seneca,Town of Waterloo 4 LD 1,Governor,,,Over Votes,1,1,0
-Seneca,Town of Waterloo 5 LD 1,Governor,,,Over Votes,0,0,0
-Seneca,Cumulative,Governor,,,Over Votes,0,0,0
-Seneca,TOTAL,Governor,,,Over Votes,15,4,11
+Seneca,Town of Covert 1 LD 1,Governor,,,Under/Over,5,0,5
+Seneca,Town of Covert 2 LD 1,Governor,,,Under/Over,7,0,7
+Seneca,Town of Fayette 1 LD 1,Governor,,,Under/Over,13,1,12
+Seneca,Town of Fayette 2 LD 1,Governor,,,Under/Over,2,0,2
+Seneca,Town of Fayette 3 LD 1,Governor,,,Under/Over,0,0,0
+Seneca,Town of Junius 1 LD 1,Governor,,,Under/Over,6,0,6
+Seneca,Town of Lodi 1 LD 1,Governor,,,Under/Over,7,0,7
+Seneca,Town of Ovid 1 LD 1,Governor,,,Under/Over,7,0,7
+Seneca,Town of Ovid 2 LD 1,Governor,,,Under/Over,4,0,4
+Seneca,Town of Romulus 1 LD 1,Governor,,,Under/Over,0,0,0
+Seneca,Town of Romulus 2 LD 1,Governor,,,Under/Over,2,0,2
+Seneca,Town of Romulus 3 LD 1,Governor,,,Under/Over,1,0,1
+Seneca,Town of Seneca Falls 1 LD 1,Governor,,,Under/Over,7,2,5
+Seneca,Town of Seneca Falls 2 LD 1,Governor,,,Under/Over,6,1,5
+Seneca,Town of Seneca Falls 3 LD 1,Governor,,,Under/Over,1,0,1
+Seneca,Town of Seneca Falls 4 LD 1,Governor,,,Under/Over,6,0,6
+Seneca,Town of Seneca Falls 5 LD 1,Governor,,,Under/Over,2,0,2
+Seneca,Town of Seneca Falls 6 LD 1,Governor,,,Under/Over,3,0,3
+Seneca,Town of Seneca Falls 7 LD 1,Governor,,,Under/Over,7,0,7
+Seneca,Town of Seneca Falls 8 LD 1,Governor,,,Under/Over,3,0,3
+Seneca,Town of Tyre 1 LD 1,Governor,,,Under/Over,3,0,3
+Seneca,Town of Varick 1 LD 1,Governor,,,Under/Over,11,2,9
+Seneca,Town of Waterloo 1 LD 1,Governor,,,Under/Over,5,1,4
+Seneca,Town of Waterloo 2 LD 1,Governor,,,Under/Over,5,0,5
+Seneca,Town of Waterloo 3 LD 1,Governor,,,Under/Over,3,0,3
+Seneca,Town of Waterloo 4 LD 1,Governor,,,Under/Over,8,0,8
+Seneca,Town of Waterloo 5 LD 1,Governor,,,Under/Over,4,0,4
+Seneca,Cumulative,Governor,,,Under/Over,0,0,0
+Seneca,TOTAL,Governor,,,Under/Over,128,7,121
+Seneca,Town of Covert 1 LD 1,Governor,,,Over/Under,0,0,0
+Seneca,Town of Covert 2 LD 1,Governor,,,Over/Under,0,0,0
+Seneca,Town of Fayette 1 LD 1,Governor,,,Over/Under,0,0,0
+Seneca,Town of Fayette 2 LD 1,Governor,,,Over/Under,3,0,3
+Seneca,Town of Fayette 3 LD 1,Governor,,,Over/Under,1,1,0
+Seneca,Town of Junius 1 LD 1,Governor,,,Over/Under,0,0,0
+Seneca,Town of Lodi 1 LD 1,Governor,,,Over/Under,1,0,1
+Seneca,Town of Ovid 1 LD 1,Governor,,,Over/Under,0,0,0
+Seneca,Town of Ovid 2 LD 1,Governor,,,Over/Under,0,0,0
+Seneca,Town of Romulus 1 LD 1,Governor,,,Over/Under,0,0,0
+Seneca,Town of Romulus 2 LD 1,Governor,,,Over/Under,0,0,0
+Seneca,Town of Romulus 3 LD 1,Governor,,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 1 LD 1,Governor,,,Over/Under,1,0,1
+Seneca,Town of Seneca Falls 2 LD 1,Governor,,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 3 LD 1,Governor,,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 4 LD 1,Governor,,,Over/Under,1,0,1
+Seneca,Town of Seneca Falls 5 LD 1,Governor,,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 6 LD 1,Governor,,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 7 LD 1,Governor,,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 8 LD 1,Governor,,,Over/Under,0,0,0
+Seneca,Town of Tyre 1 LD 1,Governor,,,Over/Under,0,0,0
+Seneca,Town of Varick 1 LD 1,Governor,,,Over/Under,2,0,2
+Seneca,Town of Waterloo 1 LD 1,Governor,,,Over/Under,3,0,3
+Seneca,Town of Waterloo 2 LD 1,Governor,,,Over/Under,2,2,0
+Seneca,Town of Waterloo 3 LD 1,Governor,,,Over/Under,0,0,0
+Seneca,Town of Waterloo 4 LD 1,Governor,,,Over/Under,1,1,0
+Seneca,Town of Waterloo 5 LD 1,Governor,,,Over/Under,0,0,0
+Seneca,Cumulative,Governor,,,Over/Under,0,0,0
+Seneca,TOTAL,Governor,,,Over/Under,15,4,11
 Seneca,Town of Covert 1 LD 1,Governor,,,Unqualified Write-ins,0,0,0
 Seneca,Town of Covert 2 LD 1,Governor,,,Unqualified Write-ins,0,0,0
 Seneca,Town of Fayette 1 LD 1,Governor,,,Unqualified Write-ins,0,0,0
@@ -695,64 +695,64 @@ Seneca,Town of Waterloo 4 LD 1,Attorney General,,LBT,Carl E. Person,5,0,5
 Seneca,Town of Waterloo 5 LD 1,Attorney General,,LBT,Carl E. Person,2,0,2
 Seneca,Cumulative,Attorney General,,LBT,Carl E. Person,0,0,0
 Seneca,TOTAL,Attorney General,,LBT,Carl E. Person,97,4,93
-Seneca,Town of Covert 1 LD 1,Attorney General,,,Under Votes,25,0,25
-Seneca,Town of Covert 2 LD 1,Attorney General,,,Under Votes,20,0,20
-Seneca,Town of Fayette 1 LD 1,Attorney General,,,Under Votes,22,1,21
-Seneca,Town of Fayette 2 LD 1,Attorney General,,,Under Votes,26,1,25
-Seneca,Town of Fayette 3 LD 1,Attorney General,,,Under Votes,21,4,17
-Seneca,Town of Junius 1 LD 1,Attorney General,,,Under Votes,14,0,14
-Seneca,Town of Lodi 1 LD 1,Attorney General,,,Under Votes,26,0,26
-Seneca,Town of Ovid 1 LD 1,Attorney General,,,Under Votes,20,0,20
-Seneca,Town of Ovid 2 LD 1,Attorney General,,,Under Votes,13,1,12
-Seneca,Town of Romulus 1 LD 1,Attorney General,,,Under Votes,2,0,2
-Seneca,Town of Romulus 2 LD 1,Attorney General,,,Under Votes,5,0,5
-Seneca,Town of Romulus 3 LD 1,Attorney General,,,Under Votes,8,0,8
-Seneca,Town of Seneca Falls 1 LD 1,Attorney General,,,Under Votes,17,4,13
-Seneca,Town of Seneca Falls 2 LD 1,Attorney General,,,Under Votes,22,0,22
-Seneca,Town of Seneca Falls 3 LD 1,Attorney General,,,Under Votes,10,1,9
-Seneca,Town of Seneca Falls 4 LD 1,Attorney General,,,Under Votes,23,0,23
-Seneca,Town of Seneca Falls 5 LD 1,Attorney General,,,Under Votes,12,0,12
-Seneca,Town of Seneca Falls 6 LD 1,Attorney General,,,Under Votes,28,2,26
-Seneca,Town of Seneca Falls 7 LD 1,Attorney General,,,Under Votes,16,0,16
-Seneca,Town of Seneca Falls 8 LD 1,Attorney General,,,Under Votes,14,0,14
-Seneca,Town of Tyre 1 LD 1,Attorney General,,,Under Votes,14,1,13
-Seneca,Town of Varick 1 LD 1,Attorney General,,,Under Votes,35,5,30
-Seneca,Town of Waterloo 1 LD 1,Attorney General,,,Under Votes,23,4,19
-Seneca,Town of Waterloo 2 LD 1,Attorney General,,,Under Votes,26,3,23
-Seneca,Town of Waterloo 3 LD 1,Attorney General,,,Under Votes,15,0,15
-Seneca,Town of Waterloo 4 LD 1,Attorney General,,,Under Votes,34,0,34
-Seneca,Town of Waterloo 5 LD 1,Attorney General,,,Under Votes,17,3,14
-Seneca,Cumulative,Attorney General,,,Under Votes,0,0,0
-Seneca,TOTAL,Attorney General,,,Under Votes,508,30,478
-Seneca,Town of Covert 1 LD 1,Attorney General,,,Over Votes,0,0,0
-Seneca,Town of Covert 2 LD 1,Attorney General,,,Over Votes,0,0,0
-Seneca,Town of Fayette 1 LD 1,Attorney General,,,Over Votes,0,0,0
-Seneca,Town of Fayette 2 LD 1,Attorney General,,,Over Votes,0,0,0
-Seneca,Town of Fayette 3 LD 1,Attorney General,,,Over Votes,0,0,0
-Seneca,Town of Junius 1 LD 1,Attorney General,,,Over Votes,0,0,0
-Seneca,Town of Lodi 1 LD 1,Attorney General,,,Over Votes,0,0,0
-Seneca,Town of Ovid 1 LD 1,Attorney General,,,Over Votes,0,0,0
-Seneca,Town of Ovid 2 LD 1,Attorney General,,,Over Votes,0,0,0
-Seneca,Town of Romulus 1 LD 1,Attorney General,,,Over Votes,0,0,0
-Seneca,Town of Romulus 2 LD 1,Attorney General,,,Over Votes,0,0,0
-Seneca,Town of Romulus 3 LD 1,Attorney General,,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 1 LD 1,Attorney General,,,Over Votes,1,0,1
-Seneca,Town of Seneca Falls 2 LD 1,Attorney General,,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 3 LD 1,Attorney General,,,Over Votes,1,0,1
-Seneca,Town of Seneca Falls 4 LD 1,Attorney General,,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 5 LD 1,Attorney General,,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 6 LD 1,Attorney General,,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 7 LD 1,Attorney General,,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 8 LD 1,Attorney General,,,Over Votes,0,0,0
-Seneca,Town of Tyre 1 LD 1,Attorney General,,,Over Votes,0,0,0
-Seneca,Town of Varick 1 LD 1,Attorney General,,,Over Votes,1,1,0
-Seneca,Town of Waterloo 1 LD 1,Attorney General,,,Over Votes,0,0,0
-Seneca,Town of Waterloo 2 LD 1,Attorney General,,,Over Votes,0,0,0
-Seneca,Town of Waterloo 3 LD 1,Attorney General,,,Over Votes,0,0,0
-Seneca,Town of Waterloo 4 LD 1,Attorney General,,,Over Votes,0,0,0
-Seneca,Town of Waterloo 5 LD 1,Attorney General,,,Over Votes,0,0,0
-Seneca,Cumulative,Attorney General,,,Over Votes,0,0,0
-Seneca,TOTAL,Attorney General,,,Over Votes,3,1,2
+Seneca,Town of Covert 1 LD 1,Attorney General,,,Under/Over,25,0,25
+Seneca,Town of Covert 2 LD 1,Attorney General,,,Under/Over,20,0,20
+Seneca,Town of Fayette 1 LD 1,Attorney General,,,Under/Over,22,1,21
+Seneca,Town of Fayette 2 LD 1,Attorney General,,,Under/Over,26,1,25
+Seneca,Town of Fayette 3 LD 1,Attorney General,,,Under/Over,21,4,17
+Seneca,Town of Junius 1 LD 1,Attorney General,,,Under/Over,14,0,14
+Seneca,Town of Lodi 1 LD 1,Attorney General,,,Under/Over,26,0,26
+Seneca,Town of Ovid 1 LD 1,Attorney General,,,Under/Over,20,0,20
+Seneca,Town of Ovid 2 LD 1,Attorney General,,,Under/Over,13,1,12
+Seneca,Town of Romulus 1 LD 1,Attorney General,,,Under/Over,2,0,2
+Seneca,Town of Romulus 2 LD 1,Attorney General,,,Under/Over,5,0,5
+Seneca,Town of Romulus 3 LD 1,Attorney General,,,Under/Over,8,0,8
+Seneca,Town of Seneca Falls 1 LD 1,Attorney General,,,Under/Over,17,4,13
+Seneca,Town of Seneca Falls 2 LD 1,Attorney General,,,Under/Over,22,0,22
+Seneca,Town of Seneca Falls 3 LD 1,Attorney General,,,Under/Over,10,1,9
+Seneca,Town of Seneca Falls 4 LD 1,Attorney General,,,Under/Over,23,0,23
+Seneca,Town of Seneca Falls 5 LD 1,Attorney General,,,Under/Over,12,0,12
+Seneca,Town of Seneca Falls 6 LD 1,Attorney General,,,Under/Over,28,2,26
+Seneca,Town of Seneca Falls 7 LD 1,Attorney General,,,Under/Over,16,0,16
+Seneca,Town of Seneca Falls 8 LD 1,Attorney General,,,Under/Over,14,0,14
+Seneca,Town of Tyre 1 LD 1,Attorney General,,,Under/Over,14,1,13
+Seneca,Town of Varick 1 LD 1,Attorney General,,,Under/Over,35,5,30
+Seneca,Town of Waterloo 1 LD 1,Attorney General,,,Under/Over,23,4,19
+Seneca,Town of Waterloo 2 LD 1,Attorney General,,,Under/Over,26,3,23
+Seneca,Town of Waterloo 3 LD 1,Attorney General,,,Under/Over,15,0,15
+Seneca,Town of Waterloo 4 LD 1,Attorney General,,,Under/Over,34,0,34
+Seneca,Town of Waterloo 5 LD 1,Attorney General,,,Under/Over,17,3,14
+Seneca,Cumulative,Attorney General,,,Under/Over,0,0,0
+Seneca,TOTAL,Attorney General,,,Under/Over,508,30,478
+Seneca,Town of Covert 1 LD 1,Attorney General,,,Over/Under,0,0,0
+Seneca,Town of Covert 2 LD 1,Attorney General,,,Over/Under,0,0,0
+Seneca,Town of Fayette 1 LD 1,Attorney General,,,Over/Under,0,0,0
+Seneca,Town of Fayette 2 LD 1,Attorney General,,,Over/Under,0,0,0
+Seneca,Town of Fayette 3 LD 1,Attorney General,,,Over/Under,0,0,0
+Seneca,Town of Junius 1 LD 1,Attorney General,,,Over/Under,0,0,0
+Seneca,Town of Lodi 1 LD 1,Attorney General,,,Over/Under,0,0,0
+Seneca,Town of Ovid 1 LD 1,Attorney General,,,Over/Under,0,0,0
+Seneca,Town of Ovid 2 LD 1,Attorney General,,,Over/Under,0,0,0
+Seneca,Town of Romulus 1 LD 1,Attorney General,,,Over/Under,0,0,0
+Seneca,Town of Romulus 2 LD 1,Attorney General,,,Over/Under,0,0,0
+Seneca,Town of Romulus 3 LD 1,Attorney General,,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 1 LD 1,Attorney General,,,Over/Under,1,0,1
+Seneca,Town of Seneca Falls 2 LD 1,Attorney General,,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 3 LD 1,Attorney General,,,Over/Under,1,0,1
+Seneca,Town of Seneca Falls 4 LD 1,Attorney General,,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 5 LD 1,Attorney General,,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 6 LD 1,Attorney General,,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 7 LD 1,Attorney General,,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 8 LD 1,Attorney General,,,Over/Under,0,0,0
+Seneca,Town of Tyre 1 LD 1,Attorney General,,,Over/Under,0,0,0
+Seneca,Town of Varick 1 LD 1,Attorney General,,,Over/Under,1,1,0
+Seneca,Town of Waterloo 1 LD 1,Attorney General,,,Over/Under,0,0,0
+Seneca,Town of Waterloo 2 LD 1,Attorney General,,,Over/Under,0,0,0
+Seneca,Town of Waterloo 3 LD 1,Attorney General,,,Over/Under,0,0,0
+Seneca,Town of Waterloo 4 LD 1,Attorney General,,,Over/Under,0,0,0
+Seneca,Town of Waterloo 5 LD 1,Attorney General,,,Over/Under,0,0,0
+Seneca,Cumulative,Attorney General,,,Over/Under,0,0,0
+Seneca,TOTAL,Attorney General,,,Over/Under,3,1,2
 Seneca,Town of Covert 1 LD 1,Attorney General,,,Unqualified Write-ins,0,0,0
 Seneca,Town of Covert 2 LD 1,Attorney General,,,Unqualified Write-ins,0,0,0
 Seneca,Town of Fayette 1 LD 1,Attorney General,,,Unqualified Write-ins,0,0,0
@@ -985,64 +985,64 @@ Seneca,Town of Waterloo 4 LD 1,U.S. House,23,,Legalize Hemp,0,0,0
 Seneca,Town of Waterloo 5 LD 1,U.S. House,23,,Legalize Hemp,0,0,0
 Seneca,Cumulative,U.S. House,23,,Legalize Hemp,0,0,0
 Seneca,TOTAL,U.S. House,23,,Legalize Hemp,1,1,0
-Seneca,Town of Covert 1 LD 1,U.S. House,23,,Under Votes,22,0,22
-Seneca,Town of Covert 2 LD 1,U.S. House,23,,Under Votes,15,0,15
-Seneca,Town of Fayette 1 LD 1,U.S. House,23,,Under Votes,22,1,21
-Seneca,Town of Fayette 2 LD 1,U.S. House,23,,Under Votes,26,0,26
-Seneca,Town of Fayette 3 LD 1,U.S. House,23,,Under Votes,13,4,9
-Seneca,Town of Junius 1 LD 1,U.S. House,23,,Under Votes,12,0,12
-Seneca,Town of Lodi 1 LD 1,U.S. House,23,,Under Votes,14,0,14
-Seneca,Town of Ovid 1 LD 1,U.S. House,23,,Under Votes,13,1,12
-Seneca,Town of Ovid 2 LD 1,U.S. House,23,,Under Votes,6,2,4
-Seneca,Town of Romulus 1 LD 1,U.S. House,23,,Under Votes,2,0,2
-Seneca,Town of Romulus 2 LD 1,U.S. House,23,,Under Votes,3,0,3
-Seneca,Town of Romulus 3 LD 1,U.S. House,23,,Under Votes,9,0,9
-Seneca,Town of Seneca Falls 1 LD 1,U.S. House,23,,Under Votes,14,2,12
-Seneca,Town of Seneca Falls 2 LD 1,U.S. House,23,,Under Votes,17,0,17
-Seneca,Town of Seneca Falls 3 LD 1,U.S. House,23,,Under Votes,11,0,11
-Seneca,Town of Seneca Falls 4 LD 1,U.S. House,23,,Under Votes,25,0,25
-Seneca,Town of Seneca Falls 5 LD 1,U.S. House,23,,Under Votes,9,0,9
-Seneca,Town of Seneca Falls 6 LD 1,U.S. House,23,,Under Votes,14,0,14
-Seneca,Town of Seneca Falls 7 LD 1,U.S. House,23,,Under Votes,11,0,11
-Seneca,Town of Seneca Falls 8 LD 1,U.S. House,23,,Under Votes,15,0,15
-Seneca,Town of Tyre 1 LD 1,U.S. House,23,,Under Votes,13,0,13
-Seneca,Town of Varick 1 LD 1,U.S. House,23,,Under Votes,24,3,21
-Seneca,Town of Waterloo 1 LD 1,U.S. House,23,,Under Votes,21,4,17
-Seneca,Town of Waterloo 2 LD 1,U.S. House,23,,Under Votes,16,2,14
-Seneca,Town of Waterloo 3 LD 1,U.S. House,23,,Under Votes,11,1,10
-Seneca,Town of Waterloo 4 LD 1,U.S. House,23,,Under Votes,21,0,21
-Seneca,Town of Waterloo 5 LD 1,U.S. House,23,,Under Votes,16,2,14
-Seneca,Cumulative,U.S. House,23,,Under Votes,0,0,0
-Seneca,TOTAL,U.S. House,23,,Under Votes,395,22,373
-Seneca,Town of Covert 1 LD 1,U.S. House,23,,Over Votes,0,0,0
-Seneca,Town of Covert 2 LD 1,U.S. House,23,,Over Votes,0,0,0
-Seneca,Town of Fayette 1 LD 1,U.S. House,23,,Over Votes,0,1,0
-Seneca,Town of Fayette 2 LD 1,U.S. House,23,,Over Votes,1,0,1
-Seneca,Town of Fayette 3 LD 1,U.S. House,23,,Over Votes,0,4,0
-Seneca,Town of Junius 1 LD 1,U.S. House,23,,Over Votes,0,0,0
-Seneca,Town of Lodi 1 LD 1,U.S. House,23,,Over Votes,0,0,0
-Seneca,Town of Ovid 1 LD 1,U.S. House,23,,Over Votes,0,1,0
-Seneca,Town of Ovid 2 LD 1,U.S. House,23,,Over Votes,0,2,0
-Seneca,Town of Romulus 1 LD 1,U.S. House,23,,Over Votes,0,0,0
-Seneca,Town of Romulus 2 LD 1,U.S. House,23,,Over Votes,0,0,0
-Seneca,Town of Romulus 3 LD 1,U.S. House,23,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 1 LD 1,U.S. House,23,,Over Votes,0,2,0
-Seneca,Town of Seneca Falls 2 LD 1,U.S. House,23,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 3 LD 1,U.S. House,23,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 4 LD 1,U.S. House,23,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 5 LD 1,U.S. House,23,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 6 LD 1,U.S. House,23,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 7 LD 1,U.S. House,23,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 8 LD 1,U.S. House,23,,Over Votes,0,0,0
-Seneca,Town of Tyre 1 LD 1,U.S. House,23,,Over Votes,0,0,0
-Seneca,Town of Varick 1 LD 1,U.S. House,23,,Over Votes,0,3,0
-Seneca,Town of Waterloo 1 LD 1,U.S. House,23,,Over Votes,0,4,0
-Seneca,Town of Waterloo 2 LD 1,U.S. House,23,,Over Votes,0,2,0
-Seneca,Town of Waterloo 3 LD 1,U.S. House,23,,Over Votes,0,1,0
-Seneca,Town of Waterloo 4 LD 1,U.S. House,23,,Over Votes,0,0,0
-Seneca,Town of Waterloo 5 LD 1,U.S. House,23,,Over Votes,0,2,0
-Seneca,Cumulative,U.S. House,23,,Over Votes,0,0,0
-Seneca,TOTAL,U.S. House,23,,Over Votes,1,22,1
+Seneca,Town of Covert 1 LD 1,U.S. House,23,,Under/Over,22,0,22
+Seneca,Town of Covert 2 LD 1,U.S. House,23,,Under/Over,15,0,15
+Seneca,Town of Fayette 1 LD 1,U.S. House,23,,Under/Over,22,1,21
+Seneca,Town of Fayette 2 LD 1,U.S. House,23,,Under/Over,26,0,26
+Seneca,Town of Fayette 3 LD 1,U.S. House,23,,Under/Over,13,4,9
+Seneca,Town of Junius 1 LD 1,U.S. House,23,,Under/Over,12,0,12
+Seneca,Town of Lodi 1 LD 1,U.S. House,23,,Under/Over,14,0,14
+Seneca,Town of Ovid 1 LD 1,U.S. House,23,,Under/Over,13,1,12
+Seneca,Town of Ovid 2 LD 1,U.S. House,23,,Under/Over,6,2,4
+Seneca,Town of Romulus 1 LD 1,U.S. House,23,,Under/Over,2,0,2
+Seneca,Town of Romulus 2 LD 1,U.S. House,23,,Under/Over,3,0,3
+Seneca,Town of Romulus 3 LD 1,U.S. House,23,,Under/Over,9,0,9
+Seneca,Town of Seneca Falls 1 LD 1,U.S. House,23,,Under/Over,14,2,12
+Seneca,Town of Seneca Falls 2 LD 1,U.S. House,23,,Under/Over,17,0,17
+Seneca,Town of Seneca Falls 3 LD 1,U.S. House,23,,Under/Over,11,0,11
+Seneca,Town of Seneca Falls 4 LD 1,U.S. House,23,,Under/Over,25,0,25
+Seneca,Town of Seneca Falls 5 LD 1,U.S. House,23,,Under/Over,9,0,9
+Seneca,Town of Seneca Falls 6 LD 1,U.S. House,23,,Under/Over,14,0,14
+Seneca,Town of Seneca Falls 7 LD 1,U.S. House,23,,Under/Over,11,0,11
+Seneca,Town of Seneca Falls 8 LD 1,U.S. House,23,,Under/Over,15,0,15
+Seneca,Town of Tyre 1 LD 1,U.S. House,23,,Under/Over,13,0,13
+Seneca,Town of Varick 1 LD 1,U.S. House,23,,Under/Over,24,3,21
+Seneca,Town of Waterloo 1 LD 1,U.S. House,23,,Under/Over,21,4,17
+Seneca,Town of Waterloo 2 LD 1,U.S. House,23,,Under/Over,16,2,14
+Seneca,Town of Waterloo 3 LD 1,U.S. House,23,,Under/Over,11,1,10
+Seneca,Town of Waterloo 4 LD 1,U.S. House,23,,Under/Over,21,0,21
+Seneca,Town of Waterloo 5 LD 1,U.S. House,23,,Under/Over,16,2,14
+Seneca,Cumulative,U.S. House,23,,Under/Over,0,0,0
+Seneca,TOTAL,U.S. House,23,,Under/Over,395,22,373
+Seneca,Town of Covert 1 LD 1,U.S. House,23,,Over/Under,0,0,0
+Seneca,Town of Covert 2 LD 1,U.S. House,23,,Over/Under,0,0,0
+Seneca,Town of Fayette 1 LD 1,U.S. House,23,,Over/Under,0,1,0
+Seneca,Town of Fayette 2 LD 1,U.S. House,23,,Over/Under,1,0,1
+Seneca,Town of Fayette 3 LD 1,U.S. House,23,,Over/Under,0,4,0
+Seneca,Town of Junius 1 LD 1,U.S. House,23,,Over/Under,0,0,0
+Seneca,Town of Lodi 1 LD 1,U.S. House,23,,Over/Under,0,0,0
+Seneca,Town of Ovid 1 LD 1,U.S. House,23,,Over/Under,0,1,0
+Seneca,Town of Ovid 2 LD 1,U.S. House,23,,Over/Under,0,2,0
+Seneca,Town of Romulus 1 LD 1,U.S. House,23,,Over/Under,0,0,0
+Seneca,Town of Romulus 2 LD 1,U.S. House,23,,Over/Under,0,0,0
+Seneca,Town of Romulus 3 LD 1,U.S. House,23,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 1 LD 1,U.S. House,23,,Over/Under,0,2,0
+Seneca,Town of Seneca Falls 2 LD 1,U.S. House,23,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 3 LD 1,U.S. House,23,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 4 LD 1,U.S. House,23,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 5 LD 1,U.S. House,23,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 6 LD 1,U.S. House,23,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 7 LD 1,U.S. House,23,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 8 LD 1,U.S. House,23,,Over/Under,0,0,0
+Seneca,Town of Tyre 1 LD 1,U.S. House,23,,Over/Under,0,0,0
+Seneca,Town of Varick 1 LD 1,U.S. House,23,,Over/Under,0,3,0
+Seneca,Town of Waterloo 1 LD 1,U.S. House,23,,Over/Under,0,4,0
+Seneca,Town of Waterloo 2 LD 1,U.S. House,23,,Over/Under,0,2,0
+Seneca,Town of Waterloo 3 LD 1,U.S. House,23,,Over/Under,0,1,0
+Seneca,Town of Waterloo 4 LD 1,U.S. House,23,,Over/Under,0,0,0
+Seneca,Town of Waterloo 5 LD 1,U.S. House,23,,Over/Under,0,2,0
+Seneca,Cumulative,U.S. House,23,,Over/Under,0,0,0
+Seneca,TOTAL,U.S. House,23,,Over/Under,1,22,1
 Seneca,Town of Covert 1 LD 1,U.S. House,23,,Unqualified Write-ins,0,0,0
 Seneca,Town of Covert 2 LD 1,U.S. House,23,,Unqualified Write-ins,0,0,0
 Seneca,Town of Fayette 1 LD 1,U.S. House,23,,Unqualified Write-ins,0,0,0
@@ -1333,64 +1333,64 @@ Seneca,Town of Waterloo 4 LD 1,State Senate,54,,This is not a democracy,0,0,0
 Seneca,Town of Waterloo 5 LD 1,State Senate,54,,This is not a democracy,0,0,0
 Seneca,Cumulative,State Senate,54,,This is not a democracy,0,0,0
 Seneca,TOTAL,State Senate,54,,This is not a democracy,1,1,0
-Seneca,Town of Covert 1 LD 1,State Senate,54,,Under Votes,129,2,127
-Seneca,Town of Covert 2 LD 1,State Senate,54,,Under Votes,85,4,81
-Seneca,Town of Fayette 1 LD 1,State Senate,54,,Under Votes,64,5,59
-Seneca,Town of Fayette 2 LD 1,State Senate,54,,Under Votes,61,2,59
-Seneca,Town of Fayette 3 LD 1,State Senate,54,,Under Votes,58,5,53
-Seneca,Town of Junius 1 LD 1,State Senate,54,,Under Votes,32,1,31
-Seneca,Town of Lodi 1 LD 1,State Senate,54,,Under Votes,86,1,85
-Seneca,Town of Ovid 1 LD 1,State Senate,54,,Under Votes,42,1,41
-Seneca,Town of Ovid 2 LD 1,State Senate,54,,Under Votes,77,4,73
-Seneca,Town of Romulus 1 LD 1,State Senate,54,,Under Votes,29,2,27
-Seneca,Town of Romulus 2 LD 1,State Senate,54,,Under Votes,45,4,41
-Seneca,Town of Romulus 3 LD 1,State Senate,54,,Under Votes,27,0,27
-Seneca,Town of Seneca Falls 1 LD 1,State Senate,54,,Under Votes,61,5,56
-Seneca,Town of Seneca Falls 2 LD 1,State Senate,54,,Under Votes,71,5,66
-Seneca,Town of Seneca Falls 3 LD 1,State Senate,54,,Under Votes,21,0,21
-Seneca,Town of Seneca Falls 4 LD 1,State Senate,54,,Under Votes,61,8,53
-Seneca,Town of Seneca Falls 5 LD 1,State Senate,54,,Under Votes,27,4,23
-Seneca,Town of Seneca Falls 6 LD 1,State Senate,54,,Under Votes,54,3,51
-Seneca,Town of Seneca Falls 7 LD 1,State Senate,54,,Under Votes,40,3,37
-Seneca,Town of Seneca Falls 8 LD 1,State Senate,54,,Under Votes,64,3,61
-Seneca,Town of Tyre 1 LD 1,State Senate,54,,Under Votes,36,0,36
-Seneca,Town of Varick 1 LD 1,State Senate,54,,Under Votes,89,12,77
-Seneca,Town of Waterloo 1 LD 1,State Senate,54,,Under Votes,56,5,51
-Seneca,Town of Waterloo 2 LD 1,State Senate,54,,Under Votes,49,6,43
-Seneca,Town of Waterloo 3 LD 1,State Senate,54,,Under Votes,42,1,41
-Seneca,Town of Waterloo 4 LD 1,State Senate,54,,Under Votes,67,5,62
-Seneca,Town of Waterloo 5 LD 1,State Senate,54,,Under Votes,27,6,21
-Seneca,Cumulative,State Senate,54,,Under Votes,0,0,0
-Seneca,TOTAL,State Senate,54,,Under Votes,1500,97,1403
-Seneca,Town of Covert 1 LD 1,State Senate,54,,Over Votes,0,0,0
-Seneca,Town of Covert 2 LD 1,State Senate,54,,Over Votes,0,0,0
-Seneca,Town of Fayette 1 LD 1,State Senate,54,,Over Votes,0,0,0
-Seneca,Town of Fayette 2 LD 1,State Senate,54,,Over Votes,0,0,0
-Seneca,Town of Fayette 3 LD 1,State Senate,54,,Over Votes,0,0,0
-Seneca,Town of Junius 1 LD 1,State Senate,54,,Over Votes,2,2,0
-Seneca,Town of Lodi 1 LD 1,State Senate,54,,Over Votes,0,0,0
-Seneca,Town of Ovid 1 LD 1,State Senate,54,,Over Votes,0,0,0
-Seneca,Town of Ovid 2 LD 1,State Senate,54,,Over Votes,0,0,0
-Seneca,Town of Romulus 1 LD 1,State Senate,54,,Over Votes,0,0,0
-Seneca,Town of Romulus 2 LD 1,State Senate,54,,Over Votes,0,0,0
-Seneca,Town of Romulus 3 LD 1,State Senate,54,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 1 LD 1,State Senate,54,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 2 LD 1,State Senate,54,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 3 LD 1,State Senate,54,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 4 LD 1,State Senate,54,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 5 LD 1,State Senate,54,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 6 LD 1,State Senate,54,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 7 LD 1,State Senate,54,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 8 LD 1,State Senate,54,,Over Votes,0,0,0
-Seneca,Town of Tyre 1 LD 1,State Senate,54,,Over Votes,0,0,0
-Seneca,Town of Varick 1 LD 1,State Senate,54,,Over Votes,0,0,0
-Seneca,Town of Waterloo 1 LD 1,State Senate,54,,Over Votes,0,0,0
-Seneca,Town of Waterloo 2 LD 1,State Senate,54,,Over Votes,0,0,0
-Seneca,Town of Waterloo 3 LD 1,State Senate,54,,Over Votes,0,0,0
-Seneca,Town of Waterloo 4 LD 1,State Senate,54,,Over Votes,0,0,0
-Seneca,Town of Waterloo 5 LD 1,State Senate,54,,Over Votes,0,0,0
-Seneca,Cumulative,State Senate,54,,Over Votes,0,0,0
-Seneca,TOTAL,State Senate,54,,Over Votes,2,2,0
+Seneca,Town of Covert 1 LD 1,State Senate,54,,Under/Over,129,2,127
+Seneca,Town of Covert 2 LD 1,State Senate,54,,Under/Over,85,4,81
+Seneca,Town of Fayette 1 LD 1,State Senate,54,,Under/Over,64,5,59
+Seneca,Town of Fayette 2 LD 1,State Senate,54,,Under/Over,61,2,59
+Seneca,Town of Fayette 3 LD 1,State Senate,54,,Under/Over,58,5,53
+Seneca,Town of Junius 1 LD 1,State Senate,54,,Under/Over,32,1,31
+Seneca,Town of Lodi 1 LD 1,State Senate,54,,Under/Over,86,1,85
+Seneca,Town of Ovid 1 LD 1,State Senate,54,,Under/Over,42,1,41
+Seneca,Town of Ovid 2 LD 1,State Senate,54,,Under/Over,77,4,73
+Seneca,Town of Romulus 1 LD 1,State Senate,54,,Under/Over,29,2,27
+Seneca,Town of Romulus 2 LD 1,State Senate,54,,Under/Over,45,4,41
+Seneca,Town of Romulus 3 LD 1,State Senate,54,,Under/Over,27,0,27
+Seneca,Town of Seneca Falls 1 LD 1,State Senate,54,,Under/Over,61,5,56
+Seneca,Town of Seneca Falls 2 LD 1,State Senate,54,,Under/Over,71,5,66
+Seneca,Town of Seneca Falls 3 LD 1,State Senate,54,,Under/Over,21,0,21
+Seneca,Town of Seneca Falls 4 LD 1,State Senate,54,,Under/Over,61,8,53
+Seneca,Town of Seneca Falls 5 LD 1,State Senate,54,,Under/Over,27,4,23
+Seneca,Town of Seneca Falls 6 LD 1,State Senate,54,,Under/Over,54,3,51
+Seneca,Town of Seneca Falls 7 LD 1,State Senate,54,,Under/Over,40,3,37
+Seneca,Town of Seneca Falls 8 LD 1,State Senate,54,,Under/Over,64,3,61
+Seneca,Town of Tyre 1 LD 1,State Senate,54,,Under/Over,36,0,36
+Seneca,Town of Varick 1 LD 1,State Senate,54,,Under/Over,89,12,77
+Seneca,Town of Waterloo 1 LD 1,State Senate,54,,Under/Over,56,5,51
+Seneca,Town of Waterloo 2 LD 1,State Senate,54,,Under/Over,49,6,43
+Seneca,Town of Waterloo 3 LD 1,State Senate,54,,Under/Over,42,1,41
+Seneca,Town of Waterloo 4 LD 1,State Senate,54,,Under/Over,67,5,62
+Seneca,Town of Waterloo 5 LD 1,State Senate,54,,Under/Over,27,6,21
+Seneca,Cumulative,State Senate,54,,Under/Over,0,0,0
+Seneca,TOTAL,State Senate,54,,Under/Over,1500,97,1403
+Seneca,Town of Covert 1 LD 1,State Senate,54,,Over/Under,0,0,0
+Seneca,Town of Covert 2 LD 1,State Senate,54,,Over/Under,0,0,0
+Seneca,Town of Fayette 1 LD 1,State Senate,54,,Over/Under,0,0,0
+Seneca,Town of Fayette 2 LD 1,State Senate,54,,Over/Under,0,0,0
+Seneca,Town of Fayette 3 LD 1,State Senate,54,,Over/Under,0,0,0
+Seneca,Town of Junius 1 LD 1,State Senate,54,,Over/Under,2,2,0
+Seneca,Town of Lodi 1 LD 1,State Senate,54,,Over/Under,0,0,0
+Seneca,Town of Ovid 1 LD 1,State Senate,54,,Over/Under,0,0,0
+Seneca,Town of Ovid 2 LD 1,State Senate,54,,Over/Under,0,0,0
+Seneca,Town of Romulus 1 LD 1,State Senate,54,,Over/Under,0,0,0
+Seneca,Town of Romulus 2 LD 1,State Senate,54,,Over/Under,0,0,0
+Seneca,Town of Romulus 3 LD 1,State Senate,54,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 1 LD 1,State Senate,54,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 2 LD 1,State Senate,54,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 3 LD 1,State Senate,54,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 4 LD 1,State Senate,54,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 5 LD 1,State Senate,54,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 6 LD 1,State Senate,54,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 7 LD 1,State Senate,54,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 8 LD 1,State Senate,54,,Over/Under,0,0,0
+Seneca,Town of Tyre 1 LD 1,State Senate,54,,Over/Under,0,0,0
+Seneca,Town of Varick 1 LD 1,State Senate,54,,Over/Under,0,0,0
+Seneca,Town of Waterloo 1 LD 1,State Senate,54,,Over/Under,0,0,0
+Seneca,Town of Waterloo 2 LD 1,State Senate,54,,Over/Under,0,0,0
+Seneca,Town of Waterloo 3 LD 1,State Senate,54,,Over/Under,0,0,0
+Seneca,Town of Waterloo 4 LD 1,State Senate,54,,Over/Under,0,0,0
+Seneca,Town of Waterloo 5 LD 1,State Senate,54,,Over/Under,0,0,0
+Seneca,Cumulative,State Senate,54,,Over/Under,0,0,0
+Seneca,TOTAL,State Senate,54,,Over/Under,2,2,0
 Seneca,Town of Covert 1 LD 1,State Senate,54,,Unqualified Write-ins,4,0,4
 Seneca,Town of Covert 2 LD 1,State Senate,54,,Unqualified Write-ins,4,0,4
 Seneca,Town of Fayette 1 LD 1,State Senate,54,,Unqualified Write-ins,1,0,1
@@ -1533,48 +1533,48 @@ Seneca,Town of Waterloo 4 LD 1,State Assembly,131,,Include all in debates,0,0,0
 Seneca,Town of Waterloo 5 LD 1,State Assembly,131,,Include all in debates,0,0,0
 Seneca,Cumulative,State Assembly,131,,Include all in debates,0,0,0
 Seneca,TOTAL,State Assembly,131,,Include all in debates,1,1,0
-Seneca,Town of Fayette 1 LD 1,State Assembly,131,,Under Votes,84,5,79
-Seneca,Town of Fayette 2 LD 1,State Assembly,131,,Under Votes,75,1,74
-Seneca,Town of Fayette 3 LD 1,State Assembly,131,,Under Votes,72,5,67
-Seneca,Town of Junius 1 LD 1,State Assembly,131,,Under Votes,45,3,42
-Seneca,Town of Seneca Falls 1 LD 1,State Assembly,131,,Under Votes,82,8,74
-Seneca,Town of Seneca Falls 2 LD 1,State Assembly,131,,Under Votes,101,6,95
-Seneca,Town of Seneca Falls 3 LD 1,State Assembly,131,,Under Votes,36,2,34
-Seneca,Town of Seneca Falls 4 LD 1,State Assembly,131,,Under Votes,86,8,78
-Seneca,Town of Seneca Falls 5 LD 1,State Assembly,131,,Under Votes,52,3,49
-Seneca,Town of Seneca Falls 6 LD 1,State Assembly,131,,Under Votes,84,7,77
-Seneca,Town of Seneca Falls 7 LD 1,State Assembly,131,,Under Votes,54,3,51
-Seneca,Town of Seneca Falls 8 LD 1,State Assembly,131,,Under Votes,80,3,77
-Seneca,Town of Tyre 1 LD 1,State Assembly,131,,Under Votes,45,0,45
-Seneca,Town of Varick 1 LD 1,State Assembly,131,,Under Votes,117,14,103
-Seneca,Town of Waterloo 1 LD 1,State Assembly,131,,Under Votes,73,6,67
-Seneca,Town of Waterloo 2 LD 1,State Assembly,131,,Under Votes,67,6,61
-Seneca,Town of Waterloo 3 LD 1,State Assembly,131,,Under Votes,51,2,49
-Seneca,Town of Waterloo 4 LD 1,State Assembly,131,,Under Votes,93,4,89
-Seneca,Town of Waterloo 5 LD 1,State Assembly,131,,Under Votes,37,5,32
-Seneca,Cumulative,State Assembly,131,,Under Votes,0,0,0
-Seneca,TOTAL,State Assembly,131,,Under Votes,1334,91,1243
-Seneca,Town of Fayette 1 LD 1,State Assembly,131,,Over Votes,0,0,0
-Seneca,Town of Fayette 2 LD 1,State Assembly,131,,Over Votes,0,0,0
-Seneca,Town of Fayette 3 LD 1,State Assembly,131,,Over Votes,0,0,0
-Seneca,Town of Junius 1 LD 1,State Assembly,131,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 1 LD 1,State Assembly,131,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 2 LD 1,State Assembly,131,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 3 LD 1,State Assembly,131,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 4 LD 1,State Assembly,131,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 5 LD 1,State Assembly,131,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 6 LD 1,State Assembly,131,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 7 LD 1,State Assembly,131,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 8 LD 1,State Assembly,131,,Over Votes,0,0,0
-Seneca,Town of Tyre 1 LD 1,State Assembly,131,,Over Votes,0,0,0
-Seneca,Town of Varick 1 LD 1,State Assembly,131,,Over Votes,0,0,0
-Seneca,Town of Waterloo 1 LD 1,State Assembly,131,,Over Votes,0,0,0
-Seneca,Town of Waterloo 2 LD 1,State Assembly,131,,Over Votes,0,0,0
-Seneca,Town of Waterloo 3 LD 1,State Assembly,131,,Over Votes,0,0,0
-Seneca,Town of Waterloo 4 LD 1,State Assembly,131,,Over Votes,0,0,0
-Seneca,Town of Waterloo 5 LD 1,State Assembly,131,,Over Votes,0,0,0
-Seneca,Cumulative,State Assembly,131,,Over Votes,0,0,0
-Seneca,TOTAL,State Assembly,131,,Over Votes,0,0,0
+Seneca,Town of Fayette 1 LD 1,State Assembly,131,,Under/Over,84,5,79
+Seneca,Town of Fayette 2 LD 1,State Assembly,131,,Under/Over,75,1,74
+Seneca,Town of Fayette 3 LD 1,State Assembly,131,,Under/Over,72,5,67
+Seneca,Town of Junius 1 LD 1,State Assembly,131,,Under/Over,45,3,42
+Seneca,Town of Seneca Falls 1 LD 1,State Assembly,131,,Under/Over,82,8,74
+Seneca,Town of Seneca Falls 2 LD 1,State Assembly,131,,Under/Over,101,6,95
+Seneca,Town of Seneca Falls 3 LD 1,State Assembly,131,,Under/Over,36,2,34
+Seneca,Town of Seneca Falls 4 LD 1,State Assembly,131,,Under/Over,86,8,78
+Seneca,Town of Seneca Falls 5 LD 1,State Assembly,131,,Under/Over,52,3,49
+Seneca,Town of Seneca Falls 6 LD 1,State Assembly,131,,Under/Over,84,7,77
+Seneca,Town of Seneca Falls 7 LD 1,State Assembly,131,,Under/Over,54,3,51
+Seneca,Town of Seneca Falls 8 LD 1,State Assembly,131,,Under/Over,80,3,77
+Seneca,Town of Tyre 1 LD 1,State Assembly,131,,Under/Over,45,0,45
+Seneca,Town of Varick 1 LD 1,State Assembly,131,,Under/Over,117,14,103
+Seneca,Town of Waterloo 1 LD 1,State Assembly,131,,Under/Over,73,6,67
+Seneca,Town of Waterloo 2 LD 1,State Assembly,131,,Under/Over,67,6,61
+Seneca,Town of Waterloo 3 LD 1,State Assembly,131,,Under/Over,51,2,49
+Seneca,Town of Waterloo 4 LD 1,State Assembly,131,,Under/Over,93,4,89
+Seneca,Town of Waterloo 5 LD 1,State Assembly,131,,Under/Over,37,5,32
+Seneca,Cumulative,State Assembly,131,,Under/Over,0,0,0
+Seneca,TOTAL,State Assembly,131,,Under/Over,1334,91,1243
+Seneca,Town of Fayette 1 LD 1,State Assembly,131,,Over/Under,0,0,0
+Seneca,Town of Fayette 2 LD 1,State Assembly,131,,Over/Under,0,0,0
+Seneca,Town of Fayette 3 LD 1,State Assembly,131,,Over/Under,0,0,0
+Seneca,Town of Junius 1 LD 1,State Assembly,131,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 1 LD 1,State Assembly,131,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 2 LD 1,State Assembly,131,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 3 LD 1,State Assembly,131,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 4 LD 1,State Assembly,131,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 5 LD 1,State Assembly,131,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 6 LD 1,State Assembly,131,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 7 LD 1,State Assembly,131,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 8 LD 1,State Assembly,131,,Over/Under,0,0,0
+Seneca,Town of Tyre 1 LD 1,State Assembly,131,,Over/Under,0,0,0
+Seneca,Town of Varick 1 LD 1,State Assembly,131,,Over/Under,0,0,0
+Seneca,Town of Waterloo 1 LD 1,State Assembly,131,,Over/Under,0,0,0
+Seneca,Town of Waterloo 2 LD 1,State Assembly,131,,Over/Under,0,0,0
+Seneca,Town of Waterloo 3 LD 1,State Assembly,131,,Over/Under,0,0,0
+Seneca,Town of Waterloo 4 LD 1,State Assembly,131,,Over/Under,0,0,0
+Seneca,Town of Waterloo 5 LD 1,State Assembly,131,,Over/Under,0,0,0
+Seneca,Cumulative,State Assembly,131,,Over/Under,0,0,0
+Seneca,TOTAL,State Assembly,131,,Over/Under,0,0,0
 Seneca,Town of Fayette 1 LD 1,State Assembly,131,,Unqualified Write-ins,0,0,0
 Seneca,Town of Fayette 2 LD 1,State Assembly,131,,Unqualified Write-ins,0,0,0
 Seneca,Town of Fayette 3 LD 1,State Assembly,131,,Unqualified Write-ins,3,0,3
@@ -1667,26 +1667,26 @@ Seneca,Town of Romulus 2 LD 1,State Assembly,132,,This is a coronation,0,0,0
 Seneca,Town of Romulus 3 LD 1,State Assembly,132,,This is a coronation,0,0,0
 Seneca,Cumulative,State Assembly,132,,This is a coronation,0,0,0
 Seneca,TOTAL,State Assembly,132,,This is a coronation,1,1,0
-Seneca,Town of Covert 1 LD 1,State Assembly,132,,Under Votes,147,2,145
-Seneca,Town of Covert 2 LD 1,State Assembly,132,,Under Votes,102,3,99
-Seneca,Town of Lodi 1 LD 1,State Assembly,132,,Under Votes,116,1,115
-Seneca,Town of Ovid 1 LD 1,State Assembly,132,,Under Votes,57,1,56
-Seneca,Town of Ovid 2 LD 1,State Assembly,132,,Under Votes,87,5,82
-Seneca,Town of Romulus 1 LD 1,State Assembly,132,,Under Votes,33,2,31
-Seneca,Town of Romulus 2 LD 1,State Assembly,132,,Under Votes,60,4,56
-Seneca,Town of Romulus 3 LD 1,State Assembly,132,,Under Votes,40,0,40
-Seneca,Cumulative,State Assembly,132,,Under Votes,0,0,0
-Seneca,TOTAL,State Assembly,132,,Under Votes,642,18,624
-Seneca,Town of Covert 1 LD 1,State Assembly,132,,Over Votes,0,0,0
-Seneca,Town of Covert 2 LD 1,State Assembly,132,,Over Votes,0,0,0
-Seneca,Town of Lodi 1 LD 1,State Assembly,132,,Over Votes,0,0,0
-Seneca,Town of Ovid 1 LD 1,State Assembly,132,,Over Votes,0,0,0
-Seneca,Town of Ovid 2 LD 1,State Assembly,132,,Over Votes,0,0,0
-Seneca,Town of Romulus 1 LD 1,State Assembly,132,,Over Votes,0,0,0
-Seneca,Town of Romulus 2 LD 1,State Assembly,132,,Over Votes,0,0,0
-Seneca,Town of Romulus 3 LD 1,State Assembly,132,,Over Votes,0,0,0
-Seneca,Cumulative,State Assembly,132,,Over Votes,0,0,0
-Seneca,TOTAL,State Assembly,132,,Over Votes,0,0,0
+Seneca,Town of Covert 1 LD 1,State Assembly,132,,Under/Over,147,2,145
+Seneca,Town of Covert 2 LD 1,State Assembly,132,,Under/Over,102,3,99
+Seneca,Town of Lodi 1 LD 1,State Assembly,132,,Under/Over,116,1,115
+Seneca,Town of Ovid 1 LD 1,State Assembly,132,,Under/Over,57,1,56
+Seneca,Town of Ovid 2 LD 1,State Assembly,132,,Under/Over,87,5,82
+Seneca,Town of Romulus 1 LD 1,State Assembly,132,,Under/Over,33,2,31
+Seneca,Town of Romulus 2 LD 1,State Assembly,132,,Under/Over,60,4,56
+Seneca,Town of Romulus 3 LD 1,State Assembly,132,,Under/Over,40,0,40
+Seneca,Cumulative,State Assembly,132,,Under/Over,0,0,0
+Seneca,TOTAL,State Assembly,132,,Under/Over,642,18,624
+Seneca,Town of Covert 1 LD 1,State Assembly,132,,Over/Under,0,0,0
+Seneca,Town of Covert 2 LD 1,State Assembly,132,,Over/Under,0,0,0
+Seneca,Town of Lodi 1 LD 1,State Assembly,132,,Over/Under,0,0,0
+Seneca,Town of Ovid 1 LD 1,State Assembly,132,,Over/Under,0,0,0
+Seneca,Town of Ovid 2 LD 1,State Assembly,132,,Over/Under,0,0,0
+Seneca,Town of Romulus 1 LD 1,State Assembly,132,,Over/Under,0,0,0
+Seneca,Town of Romulus 2 LD 1,State Assembly,132,,Over/Under,0,0,0
+Seneca,Town of Romulus 3 LD 1,State Assembly,132,,Over/Under,0,0,0
+Seneca,Cumulative,State Assembly,132,,Over/Under,0,0,0
+Seneca,TOTAL,State Assembly,132,,Over/Under,0,0,0
 Seneca,Town of Covert 1 LD 1,State Assembly,132,,Unqualified Write-ins,4,0,4
 Seneca,Town of Covert 2 LD 1,State Assembly,132,,Unqualified Write-ins,5,0,5
 Seneca,Town of Lodi 1 LD 1,State Assembly,132,,Unqualified Write-ins,3,0,3
@@ -1910,64 +1910,64 @@ Seneca,Town of Waterloo 4 LD 1,Comptroller,,LBT,John Clifton,8,0,8
 Seneca,Town of Waterloo 5 LD 1,Comptroller,,LBT,John Clifton,2,0,2
 Seneca,Cumulative,Comptroller,,LBT,John Clifton,0,0,0
 Seneca,TOTAL,Comptroller,,LBT,John Clifton,94,5,89
-Seneca,Town of Covert 1 LD 1,Comptroller,,,Under Votes,17,0,17
-Seneca,Town of Covert 2 LD 1,Comptroller,,,Under Votes,9,0,9
-Seneca,Town of Fayette 1 LD 1,Comptroller,,,Under Votes,19,1,18
-Seneca,Town of Fayette 2 LD 1,Comptroller,,,Under Votes,29,1,28
-Seneca,Town of Fayette 3 LD 1,Comptroller,,,Under Votes,11,2,9
-Seneca,Town of Junius 1 LD 1,Comptroller,,,Under Votes,8,0,8
-Seneca,Town of Lodi 1 LD 1,Comptroller,,,Under Votes,18,0,18
-Seneca,Town of Ovid 1 LD 1,Comptroller,,,Under Votes,18,0,18
-Seneca,Town of Ovid 2 LD 1,Comptroller,,,Under Votes,11,1,10
-Seneca,Town of Romulus 1 LD 1,Comptroller,,,Under Votes,2,0,2
-Seneca,Town of Romulus 2 LD 1,Comptroller,,,Under Votes,6,0,6
-Seneca,Town of Romulus 3 LD 1,Comptroller,,,Under Votes,8,0,8
-Seneca,Town of Seneca Falls 1 LD 1,Comptroller,,,Under Votes,18,5,13
-Seneca,Town of Seneca Falls 2 LD 1,Comptroller,,,Under Votes,15,0,15
-Seneca,Town of Seneca Falls 3 LD 1,Comptroller,,,Under Votes,13,2,11
-Seneca,Town of Seneca Falls 4 LD 1,Comptroller,,,Under Votes,19,0,19
-Seneca,Town of Seneca Falls 5 LD 1,Comptroller,,,Under Votes,8,0,8
-Seneca,Town of Seneca Falls 6 LD 1,Comptroller,,,Under Votes,18,2,16
-Seneca,Town of Seneca Falls 7 LD 1,Comptroller,,,Under Votes,13,0,13
-Seneca,Town of Seneca Falls 8 LD 1,Comptroller,,,Under Votes,16,0,16
-Seneca,Town of Tyre 1 LD 1,Comptroller,,,Under Votes,15,0,15
-Seneca,Town of Varick 1 LD 1,Comptroller,,,Under Votes,29,5,24
-Seneca,Town of Waterloo 1 LD 1,Comptroller,,,Under Votes,20,3,17
-Seneca,Town of Waterloo 2 LD 1,Comptroller,,,Under Votes,18,2,16
-Seneca,Town of Waterloo 3 LD 1,Comptroller,,,Under Votes,13,0,13
-Seneca,Town of Waterloo 4 LD 1,Comptroller,,,Under Votes,30,1,29
-Seneca,Town of Waterloo 5 LD 1,Comptroller,,,Under Votes,14,2,12
-Seneca,Cumulative,Comptroller,,,Under Votes,0,0,0
-Seneca,TOTAL,Comptroller,,,Under Votes,415,27,388
-Seneca,Town of Covert 1 LD 1,Comptroller,,,Over Votes,0,0,0
-Seneca,Town of Covert 2 LD 1,Comptroller,,,Over Votes,0,0,0
-Seneca,Town of Fayette 1 LD 1,Comptroller,,,Over Votes,1,0,1
-Seneca,Town of Fayette 2 LD 1,Comptroller,,,Over Votes,1,0,1
-Seneca,Town of Fayette 3 LD 1,Comptroller,,,Over Votes,0,0,0
-Seneca,Town of Junius 1 LD 1,Comptroller,,,Over Votes,0,0,0
-Seneca,Town of Lodi 1 LD 1,Comptroller,,,Over Votes,0,0,0
-Seneca,Town of Ovid 1 LD 1,Comptroller,,,Over Votes,0,0,0
-Seneca,Town of Ovid 2 LD 1,Comptroller,,,Over Votes,0,0,0
-Seneca,Town of Romulus 1 LD 1,Comptroller,,,Over Votes,0,0,0
-Seneca,Town of Romulus 2 LD 1,Comptroller,,,Over Votes,0,0,0
-Seneca,Town of Romulus 3 LD 1,Comptroller,,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 1 LD 1,Comptroller,,,Over Votes,3,1,2
-Seneca,Town of Seneca Falls 2 LD 1,Comptroller,,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 3 LD 1,Comptroller,,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 4 LD 1,Comptroller,,,Over Votes,1,0,1
-Seneca,Town of Seneca Falls 5 LD 1,Comptroller,,,Over Votes,1,0,1
-Seneca,Town of Seneca Falls 6 LD 1,Comptroller,,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 7 LD 1,Comptroller,,,Over Votes,0,0,0
-Seneca,Town of Seneca Falls 8 LD 1,Comptroller,,,Over Votes,0,0,0
-Seneca,Town of Tyre 1 LD 1,Comptroller,,,Over Votes,0,0,0
-Seneca,Town of Varick 1 LD 1,Comptroller,,,Over Votes,1,0,1
-Seneca,Town of Waterloo 1 LD 1,Comptroller,,,Over Votes,1,0,1
-Seneca,Town of Waterloo 2 LD 1,Comptroller,,,Over Votes,1,0,1
-Seneca,Town of Waterloo 3 LD 1,Comptroller,,,Over Votes,0,0,0
-Seneca,Town of Waterloo 4 LD 1,Comptroller,,,Over Votes,0,0,0
-Seneca,Town of Waterloo 5 LD 1,Comptroller,,,Over Votes,0,0,0
-Seneca,Cumulative,Comptroller,,,Over Votes,0,0,0
-Seneca,TOTAL,Comptroller,,,Over Votes,10,1,9
+Seneca,Town of Covert 1 LD 1,Comptroller,,,Under/Over,17,0,17
+Seneca,Town of Covert 2 LD 1,Comptroller,,,Under/Over,9,0,9
+Seneca,Town of Fayette 1 LD 1,Comptroller,,,Under/Over,19,1,18
+Seneca,Town of Fayette 2 LD 1,Comptroller,,,Under/Over,29,1,28
+Seneca,Town of Fayette 3 LD 1,Comptroller,,,Under/Over,11,2,9
+Seneca,Town of Junius 1 LD 1,Comptroller,,,Under/Over,8,0,8
+Seneca,Town of Lodi 1 LD 1,Comptroller,,,Under/Over,18,0,18
+Seneca,Town of Ovid 1 LD 1,Comptroller,,,Under/Over,18,0,18
+Seneca,Town of Ovid 2 LD 1,Comptroller,,,Under/Over,11,1,10
+Seneca,Town of Romulus 1 LD 1,Comptroller,,,Under/Over,2,0,2
+Seneca,Town of Romulus 2 LD 1,Comptroller,,,Under/Over,6,0,6
+Seneca,Town of Romulus 3 LD 1,Comptroller,,,Under/Over,8,0,8
+Seneca,Town of Seneca Falls 1 LD 1,Comptroller,,,Under/Over,18,5,13
+Seneca,Town of Seneca Falls 2 LD 1,Comptroller,,,Under/Over,15,0,15
+Seneca,Town of Seneca Falls 3 LD 1,Comptroller,,,Under/Over,13,2,11
+Seneca,Town of Seneca Falls 4 LD 1,Comptroller,,,Under/Over,19,0,19
+Seneca,Town of Seneca Falls 5 LD 1,Comptroller,,,Under/Over,8,0,8
+Seneca,Town of Seneca Falls 6 LD 1,Comptroller,,,Under/Over,18,2,16
+Seneca,Town of Seneca Falls 7 LD 1,Comptroller,,,Under/Over,13,0,13
+Seneca,Town of Seneca Falls 8 LD 1,Comptroller,,,Under/Over,16,0,16
+Seneca,Town of Tyre 1 LD 1,Comptroller,,,Under/Over,15,0,15
+Seneca,Town of Varick 1 LD 1,Comptroller,,,Under/Over,29,5,24
+Seneca,Town of Waterloo 1 LD 1,Comptroller,,,Under/Over,20,3,17
+Seneca,Town of Waterloo 2 LD 1,Comptroller,,,Under/Over,18,2,16
+Seneca,Town of Waterloo 3 LD 1,Comptroller,,,Under/Over,13,0,13
+Seneca,Town of Waterloo 4 LD 1,Comptroller,,,Under/Over,30,1,29
+Seneca,Town of Waterloo 5 LD 1,Comptroller,,,Under/Over,14,2,12
+Seneca,Cumulative,Comptroller,,,Under/Over,0,0,0
+Seneca,TOTAL,Comptroller,,,Under/Over,415,27,388
+Seneca,Town of Covert 1 LD 1,Comptroller,,,Over/Under,0,0,0
+Seneca,Town of Covert 2 LD 1,Comptroller,,,Over/Under,0,0,0
+Seneca,Town of Fayette 1 LD 1,Comptroller,,,Over/Under,1,0,1
+Seneca,Town of Fayette 2 LD 1,Comptroller,,,Over/Under,1,0,1
+Seneca,Town of Fayette 3 LD 1,Comptroller,,,Over/Under,0,0,0
+Seneca,Town of Junius 1 LD 1,Comptroller,,,Over/Under,0,0,0
+Seneca,Town of Lodi 1 LD 1,Comptroller,,,Over/Under,0,0,0
+Seneca,Town of Ovid 1 LD 1,Comptroller,,,Over/Under,0,0,0
+Seneca,Town of Ovid 2 LD 1,Comptroller,,,Over/Under,0,0,0
+Seneca,Town of Romulus 1 LD 1,Comptroller,,,Over/Under,0,0,0
+Seneca,Town of Romulus 2 LD 1,Comptroller,,,Over/Under,0,0,0
+Seneca,Town of Romulus 3 LD 1,Comptroller,,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 1 LD 1,Comptroller,,,Over/Under,3,1,2
+Seneca,Town of Seneca Falls 2 LD 1,Comptroller,,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 3 LD 1,Comptroller,,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 4 LD 1,Comptroller,,,Over/Under,1,0,1
+Seneca,Town of Seneca Falls 5 LD 1,Comptroller,,,Over/Under,1,0,1
+Seneca,Town of Seneca Falls 6 LD 1,Comptroller,,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 7 LD 1,Comptroller,,,Over/Under,0,0,0
+Seneca,Town of Seneca Falls 8 LD 1,Comptroller,,,Over/Under,0,0,0
+Seneca,Town of Tyre 1 LD 1,Comptroller,,,Over/Under,0,0,0
+Seneca,Town of Varick 1 LD 1,Comptroller,,,Over/Under,1,0,1
+Seneca,Town of Waterloo 1 LD 1,Comptroller,,,Over/Under,1,0,1
+Seneca,Town of Waterloo 2 LD 1,Comptroller,,,Over/Under,1,0,1
+Seneca,Town of Waterloo 3 LD 1,Comptroller,,,Over/Under,0,0,0
+Seneca,Town of Waterloo 4 LD 1,Comptroller,,,Over/Under,0,0,0
+Seneca,Town of Waterloo 5 LD 1,Comptroller,,,Over/Under,0,0,0
+Seneca,Cumulative,Comptroller,,,Over/Under,0,0,0
+Seneca,TOTAL,Comptroller,,,Over/Under,10,1,9
 Seneca,Town of Covert 1 LD 1,Comptroller,,,Unqualified Write-ins,0,0,0
 Seneca,Town of Covert 2 LD 1,Comptroller,,,Unqualified Write-ins,0,0,0
 Seneca,Town of Fayette 1 LD 1,Comptroller,,,Unqualified Write-ins,0,0,0
