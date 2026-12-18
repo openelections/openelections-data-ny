@@ -17,7 +17,9 @@ from .common import norm, surname
 from .model import CountyConfig, ParseResult
 
 PARTY_LINES = ("DEM", "REP", "CON", "WOR", "LAR", "PFP", "POP", "RSF", "ECO",
-               "IND", "Local 607")
+               "IND", "Local 607",
+               # 2018-era minor party lines
+               "REF", "GRE", "WEP")
 
 
 def verify(cfg: CountyConfig, res: ParseResult) -> list[str]:
@@ -70,6 +72,17 @@ def verify(cfg: CountyConfig, res: ParseResult) -> list[str]:
         if aw is not None and ws != aw:
             hard.append(f"{office}/{district} write-in: precinct-sum={ws} "
                         f"!= ANCHOR={aw}")
+
+    # 2b. anchors whose (office, district, party) has no cand entry -- primary
+    # offices carry several candidates per party line (cand holds only one
+    # canonical name), so their county-total anchors are checked directly.
+    for key, an in anchors.items():
+        if len(key) != 3 or key[2] not in PARTY_LINES or key in cand:
+            continue
+        s = res.psum.get(key, 0)
+        if s != an:
+            hard.append(f"{key[0]}/{key[1]} {key[2]}: precinct-sum={s} "
+                        f"!= ANCHOR={an}")
 
     # 3. candidate-name cross-check -------------------------------------------
     # 'surname' compares only the last name (sources with first/middle typos).

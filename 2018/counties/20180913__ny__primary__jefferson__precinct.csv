@@ -1,0 +1,534 @@
+county,precinct,office,district,party,candidate,votes
+Jefferson,12/1,Attorney General,,DEM,Leecia R. Eve,4
+Jefferson,12/1,Attorney General,,DEM,Letitia A. James,24
+Jefferson,12/1,Attorney General,,DEM,Sean Patrick Maloney,37
+Jefferson,12/1,Attorney General,,DEM,Zephyr Teachout,29
+Jefferson,12/1,Attorney General,,REF,Suppressed,5
+Jefferson,12/1,Ballots Cast,,,,106
+Jefferson,12/1,Governor,,DEM,Andrew M. Cuomo,57
+Jefferson,12/1,Governor,,DEM,Cynthia E. Nixon,44
+Jefferson,12/1,Lieutenant Governor,,DEM,Jumaane Williams,28
+Jefferson,12/1,Lieutenant Governor,,DEM,Kathy Hochul,68
+Jefferson,12/2,Attorney General,,DEM,Leecia R. Eve,4
+Jefferson,12/2,Attorney General,,DEM,Letitia A. James,21
+Jefferson,12/2,Attorney General,,DEM,Sean Patrick Maloney,14
+Jefferson,12/2,Attorney General,,DEM,Zephyr Teachout,25
+Jefferson,12/2,Ballots Cast,,,,67
+Jefferson,12/2,Governor,,DEM,Andrew M. Cuomo,36
+Jefferson,12/2,Governor,,DEM,Cynthia E. Nixon,30
+Jefferson,12/2,Governor,,DEM,Write-in,1
+Jefferson,12/2,Lieutenant Governor,,DEM,Jumaane Williams,22
+Jefferson,12/2,Lieutenant Governor,,DEM,Kathy Hochul,41
+Jefferson,12/2,Lieutenant Governor,,DEM,Write-in,2
+Jefferson,12/3,Attorney General,,DEM,Leecia R. Eve,1
+Jefferson,12/3,Attorney General,,DEM,Letitia A. James,12
+Jefferson,12/3,Attorney General,,DEM,Sean Patrick Maloney,25
+Jefferson,12/3,Attorney General,,DEM,Zephyr Teachout,25
+Jefferson,12/3,Attorney General,,REF,Suppressed,1
+Jefferson,12/3,Ballots Cast,,,,68
+Jefferson,12/3,Governor,,DEM,Andrew M. Cuomo,39
+Jefferson,12/3,Governor,,DEM,Cynthia E. Nixon,28
+Jefferson,12/3,Lieutenant Governor,,DEM,Jumaane Williams,25
+Jefferson,12/3,Lieutenant Governor,,DEM,Kathy Hochul,36
+Jefferson,13/1,Attorney General,,DEM,Leecia R. Eve,2
+Jefferson,13/1,Attorney General,,DEM,Letitia A. James,11
+Jefferson,13/1,Attorney General,,DEM,Sean Patrick Maloney,26
+Jefferson,13/1,Attorney General,,DEM,Zephyr Teachout,22
+Jefferson,13/1,Attorney General,,REF,Suppressed,2
+Jefferson,13/1,Ballots Cast,,,,68
+Jefferson,13/1,Governor,,DEM,Andrew M. Cuomo,30
+Jefferson,13/1,Governor,,DEM,Cynthia E. Nixon,36
+Jefferson,13/1,Lieutenant Governor,,DEM,Jumaane Williams,25
+Jefferson,13/1,Lieutenant Governor,,DEM,Kathy Hochul,40
+Jefferson,13/2,Attorney General,,DEM,Leecia R. Eve,6
+Jefferson,13/2,Attorney General,,DEM,Letitia A. James,17
+Jefferson,13/2,Attorney General,,DEM,Sean Patrick Maloney,29
+Jefferson,13/2,Attorney General,,DEM,Zephyr Teachout,15
+Jefferson,13/2,Attorney General,,REF,Suppressed,2
+Jefferson,13/2,Ballots Cast,,,,75
+Jefferson,13/2,Governor,,DEM,Andrew M. Cuomo,43
+Jefferson,13/2,Governor,,DEM,Cynthia E. Nixon,29
+Jefferson,13/2,Governor,,DEM,Write-in,1
+Jefferson,13/2,Lieutenant Governor,,DEM,Jumaane Williams,23
+Jefferson,13/2,Lieutenant Governor,,DEM,Kathy Hochul,41
+Jefferson,13/3,Attorney General,,DEM,Leecia R. Eve,5
+Jefferson,13/3,Attorney General,,DEM,Letitia A. James,14
+Jefferson,13/3,Attorney General,,DEM,Sean Patrick Maloney,17
+Jefferson,13/3,Attorney General,,DEM,Write-in,1
+Jefferson,13/3,Attorney General,,DEM,Zephyr Teachout,25
+Jefferson,13/3,Attorney General,,REF,Suppressed,1
+Jefferson,13/3,Ballots Cast,,,,66
+Jefferson,13/3,Governor,,DEM,Andrew M. Cuomo,28
+Jefferson,13/3,Governor,,DEM,Cynthia E. Nixon,36
+Jefferson,13/3,Governor,,DEM,Write-in,1
+Jefferson,13/3,Lieutenant Governor,,DEM,Jumaane Williams,25
+Jefferson,13/3,Lieutenant Governor,,DEM,Kathy Hochul,35
+Jefferson,14/1,Attorney General,,DEM,Leecia R. Eve,3
+Jefferson,14/1,Attorney General,,DEM,Letitia A. James,17
+Jefferson,14/1,Attorney General,,DEM,Sean Patrick Maloney,20
+Jefferson,14/1,Attorney General,,DEM,Write-in,1
+Jefferson,14/1,Attorney General,,DEM,Zephyr Teachout,13
+Jefferson,14/1,Attorney General,,REF,Suppressed,2
+Jefferson,14/1,Ballots Cast,,,,58
+Jefferson,14/1,Governor,,DEM,Andrew M. Cuomo,32
+Jefferson,14/1,Governor,,DEM,Cynthia E. Nixon,24
+Jefferson,14/1,Lieutenant Governor,,DEM,Jumaane Williams,25
+Jefferson,14/1,Lieutenant Governor,,DEM,Kathy Hochul,27
+Jefferson,14/2,Attorney General,,DEM,Leecia R. Eve,1
+Jefferson,14/2,Attorney General,,DEM,Letitia A. James,3
+Jefferson,14/2,Attorney General,,DEM,Sean Patrick Maloney,9
+Jefferson,14/2,Attorney General,,DEM,Zephyr Teachout,9
+Jefferson,14/2,Attorney General,,REF,Suppressed,3
+Jefferson,14/2,Ballots Cast,,,,26
+Jefferson,14/2,Governor,,DEM,Andrew M. Cuomo,7
+Jefferson,14/2,Governor,,DEM,Cynthia E. Nixon,16
+Jefferson,14/2,Lieutenant Governor,,DEM,Jumaane Williams,13
+Jefferson,14/2,Lieutenant Governor,,DEM,Kathy Hochul,8
+Jefferson,15/1,Attorney General,,DEM,Leecia R. Eve,8
+Jefferson,15/1,Attorney General,,DEM,Letitia A. James,26
+Jefferson,15/1,Attorney General,,DEM,Sean Patrick Maloney,35
+Jefferson,15/1,Attorney General,,DEM,Zephyr Teachout,13
+Jefferson,15/1,Attorney General,,REF,Suppressed,1
+Jefferson,15/1,Ballots Cast,,,,85
+Jefferson,15/1,Governor,,DEM,Andrew M. Cuomo,61
+Jefferson,15/1,Governor,,DEM,Cynthia E. Nixon,23
+Jefferson,15/1,Lieutenant Governor,,DEM,Jumaane Williams,19
+Jefferson,15/1,Lieutenant Governor,,DEM,Kathy Hochul,63
+Jefferson,15/2,Attorney General,,DEM,Leecia R. Eve,4
+Jefferson,15/2,Attorney General,,DEM,Letitia A. James,21
+Jefferson,15/2,Attorney General,,DEM,Sean Patrick Maloney,8
+Jefferson,15/2,Attorney General,,DEM,Zephyr Teachout,13
+Jefferson,15/2,Ballots Cast,,,,51
+Jefferson,15/2,Governor,,DEM,Andrew M. Cuomo,30
+Jefferson,15/2,Governor,,DEM,Cynthia E. Nixon,19
+Jefferson,15/2,Governor,,DEM,Write-in,2
+Jefferson,15/2,Lieutenant Governor,,DEM,Jumaane Williams,20
+Jefferson,15/2,Lieutenant Governor,,DEM,Kathy Hochul,26
+Jefferson,15/3,Attorney General,,DEM,Leecia R. Eve,5
+Jefferson,15/3,Attorney General,,DEM,Letitia A. James,12
+Jefferson,15/3,Attorney General,,DEM,Sean Patrick Maloney,11
+Jefferson,15/3,Attorney General,,DEM,Zephyr Teachout,3
+Jefferson,15/3,Attorney General,,REF,Suppressed,1
+Jefferson,15/3,Ballots Cast,,,,32
+Jefferson,15/3,Governor,,DEM,Andrew M. Cuomo,13
+Jefferson,15/3,Governor,,DEM,Cynthia E. Nixon,15
+Jefferson,15/3,Lieutenant Governor,,DEM,Jumaane Williams,13
+Jefferson,15/3,Lieutenant Governor,,DEM,Kathy Hochul,16
+Jefferson,"Adams 1, 2 consolidated",Attorney General,,DEM,Leecia R. Eve,4
+Jefferson,"Adams 1, 2 consolidated",Attorney General,,DEM,Letitia A. James,13
+Jefferson,"Adams 1, 2 consolidated",Attorney General,,DEM,Sean Patrick Maloney,22
+Jefferson,"Adams 1, 2 consolidated",Attorney General,,DEM,Zephyr Teachout,20
+Jefferson,"Adams 1, 2 consolidated",Ballots Cast,,,,64
+Jefferson,"Adams 1, 2 consolidated",Governor,,DEM,Andrew M. Cuomo,38
+Jefferson,"Adams 1, 2 consolidated",Governor,,DEM,Cynthia E. Nixon,26
+Jefferson,"Adams 1, 2 consolidated",Lieutenant Governor,,DEM,Jumaane Williams,21
+Jefferson,"Adams 1, 2 consolidated",Lieutenant Governor,,DEM,Kathy Hochul,38
+Jefferson,Adams 3,Attorney General,,DEM,Leecia R. Eve,1
+Jefferson,Adams 3,Attorney General,,DEM,Letitia A. James,11
+Jefferson,Adams 3,Attorney General,,DEM,Sean Patrick Maloney,21
+Jefferson,Adams 3,Attorney General,,DEM,Zephyr Teachout,15
+Jefferson,Adams 3,Ballots Cast,,,,56
+Jefferson,Adams 3,Governor,,DEM,Andrew M. Cuomo,22
+Jefferson,Adams 3,Governor,,DEM,Cynthia E. Nixon,33
+Jefferson,Adams 3,Governor,,DEM,Write-in,1
+Jefferson,Adams 3,Lieutenant Governor,,DEM,Jumaane Williams,27
+Jefferson,Adams 3,Lieutenant Governor,,DEM,Kathy Hochul,19
+Jefferson,Alexandria 1,Attorney General,,DEM,Leecia R. Eve,2
+Jefferson,Alexandria 1,Attorney General,,DEM,Letitia A. James,10
+Jefferson,Alexandria 1,Attorney General,,DEM,Sean Patrick Maloney,8
+Jefferson,Alexandria 1,Attorney General,,DEM,Zephyr Teachout,17
+Jefferson,Alexandria 1,Ballots Cast,,,,37
+Jefferson,Alexandria 1,Governor,,DEM,Andrew M. Cuomo,19
+Jefferson,Alexandria 1,Governor,,DEM,Cynthia E. Nixon,18
+Jefferson,Alexandria 1,Lieutenant Governor,,DEM,Jumaane Williams,17
+Jefferson,Alexandria 1,Lieutenant Governor,,DEM,Kathy Hochul,19
+Jefferson,Alexandria 2,Attorney General,,DEM,Leecia R. Eve,2
+Jefferson,Alexandria 2,Attorney General,,DEM,Letitia A. James,12
+Jefferson,Alexandria 2,Attorney General,,DEM,Sean Patrick Maloney,16
+Jefferson,Alexandria 2,Attorney General,,DEM,Zephyr Teachout,14
+Jefferson,Alexandria 2,Attorney General,,REF,Suppressed,3
+Jefferson,Alexandria 2,Ballots Cast,,,,49
+Jefferson,Alexandria 2,Governor,,DEM,Andrew M. Cuomo,21
+Jefferson,Alexandria 2,Governor,,DEM,Cynthia E. Nixon,24
+Jefferson,Alexandria 2,Governor,,DEM,Write-in,1
+Jefferson,Alexandria 2,Lieutenant Governor,,DEM,Jumaane Williams,20
+Jefferson,Alexandria 2,Lieutenant Governor,,DEM,Kathy Hochul,24
+Jefferson,Alexandria 3,Attorney General,,DEM,Letitia A. James,8
+Jefferson,Alexandria 3,Attorney General,,DEM,Sean Patrick Maloney,16
+Jefferson,Alexandria 3,Attorney General,,DEM,Zephyr Teachout,7
+Jefferson,Alexandria 3,Attorney General,,REF,Suppressed,2
+Jefferson,Alexandria 3,Ballots Cast,,,,38
+Jefferson,Alexandria 3,Governor,,DEM,Andrew M. Cuomo,15
+Jefferson,Alexandria 3,Governor,,DEM,Cynthia E. Nixon,20
+Jefferson,Alexandria 3,Governor,,DEM,Write-in,1
+Jefferson,Alexandria 3,Lieutenant Governor,,DEM,Jumaane Williams,11
+Jefferson,Alexandria 3,Lieutenant Governor,,DEM,Kathy Hochul,19
+Jefferson,"Antwerp 1,2 consolidated",Attorney General,,DEM,Leecia R. Eve,2
+Jefferson,"Antwerp 1,2 consolidated",Attorney General,,DEM,Letitia A. James,10
+Jefferson,"Antwerp 1,2 consolidated",Attorney General,,DEM,Sean Patrick Maloney,9
+Jefferson,"Antwerp 1,2 consolidated",Attorney General,,DEM,Zephyr Teachout,14
+Jefferson,"Antwerp 1,2 consolidated",Attorney General,,REF,Suppressed,3
+Jefferson,"Antwerp 1,2 consolidated",Ballots Cast,,,,43
+Jefferson,"Antwerp 1,2 consolidated",Governor,,DEM,Andrew M. Cuomo,23
+Jefferson,"Antwerp 1,2 consolidated",Governor,,DEM,Cynthia E. Nixon,17
+Jefferson,"Antwerp 1,2 consolidated",Lieutenant Governor,,DEM,Jumaane Williams,13
+Jefferson,"Antwerp 1,2 consolidated",Lieutenant Governor,,DEM,Kathy Hochul,21
+Jefferson,"Brownville 1,2 consolidated",Attorney General,,DEM,Leecia R. Eve,1
+Jefferson,"Brownville 1,2 consolidated",Attorney General,,DEM,Letitia A. James,13
+Jefferson,"Brownville 1,2 consolidated",Attorney General,,DEM,Sean Patrick Maloney,17
+Jefferson,"Brownville 1,2 consolidated",Attorney General,,DEM,Write-in,1
+Jefferson,"Brownville 1,2 consolidated",Attorney General,,DEM,Zephyr Teachout,9
+Jefferson,"Brownville 1,2 consolidated",Attorney General,,REF,Suppressed,2
+Jefferson,"Brownville 1,2 consolidated",Ballots Cast,,,,46
+Jefferson,"Brownville 1,2 consolidated",Governor,,DEM,Andrew M. Cuomo,21
+Jefferson,"Brownville 1,2 consolidated",Governor,,DEM,Cynthia E. Nixon,23
+Jefferson,"Brownville 1,2 consolidated",Lieutenant Governor,,DEM,Jumaane Williams,9
+Jefferson,"Brownville 1,2 consolidated",Lieutenant Governor,,DEM,Kathy Hochul,31
+Jefferson,"Brownville 3,4 consolidated",Attorney General,,DEM,Letitia A. James,13
+Jefferson,"Brownville 3,4 consolidated",Attorney General,,DEM,Sean Patrick Maloney,19
+Jefferson,"Brownville 3,4 consolidated",Attorney General,,DEM,Zephyr Teachout,15
+Jefferson,"Brownville 3,4 consolidated",Ballots Cast,,,,48
+Jefferson,"Brownville 3,4 consolidated",Governor,,DEM,Andrew M. Cuomo,29
+Jefferson,"Brownville 3,4 consolidated",Governor,,DEM,Cynthia E. Nixon,19
+Jefferson,"Brownville 3,4 consolidated",Lieutenant Governor,,DEM,Jumaane Williams,18
+Jefferson,"Brownville 3,4 consolidated",Lieutenant Governor,,DEM,Kathy Hochul,28
+Jefferson,Brownville 5,Attorney General,,DEM,Leecia R. Eve,1
+Jefferson,Brownville 5,Attorney General,,DEM,Letitia A. James,12
+Jefferson,Brownville 5,Attorney General,,DEM,Sean Patrick Maloney,17
+Jefferson,Brownville 5,Attorney General,,DEM,Zephyr Teachout,16
+Jefferson,Brownville 5,Attorney General,,REF,Suppressed,1
+Jefferson,Brownville 5,Ballots Cast,,,,53
+Jefferson,Brownville 5,Governor,,DEM,Andrew M. Cuomo,32
+Jefferson,Brownville 5,Governor,,DEM,Cynthia E. Nixon,20
+Jefferson,Brownville 5,Lieutenant Governor,,DEM,Jumaane Williams,15
+Jefferson,Brownville 5,Lieutenant Governor,,DEM,Kathy Hochul,29
+Jefferson,Cape Vincent 1,Attorney General,,DEM,Leecia R. Eve,2
+Jefferson,Cape Vincent 1,Attorney General,,DEM,Letitia A. James,5
+Jefferson,Cape Vincent 1,Attorney General,,DEM,Sean Patrick Maloney,14
+Jefferson,Cape Vincent 1,Attorney General,,DEM,Zephyr Teachout,11
+Jefferson,Cape Vincent 1,Ballots Cast,,,,34
+Jefferson,Cape Vincent 1,Governor,,DEM,Andrew M. Cuomo,12
+Jefferson,Cape Vincent 1,Governor,,DEM,Cynthia E. Nixon,22
+Jefferson,Cape Vincent 1,Lieutenant Governor,,DEM,Jumaane Williams,10
+Jefferson,Cape Vincent 1,Lieutenant Governor,,DEM,Kathy Hochul,22
+Jefferson,Cape Vincent 2,Attorney General,,DEM,Leecia R. Eve,3
+Jefferson,Cape Vincent 2,Attorney General,,DEM,Letitia A. James,14
+Jefferson,Cape Vincent 2,Attorney General,,DEM,Sean Patrick Maloney,20
+Jefferson,Cape Vincent 2,Attorney General,,DEM,Zephyr Teachout,23
+Jefferson,Cape Vincent 2,Attorney General,,REF,Suppressed,1
+Jefferson,Cape Vincent 2,Ballots Cast,,,,61
+Jefferson,Cape Vincent 2,Governor,,DEM,Andrew M. Cuomo,30
+Jefferson,Cape Vincent 2,Governor,,DEM,Cynthia E. Nixon,29
+Jefferson,Cape Vincent 2,Governor,,DEM,Write-in,1
+Jefferson,Cape Vincent 2,Lieutenant Governor,,DEM,Jumaane Williams,19
+Jefferson,Cape Vincent 2,Lieutenant Governor,,DEM,Kathy Hochul,40
+Jefferson,Champion 1,Attorney General,,DEM,Leecia R. Eve,4
+Jefferson,Champion 1,Attorney General,,DEM,Letitia A. James,6
+Jefferson,Champion 1,Attorney General,,DEM,Sean Patrick Maloney,19
+Jefferson,Champion 1,Attorney General,,DEM,Zephyr Teachout,10
+Jefferson,Champion 1,Attorney General,,REF,Suppressed,6
+Jefferson,Champion 1,Ballots Cast,,,,47
+Jefferson,Champion 1,Governor,,DEM,Andrew M. Cuomo,17
+Jefferson,Champion 1,Governor,,DEM,Cynthia E. Nixon,24
+Jefferson,Champion 1,Lieutenant Governor,,DEM,Jumaane Williams,11
+Jefferson,Champion 1,Lieutenant Governor,,DEM,Kathy Hochul,29
+Jefferson,Champion 2,Attorney General,,DEM,Leecia R. Eve,2
+Jefferson,Champion 2,Attorney General,,DEM,Letitia A. James,9
+Jefferson,Champion 2,Attorney General,,DEM,Sean Patrick Maloney,19
+Jefferson,Champion 2,Attorney General,,DEM,Zephyr Teachout,6
+Jefferson,Champion 2,Attorney General,,REF,Suppressed,1
+Jefferson,Champion 2,Ballots Cast,,,,43
+Jefferson,Champion 2,Governor,,DEM,Andrew M. Cuomo,23
+Jefferson,Champion 2,Governor,,DEM,Cynthia E. Nixon,19
+Jefferson,Champion 2,Lieutenant Governor,,DEM,Jumaane Williams,16
+Jefferson,Champion 2,Lieutenant Governor,,DEM,Kathy Hochul,22
+Jefferson,Clayton 1,Attorney General,,DEM,Letitia A. James,8
+Jefferson,Clayton 1,Attorney General,,DEM,Sean Patrick Maloney,14
+Jefferson,Clayton 1,Attorney General,,DEM,Zephyr Teachout,4
+Jefferson,Clayton 1,Attorney General,,REF,Suppressed,1
+Jefferson,Clayton 1,Ballots Cast,,,,27
+Jefferson,Clayton 1,Governor,,DEM,Andrew M. Cuomo,10
+Jefferson,Clayton 1,Governor,,DEM,Cynthia E. Nixon,16
+Jefferson,Clayton 1,Lieutenant Governor,,DEM,Jumaane Williams,10
+Jefferson,Clayton 1,Lieutenant Governor,,DEM,Kathy Hochul,16
+Jefferson,Clayton 2,Attorney General,,DEM,Leecia R. Eve,5
+Jefferson,Clayton 2,Attorney General,,DEM,Letitia A. James,20
+Jefferson,Clayton 2,Attorney General,,DEM,Sean Patrick Maloney,15
+Jefferson,Clayton 2,Attorney General,,DEM,Zephyr Teachout,19
+Jefferson,Clayton 2,Attorney General,,REF,Suppressed,2
+Jefferson,Clayton 2,Ballots Cast,,,,71
+Jefferson,Clayton 2,Governor,,DEM,Andrew M. Cuomo,23
+Jefferson,Clayton 2,Governor,,DEM,Cynthia E. Nixon,46
+Jefferson,Clayton 2,Lieutenant Governor,,DEM,Jumaane Williams,20
+Jefferson,Clayton 2,Lieutenant Governor,,DEM,Kathy Hochul,40
+Jefferson,Clayton 3,Attorney General,,DEM,Leecia R. Eve,1
+Jefferson,Clayton 3,Attorney General,,DEM,Letitia A. James,19
+Jefferson,Clayton 3,Attorney General,,DEM,Sean Patrick Maloney,29
+Jefferson,Clayton 3,Attorney General,,DEM,Zephyr Teachout,26
+Jefferson,Clayton 3,Attorney General,,REF,Suppressed,2
+Jefferson,Clayton 3,Ballots Cast,,,,79
+Jefferson,Clayton 3,Governor,,DEM,Andrew M. Cuomo,28
+Jefferson,Clayton 3,Governor,,DEM,Cynthia E. Nixon,49
+Jefferson,Clayton 3,Lieutenant Governor,,DEM,Jumaane Williams,35
+Jefferson,Clayton 3,Lieutenant Governor,,DEM,Kathy Hochul,39
+Jefferson,"Ellisburg 1,2 consolidated",Attorney General,,DEM,Leecia R. Eve,2
+Jefferson,"Ellisburg 1,2 consolidated",Attorney General,,DEM,Letitia A. James,7
+Jefferson,"Ellisburg 1,2 consolidated",Attorney General,,DEM,Sean Patrick Maloney,11
+Jefferson,"Ellisburg 1,2 consolidated",Attorney General,,DEM,Zephyr Teachout,10
+Jefferson,"Ellisburg 1,2 consolidated",Attorney General,,REF,Suppressed,3
+Jefferson,"Ellisburg 1,2 consolidated",Ballots Cast,,,,37
+Jefferson,"Ellisburg 1,2 consolidated",Governor,,DEM,Andrew M. Cuomo,17
+Jefferson,"Ellisburg 1,2 consolidated",Governor,,DEM,Cynthia E. Nixon,17
+Jefferson,"Ellisburg 1,2 consolidated",Lieutenant Governor,,DEM,Jumaane Williams,14
+Jefferson,"Ellisburg 1,2 consolidated",Lieutenant Governor,,DEM,Kathy Hochul,17
+Jefferson,"Ellisburg 3,4 consolidated",Attorney General,,DEM,Letitia A. James,5
+Jefferson,"Ellisburg 3,4 consolidated",Attorney General,,DEM,Sean Patrick Maloney,13
+Jefferson,"Ellisburg 3,4 consolidated",Attorney General,,DEM,Write-in,1
+Jefferson,"Ellisburg 3,4 consolidated",Attorney General,,DEM,Zephyr Teachout,17
+Jefferson,"Ellisburg 3,4 consolidated",Attorney General,,REF,Suppressed,1
+Jefferson,"Ellisburg 3,4 consolidated",Ballots Cast,,,,39
+Jefferson,"Ellisburg 3,4 consolidated",Governor,,DEM,Andrew M. Cuomo,14
+Jefferson,"Ellisburg 3,4 consolidated",Governor,,DEM,Cynthia E. Nixon,23
+Jefferson,"Ellisburg 3,4 consolidated",Governor,,DEM,Write-in,1
+Jefferson,"Ellisburg 3,4 consolidated",Lieutenant Governor,,DEM,Jumaane Williams,18
+Jefferson,"Ellisburg 3,4 consolidated",Lieutenant Governor,,DEM,Kathy Hochul,17
+Jefferson,"Ellisburg 3,4 consolidated",Lieutenant Governor,,DEM,Write-in,1
+Jefferson,Henderson 1,Attorney General,,DEM,Leecia R. Eve,4
+Jefferson,Henderson 1,Attorney General,,DEM,Letitia A. James,12
+Jefferson,Henderson 1,Attorney General,,DEM,Sean Patrick Maloney,19
+Jefferson,Henderson 1,Attorney General,,DEM,Zephyr Teachout,16
+Jefferson,Henderson 1,Ballots Cast,,,,53
+Jefferson,Henderson 1,Governor,,DEM,Andrew M. Cuomo,24
+Jefferson,Henderson 1,Governor,,DEM,Cynthia E. Nixon,28
+Jefferson,Henderson 1,Governor,,DEM,Write-in,1
+Jefferson,Henderson 1,Lieutenant Governor,,DEM,Jumaane Williams,16
+Jefferson,Henderson 1,Lieutenant Governor,,DEM,Kathy Hochul,34
+Jefferson,Hounsfield 1,Attorney General,,DEM,Leecia R. Eve,4
+Jefferson,Hounsfield 1,Attorney General,,DEM,Letitia A. James,18
+Jefferson,Hounsfield 1,Attorney General,,DEM,Sean Patrick Maloney,25
+Jefferson,Hounsfield 1,Attorney General,,DEM,Zephyr Teachout,28
+Jefferson,Hounsfield 1,Attorney General,,REF,Suppressed,2
+Jefferson,Hounsfield 1,Ballots Cast,,,,82
+Jefferson,Hounsfield 1,Governor,,DEM,Andrew M. Cuomo,58
+Jefferson,Hounsfield 1,Governor,,DEM,Cynthia E. Nixon,22
+Jefferson,Hounsfield 1,Lieutenant Governor,,DEM,Jumaane Williams,18
+Jefferson,Hounsfield 1,Lieutenant Governor,,DEM,Kathy Hochul,58
+Jefferson,Hounsfield 2,Attorney General,,DEM,Leecia R. Eve,4
+Jefferson,Hounsfield 2,Attorney General,,DEM,Letitia A. James,12
+Jefferson,Hounsfield 2,Attorney General,,DEM,Sean Patrick Maloney,13
+Jefferson,Hounsfield 2,Attorney General,,DEM,Zephyr Teachout,16
+Jefferson,Hounsfield 2,Attorney General,,REF,Suppressed,3
+Jefferson,Hounsfield 2,Ballots Cast,,,,52
+Jefferson,Hounsfield 2,Governor,,DEM,Andrew M. Cuomo,25
+Jefferson,Hounsfield 2,Governor,,DEM,Cynthia E. Nixon,24
+Jefferson,Hounsfield 2,Lieutenant Governor,,DEM,Jumaane Williams,12
+Jefferson,Hounsfield 2,Lieutenant Governor,,DEM,Kathy Hochul,35
+Jefferson,"LeRay 1,2,3,6,7consolidated",Attorney General,,DEM,Leecia R. Eve,3
+Jefferson,"LeRay 1,2,3,6,7consolidated",Attorney General,,DEM,Letitia A. James,7
+Jefferson,"LeRay 1,2,3,6,7consolidated",Attorney General,,DEM,Sean Patrick Maloney,14
+Jefferson,"LeRay 1,2,3,6,7consolidated",Attorney General,,DEM,Zephyr Teachout,12
+Jefferson,"LeRay 1,2,3,6,7consolidated",Attorney General,,REF,Suppressed,1
+Jefferson,"LeRay 1,2,3,6,7consolidated",Ballots Cast,,,,39
+Jefferson,"LeRay 1,2,3,6,7consolidated",Governor,,DEM,Andrew M. Cuomo,19
+Jefferson,"LeRay 1,2,3,6,7consolidated",Governor,,DEM,Cynthia E. Nixon,19
+Jefferson,"LeRay 1,2,3,6,7consolidated",Lieutenant Governor,,DEM,Jumaane Williams,14
+Jefferson,"LeRay 1,2,3,6,7consolidated",Lieutenant Governor,,DEM,Kathy Hochul,21
+Jefferson,LeRay 4,Attorney General,,DEM,Leecia R. Eve,1
+Jefferson,LeRay 4,Attorney General,,DEM,Letitia A. James,5
+Jefferson,LeRay 4,Attorney General,,DEM,Sean Patrick Maloney,11
+Jefferson,LeRay 4,Attorney General,,DEM,Zephyr Teachout,16
+Jefferson,LeRay 4,Attorney General,,REF,Suppressed,4
+Jefferson,LeRay 4,Ballots Cast,,,,37
+Jefferson,LeRay 4,Governor,,DEM,Andrew M. Cuomo,22
+Jefferson,LeRay 4,Governor,,DEM,Cynthia E. Nixon,10
+Jefferson,LeRay 4,Lieutenant Governor,,DEM,Jumaane Williams,10
+Jefferson,LeRay 4,Lieutenant Governor,,DEM,Kathy Hochul,19
+Jefferson,LeRay 5,Attorney General,,DEM,Leecia R. Eve,2
+Jefferson,LeRay 5,Attorney General,,DEM,Letitia A. James,3
+Jefferson,LeRay 5,Attorney General,,DEM,Sean Patrick Maloney,3
+Jefferson,LeRay 5,Attorney General,,DEM,Zephyr Teachout,8
+Jefferson,LeRay 5,Attorney General,,REF,Suppressed,2
+Jefferson,LeRay 5,Ballots Cast,,,,19
+Jefferson,LeRay 5,Governor,,DEM,Andrew M. Cuomo,8
+Jefferson,LeRay 5,Governor,,DEM,Cynthia E. Nixon,9
+Jefferson,LeRay 5,Lieutenant Governor,,DEM,Jumaane Williams,7
+Jefferson,LeRay 5,Lieutenant Governor,,DEM,Kathy Hochul,9
+Jefferson,LeRay 8,Attorney General,,DEM,Leecia R. Eve,1
+Jefferson,LeRay 8,Attorney General,,DEM,Letitia A. James,13
+Jefferson,LeRay 8,Attorney General,,DEM,Sean Patrick Maloney,15
+Jefferson,LeRay 8,Attorney General,,DEM,Zephyr Teachout,3
+Jefferson,LeRay 8,Ballots Cast,,,,33
+Jefferson,LeRay 8,Governor,,DEM,Andrew M. Cuomo,20
+Jefferson,LeRay 8,Governor,,DEM,Cynthia E. Nixon,13
+Jefferson,LeRay 8,Lieutenant Governor,,DEM,Jumaane Williams,10
+Jefferson,LeRay 8,Lieutenant Governor,,DEM,Kathy Hochul,21
+Jefferson,Lorraine 1,Attorney General,,DEM,Leecia R. Eve,2
+Jefferson,Lorraine 1,Attorney General,,DEM,Letitia A. James,2
+Jefferson,Lorraine 1,Attorney General,,DEM,Sean Patrick Maloney,9
+Jefferson,Lorraine 1,Attorney General,,DEM,Zephyr Teachout,7
+Jefferson,Lorraine 1,Attorney General,,REF,Suppressed,2
+Jefferson,Lorraine 1,Ballots Cast,,,,24
+Jefferson,Lorraine 1,Governor,,DEM,Andrew M. Cuomo,7
+Jefferson,Lorraine 1,Governor,,DEM,Cynthia E. Nixon,15
+Jefferson,Lorraine 1,Lieutenant Governor,,DEM,Jumaane Williams,9
+Jefferson,Lorraine 1,Lieutenant Governor,,DEM,Kathy Hochul,11
+Jefferson,"Lyme 1,3 consolidated",Attorney General,,DEM,Letitia A. James,9
+Jefferson,"Lyme 1,3 consolidated",Attorney General,,DEM,Sean Patrick Maloney,19
+Jefferson,"Lyme 1,3 consolidated",Attorney General,,DEM,Zephyr Teachout,13
+Jefferson,"Lyme 1,3 consolidated",Attorney General,,REF,Suppressed,1
+Jefferson,"Lyme 1,3 consolidated",Ballots Cast,,,,48
+Jefferson,"Lyme 1,3 consolidated",Governor,,DEM,Andrew M. Cuomo,33
+Jefferson,"Lyme 1,3 consolidated",Governor,,DEM,Cynthia E. Nixon,14
+Jefferson,"Lyme 1,3 consolidated",Lieutenant Governor,,DEM,Jumaane Williams,8
+Jefferson,"Lyme 1,3 consolidated",Lieutenant Governor,,DEM,Kathy Hochul,34
+Jefferson,Lyme 2,Attorney General,,DEM,Leecia R. Eve,1
+Jefferson,Lyme 2,Attorney General,,DEM,Letitia A. James,3
+Jefferson,Lyme 2,Attorney General,,DEM,Sean Patrick Maloney,5
+Jefferson,Lyme 2,Attorney General,,DEM,Zephyr Teachout,16
+Jefferson,Lyme 2,Attorney General,,REF,Suppressed,1
+Jefferson,Lyme 2,Ballots Cast,,,,27
+Jefferson,Lyme 2,Governor,,DEM,Andrew M. Cuomo,11
+Jefferson,Lyme 2,Governor,,DEM,Cynthia E. Nixon,15
+Jefferson,Lyme 2,Lieutenant Governor,,DEM,Jumaane Williams,10
+Jefferson,Lyme 2,Lieutenant Governor,,DEM,Kathy Hochul,16
+Jefferson,Orleans 1,Attorney General,,DEM,Leecia R. Eve,1
+Jefferson,Orleans 1,Attorney General,,DEM,Letitia A. James,6
+Jefferson,Orleans 1,Attorney General,,DEM,Sean Patrick Maloney,9
+Jefferson,Orleans 1,Attorney General,,DEM,Zephyr Teachout,7
+Jefferson,Orleans 1,Attorney General,,REF,Suppressed,2
+Jefferson,Orleans 1,Ballots Cast,,,,31
+Jefferson,Orleans 1,Governor,,DEM,Andrew M. Cuomo,16
+Jefferson,Orleans 1,Governor,,DEM,Cynthia E. Nixon,13
+Jefferson,Orleans 1,Lieutenant Governor,,DEM,Jumaane Williams,8
+Jefferson,Orleans 1,Lieutenant Governor,,DEM,Kathy Hochul,15
+Jefferson,Orleans 2,Attorney General,,DEM,Leecia R. Eve,2
+Jefferson,Orleans 2,Attorney General,,DEM,Letitia A. James,7
+Jefferson,Orleans 2,Attorney General,,DEM,Sean Patrick Maloney,10
+Jefferson,Orleans 2,Attorney General,,DEM,Zephyr Teachout,16
+Jefferson,Orleans 2,Attorney General,,REF,Suppressed,3
+Jefferson,Orleans 2,Ballots Cast,,,,42
+Jefferson,Orleans 2,Governor,,DEM,Andrew M. Cuomo,9
+Jefferson,Orleans 2,Governor,,DEM,Cynthia E. Nixon,30
+Jefferson,Orleans 2,Lieutenant Governor,,DEM,Jumaane Williams,16
+Jefferson,Orleans 2,Lieutenant Governor,,DEM,Kathy Hochul,19
+Jefferson,Pamelia 1,Attorney General,,DEM,Letitia A. James,10
+Jefferson,Pamelia 1,Attorney General,,DEM,Sean Patrick Maloney,12
+Jefferson,Pamelia 1,Attorney General,,DEM,Zephyr Teachout,8
+Jefferson,Pamelia 1,Ballots Cast,,,,31
+Jefferson,Pamelia 1,Governor,,DEM,Andrew M. Cuomo,16
+Jefferson,Pamelia 1,Governor,,DEM,Cynthia E. Nixon,15
+Jefferson,Pamelia 1,Lieutenant Governor,,DEM,Jumaane Williams,7
+Jefferson,Pamelia 1,Lieutenant Governor,,DEM,Kathy Hochul,21
+Jefferson,Pamelia 2,Attorney General,,DEM,Letitia A. James,13
+Jefferson,Pamelia 2,Attorney General,,DEM,Sean Patrick Maloney,8
+Jefferson,Pamelia 2,Attorney General,,DEM,Zephyr Teachout,8
+Jefferson,Pamelia 2,Attorney General,,REF,Suppressed,3
+Jefferson,Pamelia 2,Ballots Cast,,,,34
+Jefferson,Pamelia 2,Governor,,DEM,Andrew M. Cuomo,14
+Jefferson,Pamelia 2,Governor,,DEM,Cynthia E. Nixon,17
+Jefferson,Pamelia 2,Lieutenant Governor,,DEM,Jumaane Williams,11
+Jefferson,Pamelia 2,Lieutenant Governor,,DEM,Kathy Hochul,18
+Jefferson,"Philadelphia 1,2 consolidated",Attorney General,,DEM,Letitia A. James,12
+Jefferson,"Philadelphia 1,2 consolidated",Attorney General,,DEM,Sean Patrick Maloney,12
+Jefferson,"Philadelphia 1,2 consolidated",Attorney General,,DEM,Zephyr Teachout,8
+Jefferson,"Philadelphia 1,2 consolidated",Attorney General,,REF,Suppressed,2
+Jefferson,"Philadelphia 1,2 consolidated",Ballots Cast,,,,36
+Jefferson,"Philadelphia 1,2 consolidated",Governor,,DEM,Andrew M. Cuomo,17
+Jefferson,"Philadelphia 1,2 consolidated",Governor,,DEM,Cynthia E. Nixon,17
+Jefferson,"Philadelphia 1,2 consolidated",Lieutenant Governor,,DEM,Jumaane Williams,15
+Jefferson,"Philadelphia 1,2 consolidated",Lieutenant Governor,,DEM,Kathy Hochul,18
+Jefferson,Rodman 1,Attorney General,,DEM,Leecia R. Eve,1
+Jefferson,Rodman 1,Attorney General,,DEM,Letitia A. James,8
+Jefferson,Rodman 1,Attorney General,,DEM,Sean Patrick Maloney,8
+Jefferson,Rodman 1,Attorney General,,DEM,Zephyr Teachout,11
+Jefferson,Rodman 1,Ballots Cast,,,,33
+Jefferson,Rodman 1,Governor,,DEM,Andrew M. Cuomo,15
+Jefferson,Rodman 1,Governor,,DEM,Cynthia E. Nixon,18
+Jefferson,Rodman 1,Lieutenant Governor,,DEM,Jumaane Williams,13
+Jefferson,Rodman 1,Lieutenant Governor,,DEM,Kathy Hochul,17
+Jefferson,Rutland 1,Attorney General,,DEM,Leecia R. Eve,3
+Jefferson,Rutland 1,Attorney General,,DEM,Letitia A. James,6
+Jefferson,Rutland 1,Attorney General,,DEM,Sean Patrick Maloney,11
+Jefferson,Rutland 1,Attorney General,,DEM,Zephyr Teachout,4
+Jefferson,Rutland 1,Ballots Cast,,,,24
+Jefferson,Rutland 1,Governor,,DEM,Andrew M. Cuomo,11
+Jefferson,Rutland 1,Governor,,DEM,Cynthia E. Nixon,13
+Jefferson,Rutland 1,Lieutenant Governor,,DEM,Jumaane Williams,9
+Jefferson,Rutland 1,Lieutenant Governor,,DEM,Kathy Hochul,14
+Jefferson,"Rutland 2,3 consolidated",Attorney General,,DEM,Letitia A. James,5
+Jefferson,"Rutland 2,3 consolidated",Attorney General,,DEM,Sean Patrick Maloney,14
+Jefferson,"Rutland 2,3 consolidated",Attorney General,,DEM,Zephyr Teachout,7
+Jefferson,"Rutland 2,3 consolidated",Attorney General,,REF,Suppressed,2
+Jefferson,"Rutland 2,3 consolidated",Ballots Cast,,,,30
+Jefferson,"Rutland 2,3 consolidated",Governor,,DEM,Andrew M. Cuomo,16
+Jefferson,"Rutland 2,3 consolidated",Governor,,DEM,Cynthia E. Nixon,12
+Jefferson,"Rutland 2,3 consolidated",Lieutenant Governor,,DEM,Jumaane Williams,8
+Jefferson,"Rutland 2,3 consolidated",Lieutenant Governor,,DEM,Kathy Hochul,18
+Jefferson,Theresa 1,Attorney General,,DEM,Leecia R. Eve,1
+Jefferson,Theresa 1,Attorney General,,DEM,Letitia A. James,10
+Jefferson,Theresa 1,Attorney General,,DEM,Sean Patrick Maloney,15
+Jefferson,Theresa 1,Attorney General,,DEM,Zephyr Teachout,25
+Jefferson,Theresa 1,Attorney General,,REF,Suppressed,3
+Jefferson,Theresa 1,Ballots Cast,,,,56
+Jefferson,Theresa 1,Governor,,DEM,Andrew M. Cuomo,16
+Jefferson,Theresa 1,Governor,,DEM,Cynthia E. Nixon,37
+Jefferson,Theresa 1,Lieutenant Governor,,DEM,Jumaane Williams,20
+Jefferson,Theresa 1,Lieutenant Governor,,DEM,Kathy Hochul,28
+Jefferson,Watertown 1,Attorney General,,DEM,Leecia R. Eve,4
+Jefferson,Watertown 1,Attorney General,,DEM,Letitia A. James,18
+Jefferson,Watertown 1,Attorney General,,DEM,Sean Patrick Maloney,24
+Jefferson,Watertown 1,Attorney General,,DEM,Zephyr Teachout,11
+Jefferson,Watertown 1,Ballots Cast,,,,63
+Jefferson,Watertown 1,Governor,,DEM,Andrew M. Cuomo,44
+Jefferson,Watertown 1,Governor,,DEM,Cynthia E. Nixon,19
+Jefferson,Watertown 1,Lieutenant Governor,,DEM,Jumaane Williams,21
+Jefferson,Watertown 1,Lieutenant Governor,,DEM,Kathy Hochul,35
+Jefferson,Watertown 2,Attorney General,,DEM,Leecia R. Eve,1
+Jefferson,Watertown 2,Attorney General,,DEM,Letitia A. James,9
+Jefferson,Watertown 2,Attorney General,,DEM,Sean Patrick Maloney,14
+Jefferson,Watertown 2,Attorney General,,DEM,Zephyr Teachout,16
+Jefferson,Watertown 2,Attorney General,,REF,Suppressed,3
+Jefferson,Watertown 2,Ballots Cast,,,,46
+Jefferson,Watertown 2,Governor,,DEM,Andrew M. Cuomo,21
+Jefferson,Watertown 2,Governor,,DEM,Cynthia E. Nixon,22
+Jefferson,Watertown 2,Lieutenant Governor,,DEM,Jumaane Williams,15
+Jefferson,Watertown 2,Lieutenant Governor,,DEM,Kathy Hochul,25
+Jefferson,Wilna 1,Attorney General,,DEM,Leecia R. Eve,2
+Jefferson,Wilna 1,Attorney General,,DEM,Letitia A. James,6
+Jefferson,Wilna 1,Attorney General,,DEM,Sean Patrick Maloney,17
+Jefferson,Wilna 1,Attorney General,,DEM,Zephyr Teachout,9
+Jefferson,Wilna 1,Attorney General,,REF,Suppressed,5
+Jefferson,Wilna 1,Ballots Cast,,,,42
+Jefferson,Wilna 1,Governor,,DEM,Andrew M. Cuomo,21
+Jefferson,Wilna 1,Governor,,DEM,Cynthia E. Nixon,16
+Jefferson,Wilna 1,Lieutenant Governor,,DEM,Jumaane Williams,10
+Jefferson,Wilna 1,Lieutenant Governor,,DEM,Kathy Hochul,22
+Jefferson,"Wilna 2,3,4 consolidated",Attorney General,,DEM,Leecia R. Eve,4
+Jefferson,"Wilna 2,3,4 consolidated",Attorney General,,DEM,Letitia A. James,2
+Jefferson,"Wilna 2,3,4 consolidated",Attorney General,,DEM,Sean Patrick Maloney,7
+Jefferson,"Wilna 2,3,4 consolidated",Attorney General,,DEM,Zephyr Teachout,8
+Jefferson,"Wilna 2,3,4 consolidated",Attorney General,,REF,Suppressed,1
+Jefferson,"Wilna 2,3,4 consolidated",Ballots Cast,,,,23
+Jefferson,"Wilna 2,3,4 consolidated",Governor,,DEM,Andrew M. Cuomo,15
+Jefferson,"Wilna 2,3,4 consolidated",Governor,,DEM,Cynthia E. Nixon,7
+Jefferson,"Wilna 2,3,4 consolidated",Lieutenant Governor,,DEM,Jumaane Williams,7
+Jefferson,"Wilna 2,3,4 consolidated",Lieutenant Governor,,DEM,Kathy Hochul,12
+Jefferson,Wilna 5,Attorney General,,DEM,Leecia R. Eve,3
+Jefferson,Wilna 5,Attorney General,,DEM,Letitia A. James,4
+Jefferson,Wilna 5,Attorney General,,DEM,Sean Patrick Maloney,15
+Jefferson,Wilna 5,Attorney General,,DEM,Zephyr Teachout,9
+Jefferson,Wilna 5,Attorney General,,REF,Suppressed,1
+Jefferson,Wilna 5,Ballots Cast,,,,34
+Jefferson,Wilna 5,Governor,,DEM,Andrew M. Cuomo,16
+Jefferson,Wilna 5,Governor,,DEM,Cynthia E. Nixon,17
+Jefferson,Wilna 5,Lieutenant Governor,,DEM,Jumaane Williams,10
+Jefferson,Wilna 5,Lieutenant Governor,,DEM,Kathy Hochul,19
+Jefferson,Worth 1,Attorney General,,DEM,Leecia R. Eve,1
+Jefferson,Worth 1,Attorney General,,DEM,Letitia A. James,3
+Jefferson,Worth 1,Attorney General,,DEM,Sean Patrick Maloney,5
+Jefferson,Worth 1,Attorney General,,DEM,Zephyr Teachout,3
+Jefferson,Worth 1,Ballots Cast,,,,14
+Jefferson,Worth 1,Governor,,DEM,Andrew M. Cuomo,7
+Jefferson,Worth 1,Governor,,DEM,Cynthia E. Nixon,7
+Jefferson,Worth 1,Lieutenant Governor,,DEM,Jumaane Williams,2
+Jefferson,Worth 1,Lieutenant Governor,,DEM,Kathy Hochul,9

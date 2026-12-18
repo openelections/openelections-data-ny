@@ -13,7 +13,7 @@ from __future__ import annotations
 import argparse
 import sys
 
-from . import counties_2024, counties_2026
+from . import counties_2018, counties_2024, counties_2026
 from .engines import run
 from .output import ordered_rows, report, rows_to_csv_text, write_csv
 from .verify import verify
@@ -25,6 +25,8 @@ def _registry(year: str, election: str):
         return counties_2024
     if year == "2026" and election == "primary":
         return counties_2026
+    if year == "2018" and election == "primary":
+        return counties_2018
     # fall back to whatever has configs for the requested year/election
     if year == "2026":
         return counties_2026

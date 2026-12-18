@@ -122,7 +122,7 @@ DEFAULT_SPECIAL_ROWS = {
 _PARTY_SUFFIX_RE = re.compile(
     r"\s*\(\s*(Dem|Democratic|DEM|Rep|Republican|REP|Con|Conservative|CON"
     r"|WOR|Working Families|LAR|Libertarian|IND|Independent"
-    r"|POP|PFP|RSF|ECO|SAM|Green|Ren|Renew|Unity)\b[^)]*\)\s*$",
+    r"|POP|PFP|RSF|ECO|SAM|Green|GRE|REF|Reform|WEP|Ren|Renew|Unity)\b[^)]*\)\s*$",
     re.IGNORECASE,
 )
 
@@ -130,7 +130,7 @@ _PARTY_SUFFIX_RE = re.compile(
 _PARTY_DASH_RE = re.compile(
     r"\s+[-–]\s+(Dem|Democratic|DEM|Rep|Republican|REP|Con|Conservative|CON"
     r"|WOR|Working Families|LAR|Libertarian|IND|Independent"
-    r"|POP|PFP|RSF|ECO|SAM|Green|Ren|Renew|Unity)\s*$",
+    r"|POP|PFP|RSF|ECO|SAM|Green|GRE|REF|Reform|WEP|Ren|Renew|Unity)\s*$",
     re.IGNORECASE,
 )
 
@@ -485,10 +485,15 @@ def _read_canvass(cfg):
     import openpyxl
     src_dir = cfg.resolve_source().parent
     pattern = cfg.engine_opts.get("canvass_glob") or "*Canvass Book*.xlsx"
+    # optional sheet allowlist (2018 Erie "ballot" workbooks carry a long tail
+    # of county/local contests alongside the state-legislative ones)
+    contest_sheets = cfg.engine_opts.get("contest_sheets") or None
     out: list[list] = []
     for fpath in sorted(glob.glob(str(src_dir / pattern))):
         wb = openpyxl.load_workbook(fpath, data_only=True, read_only=True)
         for sname in wb.sheetnames:
+            if contest_sheets and sname.strip() not in contest_sheets:
+                continue
             ws = wb[sname]
             rows = [list(r) for r in ws.iter_rows(values_only=True)]
             if not rows or not rows[0] or rows[0][0] is None:
@@ -513,6 +518,12 @@ def _read_canvass(cfg):
                 elif low == "scattering":
                     colspec.append((ci, "wi", "Write-in"))
                 elif low in ("blanks", "voids", "scatterings"):
+                    continue
+                elif "blank" in low and "scatter" in low:
+                    # 2018 NTS style: one combined 'Blank, Void, & Scattering'
+                    # column.  Blanks (undervotes) dominate it, so it cannot be
+                    # emitted as Write-in; the column is dropped and the gap
+                    # shows up in the advisory per-precinct arithmetic notes.
                     continue
                 else:
                     # candidate header: 'Thomas P. DiNapoli           Democratic'
@@ -551,6 +562,83 @@ def _read_canvass(cfg):
                     raw = r[ci] if ci < len(r) else None
                     out.append([c0, office_name, None, label, None,
                                 contest_party, raw])
+    return out
+
+
+def _read_jefferson(cfg):
+    """Read the NTS canvass-book-style XLSX (Jefferson 2018 primary).
+
+    One sheet per contest: each sheet pastes the canvass report as a
+    multi-block workbook, but only the ED-level table is machine-readable.
+    Its header row is the one whose col 0 is ``'ED'``; col-groups 7+ hold
+    ABS/AFF/Machine/Total for each candidate (row 0 carries the names), then
+    'Write-ins', 'Blanks', 'Voids', 'Blanks and Voids Total',
+    'Total non votes', 'Total Votes Cast'.  The candidate *Total* column is
+    the vote; 'Total Votes Cast' is the contest ballots (= candidates +
+    write-ins; blanks/voids sit outside it).  The ED label's numeric ``ED/ED``
+    forms were Excel date-corrupted (``'12/1'`` became 2015-12-01), so date
+    cells are restored to ``M/D``; slash strings are kept as-is.  Parsing
+    stops at the 'COUNTY TOTALS' row (whose per-candidate and write-in totals
+    become the config's anchors).  Contest totals in EDs whose choice cells
+    are all blank become Suppressed marker rows in the engine.
+
+    ``engine_opts['jefferson_sheets']`` lists the sheet names to parse, in
+    order; the office cell is the sheet title itself (party suffix like
+    ``' - Dem'`` / ``' - Ref'`` feeds the row party; the config's ``office_map``
+    canonicalizes the office).
+    """
+    import openpyxl
+    sheets = list(cfg.engine_opts["jefferson_sheets"])
+    wb = openpyxl.load_workbook(cfg.resolve_source(), data_only=True)
+    by_stripped = {sn.strip(): sn for sn in wb.sheetnames}
+    out: list[list] = []
+    for want in sheets:
+        real = by_stripped.get(want.strip())
+        if real is None:
+            continue
+        out.extend(_read_jefferson_sheet(wb[real], want.strip()))
+    return out
+
+
+def _read_jefferson_sheet(ws, title):
+    """Parse one Jefferson canvass sheet into synthesized long-format rows."""
+    import datetime
+    rows = [list(r) for r in ws.iter_rows(values_only=True)]
+    ed_header = next(i for i, r in enumerate(rows)
+                     if r and r[0] is not None and str(r[0]).strip() == "ED")
+    h0 = rows[0]
+    total_col = next(i for i, v in enumerate(h0)
+                     if v and "Total Votes Cast" in str(v))
+    cands = [i for i, v in enumerate(h0)
+             if v and i >= 7 and not any(
+                 t in str(v) for t in ("Write-in", "Blanks", "Voids",
+                                       "Total", "Turnout", "Registration"))]
+    wi = [i for i, v in enumerate(h0) if v and str(v).strip() == "Write-ins"]
+    out: list[list] = []
+    for r in rows[ed_header + 2:]:
+        if not r or r[0] is None or r[total_col] is None:
+            continue
+        c0 = r[0]
+        if isinstance(c0, str):
+            c0 = c0.strip()
+            if c0 == "COUNTY TOTALS":
+                break
+        elif isinstance(c0, datetime.datetime):
+            c0 = "%d/%d" % (c0.month, c0.day)  # Excel date-corrupted 'M/D ED'
+        else:
+            c0 = str(c0).strip()
+        out.append([c0, title, None, "Total Votes Cast", None, None,
+                    to_int(r[total_col]) if r[total_col] is not None else None])
+        for ci in cands:
+            v = r[ci + 3]
+            if v is None:
+                continue  # choice breakdown absent (Suppressed in the engine)
+            out.append([c0, title, None, _s(h0[ci]).strip(), None, None,
+                        to_int(v)])
+        if wi:
+            v = r[wi[0] + 3]
+            out.append([c0, title, None, "Write-in", None, None,
+                        to_int(v) if v is not None else None])
     return out
 
 
@@ -670,18 +758,35 @@ def _read_html_wide(cfg):
     """Read a one-table-per-contest HTML results page (Montgomery style).
 
     Each contest is ``<h2>title</h2><table>`` with a ``<thead>`` of candidate
-    columns (``<th>Name<br>Party</th>``, plus a trailing ``Write-Ins``) and a
-    ``<tbody>`` of precinct rows (precinct name in col 0, one vote cell per
-    candidate).  No over/under/ballots columns are reported, so per-contest
-    Ballots Cast is reconstructed as sum(candidates) + write-ins (votes cast,
-    which undercounts true ballots by undervotes the source omits).  The
-    ``<tfoot>`` TOTAL row is skipped.
+    columns (``<th>Name<br>Party</th>`` on 2026 files, ``<th>Name - Party``
+    on 2018 files, plus a trailing ``Write-Ins`` / ``Write-in`` column) and a
+    ``<tbody>`` of precinct rows (precinct name in the first cell -- a plain
+    ``<td>`` on 2026, ``<th scope="row">`` inside ``<tbody>`` on 2018 -- and
+    one vote cell per candidate).  No over/under/ballots columns are reported,
+    so per-contest Ballots Cast is reconstructed as sum(candidates) +
+    write-ins (votes cast, which undercounts true ballots by undervotes the
+    source omits).  ``<tfoot>`` TOTAL rows are skipped.
+
+    engine_opts:
+
+      drop_contests   iterable of raw ``<h2>`` titles (whitespace-normalized)
+                      to skip entirely -- county-total-only tables and
+                      non-precinct write-in lists carry no ED-level data, and
+                      a county-total-only contest is dropped rather than
+                      mis-emitted as a precinct.
     """
     import re
     text = open(cfg.resolve_source(), encoding="utf-8",
                 errors="replace").read()
+    drop = {re.sub(r"\s+", " ", t).strip()
+            for t in (cfg.engine_opts.get("drop_contests") or [])}
+    _PREC_LABELS = {"ed", "precinct", "election district"}
     out: list[list] = []
-    for m in re.finditer(r"<h2>(.*?)</h2>\s*<table>(.*?)</table>", text, re.S):
+    for m in re.finditer(r"<h2[^>]*>(.*?)</h2>\s*(?:<p>)?\s*<table[^>]*>"
+                         r"(.*?)</table>", text, re.S):
+        raw_title = re.sub(r"\s+", " ", m.group(1)).strip()
+        if raw_title in drop:
+            continue
         office_name = _clean_contest_title(m.group(1))
         if not office_name:
             continue
@@ -690,32 +795,50 @@ def _read_html_wide(cfg):
         tbody = re.search(r"<tbody>(.*?)</tbody>", table, re.S)
         if not thead or not tbody:
             continue
-        ths = re.findall(r"<th[^>]*>(.*?)</th>", thead.group(1), re.S)
+        ths = [x for x in re.findall(r"<(?:th|td)[^>]*>(.*?)</(?:th|td)>",
+                                     thead.group(1), re.S)]
         colspec: list[tuple[str, str]] = []  # (label, party_code); "__wi__" = write-in
         contest_party = ""
-        for th in ths[1:]:  # first th is the precinct label ("ED")
-            parts = re.split(r"<br\s*/?>", th, flags=re.I)
-            parts = [_clean_html_text(x) for x in parts]
-            label = parts[0]
+        for th in ths:
+            label = _clean_html_text(th)
             if not label:
                 continue
-            code = party_code(parts[1]) if len(parts) > 1 else ""
-            if label.lower() in ("write-ins", "write-in", "writeins", "write in"):
-                colspec.append(("__wi__", ""))
-            else:
-                if code and not contest_party:
-                    contest_party = code
-                colspec.append((label, code))
-        for tr in re.findall(r"<tr>(.*?)</tr>", tbody.group(1), re.S):
-            tds = re.findall(r"<td[^>]*>(.*?)</td>", tr, re.S)
-            if len(tds) < 2:
+            low = label.lower()
+            # drop the precinct-label column and "(Vote for N)" markers, so
+            # both the 2026 ("ED") and the 2018 ("(Vote for 1)" before the
+            # candidate <th>s) header shapes yield candidates only
+            if low in _PREC_LABELS or low.startswith("(vote for"):
                 continue
-            prec = _clean_html_text(tds[0])
+            if low in ("write-ins", "write-in", "writeins", "write in"):
+                colspec.append(("__wi__", ""))
+                continue
+            # name + party: a "<br>Party" line on 2026 headers, else a trailing
+            # "Name - Party" dash on 2018 headers
+            code = ""
+            name = label
+            br_parts = re.split(r"<br\s*/?>", th, flags=re.I)
+            if len(br_parts) > 1 and party_code(_clean_html_text(br_parts[1])):
+                code = party_code(_clean_html_text(br_parts[1]))
+                name = _clean_html_text(br_parts[0])
+            else:
+                dm = re.match(r"^(.*?)\s*[-–]\s*([A-Za-z']+)\s*$", label)
+                if dm and party_code(dm.group(2)):
+                    name = _clean_html_text(dm.group(1))
+                    code = party_code(dm.group(2))
+            if code and not contest_party:
+                contest_party = code
+            colspec.append((name, code))
+        for tr in re.findall(r"<tr>(.*?)</tr>", tbody.group(1), re.S):
+            # first cell may be a <td> (2026) or <th scope="row"> (2018)
+            cells = re.findall(r"<(?:td|th)[^>]*>(.*?)</(?:td|th)>", tr, re.S)
+            if len(cells) < 2:
+                continue
+            prec = _clean_html_text(cells[0])
             if not prec:
                 continue
             ballots = 0
             for i, (label, code) in enumerate(colspec):
-                raw = _clean_html_text(tds[i + 1]) if i + 1 < len(tds) else ""
+                raw = _clean_html_text(cells[i + 1]) if i + 1 < len(cells) else ""
                 val = to_int(raw) if raw != "" else None
                 if val is None:
                     val = 0
@@ -3073,6 +3196,9 @@ def parse(cfg: CountyConfig) -> ParseResult:
         header = None
     elif reader == "canvass":
         body = _read_canvass(cfg)
+        header = None
+    elif reader == "jefferson":
+        body = _read_jefferson(cfg)
         header = None
     elif reader == "zip_wide":
         body = _read_zip_wide(cfg)
