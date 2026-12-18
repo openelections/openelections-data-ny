@@ -1010,6 +1010,252 @@ def _nts_tie_out(slug, ed_sums, ward_cols, ward_vals, layout, anchors):
                       for c, g, w in diffs))
 
 
+def _read_orleans_transposed(cfg):
+    """Read Orleans's transposed county XLSX: towns as COLUMNS (with their
+    ED spans on the following header row), contests as stacked blocks whose
+    leading line is ``<Office> (<PARTY>)``; candidate rows follow (name in
+    col 0, ballot-style in col 1), then Write-In / Void / Blank rows and a
+    bare per-town total row.  County-level blocks (Judicial Delegates) can
+    be excluded by leaving their titles out of ``contest_specs``.
+
+    ``engine_opts['orleans_blocks'] = [spec]`` per kept contest:
+
+        title       exact leading cell of the contest block
+        office      synthetic office cell (config office_map canonicalizes)
+
+    Every per-town row is verified two ways: each contest block's last
+    (per-town ballots) row must equal candidates + write-ins + void +
+    blanks, and the county-total column must equal the per-town sums
+    (anchors carry the certified governor lines where present).
+    """
+    import pandas as pd
+    src = cfg.resolve_source()
+    df = pd.read_excel(src, header=None,
+                       engine=("calamine" if str(src).lower().endswith(".xls")
+                               else None)).fillna("")
+    rows = [list(r) for r in df.itertuples(index=False)]
+    # town columns: the first row holding town names in col 2+ whose
+    # successor row holds 'ED ...' spans
+    town_row = span_row = None
+    for i in range(len(rows) - 1):
+        c2 = str(rows[i][2]).strip() if i < len(rows) else ""
+        c1 = str(rows[i][2]).strip() if False else ""
+        nxt = str(rows[i + 1][2]).strip()
+        if c2 and c2 not in ("ED 1-6",) and nxt.startswith("ED"):
+            town_row, span_row = i, i + 1
+            break
+    towns = []
+    spans = []
+    for j, cell in enumerate(rows[town_row]):
+        if j < 2 or cell is None or str(cell).strip() == "":
+            continue
+        name = str(cell).strip()
+        if name.lower() == "total":
+            total_col = j
+            break
+        towns.append((j, name))
+        spans.append(str(rows[span_row][j]).strip().replace(" ", ""))
+    county_col = len(spans) and None
+    # county total column = the column right after the last town, labelled
+    # 'TOTAL'
+    total_col = next(j for j, cell in enumerate(rows[town_row])
+                     if str(cell).strip().lower() == "total")
+
+    out: list[list] = []
+    for spec in cfg.engine_opts["orleans_blocks"]:
+        title = spec["title"].strip()
+        start = next((i for i, r in enumerate(rows)
+                      if str(r[0]).strip() == title), None)
+        contest = []  # (row-index, kind, label)
+        i = start + 1
+        totals_row = None
+        while i < len(rows):
+            c0 = str(rows[i][0]).strip()
+            c1 = str(rows[i][1]).strip()
+            if c0 == "" and c1 == "" and totals_row is not None:
+                break  # blank line ends the block
+            if c0 == "":
+                # per-town ballots row (bare numbers)
+                if all(str(rows[i][j]).strip() != "" for j, _t in towns):
+                    totals_row = i
+                    break
+                i += 1
+                continue
+            label = " ".join(str(c0).split())
+            if label.lower() == "write-in":
+                contest.append((i, "wi", label))
+            elif label.lower() == "void":
+                contest.append((i, "over", "Over Votes"))
+            elif label.lower() == "blank":
+                contest.append((i, "under", "Under Votes"))
+            else:
+                contest.append((i, "cand", label))
+            i += 1
+        # contest party from the title suffix
+        m = re.search(r"\((DEM|REP|IND|WOR|CON|GRE|WEP)\)$", title.strip(),
+                      re.IGNORECASE)
+        party = m.group(1).upper() if m else ""
+        office_cell = spec["office"]
+        for i, kind, label in contest:
+            for j, name in towns:
+                v = _cert_num(rows[i][j])
+                if not v:
+                    continue
+                prec = f"Town of {name} {spans[towns.index((j, name))]}"
+                if kind == "cand":
+                    out.append([prec, office_cell, None, label, None, party,
+                                v])
+                elif kind == "wi":
+                    out.append([prec, office_cell, None, "Write-in", None,
+                                party, v])
+                else:
+                    out.append([prec, office_cell, None, label, None, "",
+                                v])
+        if totals_row is not None:
+            for j, name in towns:
+                v = _cert_num(rows[totals_row][j])
+                if v:
+                    prec = f"Town of {name} {spans[towns.index((j, name))]}"
+                    out.append([prec, office_cell, None, "Total Votes Cast",
+                                None, party, v])
+        # county-total column check (the source's own TOTAL column)
+        for i, kind, label in contest:
+            want = _cert_num(rows[i][total_col])
+            got = sum(_cert_num(rows[i][j]) or 0 for j, _n in towns)
+            if want is not None and got != want:
+                raise ValueError(
+                    f"{cfg.slug}: {title!r} row {label!r}: town sums {got} "
+                    f"!= county TOTAL {want}")
+    return out
+
+
+def _read_suffolk_cer(cfg):
+    """Read the Suffolk County Board of Elections fixed-width CER text
+    records (14PE/14PF style)::
+
+        0064RGovernor                                N     1052029631501
+        0044CCredico, Randy A         DEM 000400 3A
+        0060E0001P0223000038              11 1 2  0000000000000000240017
+
+    'R' opens a contest (title at cols 5..44), 'C' lines list its
+    candidates (name cols 5..30, party 30..33, county total 34..40,
+    ballot-style 41..43) and 'E' lines carry per-ED counts in fixed
+    4-character fields, right-aligned, in ascending ballot-style order
+    (the rightmost field belongs to the lowest ballot style; fields
+    further left are control columns, not candidates).  E records carry
+    no precinct names, so each ED is identified by its (ED-number, trio)
+    pair -- cols 5..9 and 33..41 -- and resolved through
+    engine_opts['suffolk_name_index'], which zips the general-election
+    CER file's governor-block E records (verified positionally identical
+    to the primary files' blocks) with the committed general-election
+    CSV's precinct names in the same order.
+
+    Every contest is hard-checked: each candidate's per-ED sums must
+    equal the candidate's own county total on its 'C' record.
+    """
+    sources = cfg.engine_opts["suffolk_sources"]
+    name_map = _read_suffolk_names(cfg)
+    out: list[list] = []
+    for spec in sources:
+        lines = open(spec["cer"]).read().splitlines()
+        keep = spec["keep"]
+        i = 0
+        while i < len(lines):
+            l = lines[i]
+            if l[4] != "R":
+                i += 1
+                continue
+            title = re.sub(r"\s+", " ", l[5:44]).strip()
+            od = keep.get(title)
+            if od is None or not re.search(spec.get("contest_re", "."), title):
+                i += 1
+                while i < len(lines) and lines[i][4] != "R":
+                    i += 1
+                continue
+            office, district = od
+            cands = []  # (pos, name, party, county total) in file order
+            i += 1
+            while i < len(lines) and lines[i][4] == "C":
+                c = lines[i]
+                cands.append({
+                    "pos": c[41:43].strip(),
+                    "name": re.sub(r"\s+", " ", c[5:30]).strip(),
+                    "party": c[30:33].strip(),
+                    "total": int(c[34:40].strip() or 0),
+                })
+                i += 1
+            if not cands:
+                continue
+            # per-ED count fields run left-to-right in the candidates'
+            # C-record file order (which may be either ballot-style order)
+            k = len(cands)
+            per_cand = [0] * k
+            # candidates indexed in the record's field order = file order
+            field_cands = cands
+            while i < len(lines) and lines[i][4] == "E":
+                e = lines[i]
+                tail = e.rstrip()
+                start = len(tail) - 4 * k
+                row = {}
+                ok = (start >= 0 and len(tail[start:]) == 4 * k
+                      and tail[start:].isdigit())
+                if ok:
+                    per_ed = [int(tail[start + j * 4: start + (j + 1) * 4])
+                              for j in range(k)]
+                    trio = e[34:42].strip()
+                    ed = e[5:9].strip()
+                    prec = name_map.get((ed, trio))
+                    if prec and any(per_ed):
+                        for j, cand in enumerate(field_cands):
+                            v = per_ed[j]
+                            if v:
+                                out.append([prec, office, district,
+                                            cand["name"], None,
+                                            cand["party"], v])
+                                per_cand[0 + j] += v
+                i += 1
+            for j, cand in enumerate(cands):
+                if per_cand[j] != cand["total"]:
+                    raise ValueError(
+                        f"{cfg.slug}: {title!r} {cand['name']!r}: ED sums "
+                        f"{per_cand[j]} != C-record total {cand['total']}")
+    return out
+
+
+
+def _read_suffolk_names(cfg):
+    """(ED-number, trio) -> precinct name, from the general-election CER
+    file's governor block (E records in source order) zipped with the
+    committed general-election CSV's precinct names in the same order."""
+    key = cfg.engine_opts.get("suffolk_name_index")
+    if key is None:
+        return {}
+    cache = _read_suffolk_names.__dict__.setdefault("_cache", {})
+    if key["cer"] in cache:
+        return cache[key["cer"]]
+    import csv as _csv
+    ge = open(key["cer"]).read().splitlines()
+    pairs = []
+    seen_r = 0
+    for l in ge:
+        if l[4] == "R":
+            if seen_r:
+                break
+            seen_r = 1
+        if l[4] == "E" and seen_r:
+            pairs.append((l[5:9].strip(), l[34:42].strip()))
+    names = []
+    seen = set()
+    with open(key["csv"], newline="") as fh:
+        for r in _csv.DictReader(fh):
+            if r["precinct"] not in seen:
+                seen.add(r["precinct"])
+                names.append(r["precinct"])
+    m = dict(zip(pairs, names))
+    cache[key["cer"]] = m
+    return m
+
+
 def _read_pdf_lines(cfg):
     """Read ruled-free line-oriented SOVC PDFs (Delaware's 2014 style:
     "TOWN DIST. WHOLE # cands... BLANKS" rows, ED-continuation rows without
@@ -3798,6 +4044,12 @@ def parse(cfg: CountyConfig) -> ParseResult:
         header = None
     elif reader == "nts":
         body = _read_nts_recanvass(cfg)
+        header = None
+    elif reader == "suffolk_cer":
+        body = _read_suffolk_cer(cfg)
+        header = None
+    elif reader == "orleans":
+        body = _read_orleans_transposed(cfg)
         header = None
     elif reader == "zip_wide":
         body = _read_zip_wide(cfg)

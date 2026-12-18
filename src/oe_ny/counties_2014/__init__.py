@@ -30,12 +30,15 @@ _MODULES = [
     "tioga",  # PE14 Re-Canvas, wcolon (nts reader)
     "st_lawrence",  # Recanvass Report; named write-in cols (nts reader)
     "warren",  # Recanvass Report, bare ED rows (nts reader)
+    "suffolk",  # CER fixed-width txt (suffolk_cer reader)
+    "orleans",  # transposed town-columns XLS (orleans reader)
     "chemung",  # Recanvass Report, bare ED rows (nts reader)
     "jefferson",  # Re-Canvas, bare ED rows (nts reader)
     # federal primary (20140624)
     "cortland_fed",  # certified blocks XLS (cert_blocks reader)
     "hamilton_fed",  # certified blocks XLSX (cert_blocks reader)
     "warren_fed",  # CD-21 Re-Canvas, named write-in cols (nts reader)
+    "suffolk_fed",  # PF CER fixed-width txt (suffolk_cer reader)
 ]
 
 
