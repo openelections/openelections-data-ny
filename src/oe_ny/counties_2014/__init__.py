@@ -23,9 +23,16 @@ _MODULES = [
     "steuben",  # per-ED SOVC PDF (pdf_sovc reader)
     "tompkins",  # per-ED SOVC PDFs, one per contest (pdf_sovc reader)
     "delaware",  # ruled-free per-ED PDFs (pdf_lines reader)
+    # NTS recanvass/re-canvas PDF reports
+    "tioga_fed",  # one-page CD-22 recanvass (nts reader)
+    "broome_fed",  # CD-22 Re-Canvas, 5 pages (nts reader)
+    "saratoga_fed",  # PF14 CD-21 Condensed Recanvass (nts reader)
+    "tioga",  # PE14 Re-Canvas, wcolon (nts reader)
+    "st_lawrence",  # Recanvass Report; named write-in cols (nts reader)
     # federal primary (20140624)
     "cortland_fed",  # certified blocks XLS (cert_blocks reader)
     "hamilton_fed",  # certified blocks XLSX (cert_blocks reader)
+    "warren_fed",  # CD-21 Re-Canvas, named write-in cols (nts reader)
 ]
 
 

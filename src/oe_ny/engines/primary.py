@@ -782,6 +782,229 @@ def _read_pdf_sovc(cfg):
     return out
 
 
+def _read_nts_recanvass(cfg):
+    """Read NTS "Re-Canvas - Districts/Candidates" / "Recanvass Report" /
+    "Condensed Recanvass" PDFs (2014 Broome/Saratoga/Tioga/Warren/Chemung/
+    St. Lawrence/Jefferson): one contest per report; per-town sections
+    ('<Town> - Page N' or '<Town> - Section 1', repeated when a town
+    straddles a page break) hold ED rows and the closing ``WARD TOTALS``
+    line.  The ward line prints EVERY control column -- zero-valued ones
+    included -- while ED rows drop zero-valued columns (even interior
+    ones), so all numeric assignment is positional: the page's ward-column
+    x1 anchors are exact and constant, and each ED number is assigned to
+    the nearest anchor within +/-12pt (absent means 0).  The whole-number
+    column already includes voids/blanks/scatterings (ballots cast).
+
+    Two ED-row styles (``spec['ed_style']``): 'wcolon' (default) rows like
+    ``W:000 D:001 <numbers>``; 'bare' rows like ``<ED#> <numbers>`` under
+    'Ward: NNN' lines (Warren/Chemung/...), emitted as
+    ``<Town> Ward: <NNN> <ED#>``.
+
+    ``engine_opts['nts_reports']``: one spec per contest::
+
+        pages          page list (None = every page of the source); a page
+                       is parsed only when its text matches ``contest_re``
+                       (multi-contest reports share one PDF)
+        office, party  synthetic office cell and row party
+        layout         [(label, kind), ...] over the control columns,
+                       left-to-right from the second column on: kinds
+                       'cand' (candidate row), 'wi' (unnamed scatterings ->
+                       a Write-in row), 'win' (named write-in -> a candidate
+                       row with that name), 'over' (Void -> Over Votes),
+                       'under' (Blank -> Under Votes), 'skip'.  Trailing
+                       ward columns beyond the layout are ignored.
+
+    County TOTALS lines are captured on spec['_county_totals'] (raw
+    left-to-right values) for the config's anchors; they are never emitted
+    as precincts.  A town whose ED column sums do not equal the WARD
+    TOTALS line closing it is a hard parse error.
+    """
+    import pdfplumber
+
+    sources = _sovc_sources(cfg)
+    out: list[list] = []
+    for spec in cfg.engine_opts["nts_reports"]:
+        ward_style = spec.get("ed_style", "wcolon")
+        layout = spec["layout"]
+        county_totals = spec.setdefault("_county_totals", [])
+        with pdfplumber.open(sources[spec.get("source", 0)]) as doc:
+            town = ""
+            ward_label = ""
+            ed_sums: dict[int, int] = {}
+            for pi in range(len(doc.pages)):
+                pg = doc.pages[pi]
+                if spec.get("contest_re") and not re.search(
+                        spec["contest_re"], pg.extract_text() or ""):
+                    continue
+                lines: dict[int, list] = {}
+                for w in pg.extract_words():
+                    key = round(w["top"] / 3) * 3
+                    lines.setdefault(key, []).append(w)
+                ordered = [sorted(ls, key=lambda w: w["x0"])
+                           for _, ls in sorted(lines.items())]
+                # pass 1: WARD lines give this page's exact column x1s
+                ward_rows = []
+                for ws in ordered:
+                    if ws[0]["text"].startswith("WARD"):
+                        cols, vals = [], []
+                        for w in ws[2:]:
+                            v = _cert_num(w["text"])
+                            if v is None:
+                                break
+                            cols.append(round(w["x1"]))
+                            vals.append(v)
+                        if cols:
+                            ward_rows.append((cols, vals))
+                if not ward_rows:
+                    continue
+                raw = sorted({c for cols, _v in ward_rows for c in cols})
+                anchors: list[int] = []
+                for c in raw:
+                    if not anchors or c - anchors[-1] > 8:
+                        anchors.append(c)
+
+                # -- row emitters (shared by both styles) ------------------
+                def emit_row(prec, row):
+                    # every anchor column is summed (the tie-out compares
+                    # all of them); 'skip'/zero-valued layout columns emit
+                    # no rows
+                    for col in anchors:
+                        ed_sums[col] = (
+                            ed_sums.get(col, 0) + row.get(col, 0))
+                    out.append([prec, spec["office"], None, "Ballots Cast",
+                                None, spec["party"], row[anchors[0]]])
+                    for (label, kind), col in zip(layout, anchors[1:]):
+                        v = row[col]
+                        if not v or kind == "skip":
+                            continue
+                        if kind == "wi":
+                            cand = "Write-in"
+                        elif kind in ("cand", "win"):
+                            cand = label
+                        elif kind == "over":
+                            cand = "Over Votes"
+                        elif kind == "under":
+                            cand = "Under Votes"
+                        else:
+                            continue
+                        party = (spec["party"]
+                                 if kind in ("cand", "win", "wi") else "")
+                        out.append([prec, spec["office"], None, cand, None,
+                                    party, v])
+
+                # pass 2
+                for ws in ordered:
+                    text = " ".join(w["text"] for w in ws)
+                    head = ws[0]["text"]
+                    if "- Page" in text or "- Section" in text:
+                        new_town = text.split(" - ")[0].strip()
+                        if new_town != town:
+                            town = new_town
+                            ward_label = ""
+                            ed_sums = {}
+                        continue
+                    if head.startswith("Ward:") and len(ws) > 1 and \
+                            _cert_num(ws[1]["text"]) is not None:
+                        ward_label = ws[1]["text"]
+                        continue
+                    if head.startswith("W:") and len(ws) > 2:
+                        # wcolon ED row: [W:000, D:001, numbers...]
+                        row = {c: 0 for c in anchors}
+                        ok = True
+                        for w in ws[2:]:
+                            v = _cert_num(w["text"])
+                            if v is None:
+                                ok = False
+                                break
+                            col = min(anchors, key=lambda c: abs(c - w["x1"]))
+                            if abs(col - w["x1"]) > 12:
+                                ok = False
+                                break
+                            row[col] = v
+                        if not ok or not any(row.values()):
+                            continue
+                        emit_row(f"{town} {head}/{ws[1]['text']}", row)
+                        continue
+                    if (ward_style == "bare"
+                            and all(_cert_num(w["text"]) is not None
+                                    for w in ws)
+                            and 1 < len(ws) <= len(anchors) + 1):
+                        # bare ED row: [ED#, whole, cands..., ctrl...]
+                        if not town:
+                            continue
+                        nums = [(w["x1"], _cert_num(w["text"]))
+                                for w in ws[1:]]
+                        row, ok = _nts_assign(nums, anchors)
+                        if not ok or not any(row.values()):
+                            continue
+                        prec = f"{town} Ward: {ward_label} {head}" \
+                            if ward_label else f"{town} {head}"
+                        emit_row(prec, row)
+                        continue
+                    if head.startswith("WARD"):
+                        cols, vals = [], []
+                        for w in ws[2:]:
+                            v = _cert_num(w["text"])
+                            if v is None:
+                                break
+                            cols.append(round(w["x1"]))
+                            vals.append(v)
+                        _nts_tie_out(cfg.slug, ed_sums,
+                                     cols, vals, layout, anchors)
+                        ed_sums = {}
+                        continue
+                    if head.startswith("COUNTY"):
+                        vals = []
+                        for w in ws[2:]:
+                            v = _cert_num(w["text"])
+                            if v is None:
+                                break
+                            vals.append(v)
+                        if vals:
+                            county_totals.append(vals)
+    return out
+
+
+def _nts_assign(nums, anchors, tol=12):
+    """NTS ED-row numeric assignment.  ``nums`` are (x1, int) in x order;
+    ``anchors`` the ward row's column x1s (sorted).  WARD TOTALS lines print
+    every control column, but ED rows drop zero-valued columns -- interior
+    ones included -- so a number may sit beyond the last anchor.  Returns
+    ({anchor: value}, ok): columns the ward set does not carry accept only
+    zeros."""
+    row = {c: 0 for c in anchors}
+    for x, v in nums:
+        best = min(anchors, key=lambda c: abs(c - x))
+        if abs(best - x) <= tol:
+            row[best] = v
+        elif v == 0 and x > max(anchors) + tol:
+            continue  # trailing zero column the ward row itself had dropped
+        else:
+            return None, False
+    return row, True
+
+
+def _nts_tie_out(slug, ed_sums, ward_cols, ward_vals, layout, anchors):
+    """Hard-check one town: its ED column sums must equal the WARD TOTALS
+    row that closes it (columns matched by their x anchors; a trailing
+    ward column beyond the anchors is ignored when zero)."""
+    if not ed_sums:
+        return
+    diffs = []
+    for i, col in enumerate(anchors):
+        got = ed_sums.get(col, 0)
+        idx = ward_cols.index(col) if col in ward_cols else None
+        want = ward_vals[idx] if idx is not None and idx < len(ward_vals) \
+            else 0
+        if got != want:
+            diffs.append((col, got, want))
+    if diffs:
+        raise ValueError(
+            f"{slug}: town does not tie out with its WARD TOTALS row: " +
+            ", ".join(f"col@{c}: ed {g} != ward {w}"
+                      for c, g, w in diffs))
+
+
 def _read_pdf_lines(cfg):
     """Read ruled-free line-oriented SOVC PDFs (Delaware's 2014 style:
     "TOWN DIST. WHOLE # cands... BLANKS" rows, ED-continuation rows without
@@ -3567,6 +3790,9 @@ def parse(cfg: CountyConfig) -> ParseResult:
         header = None
     elif reader == "pdf_lines":
         body = _read_pdf_lines(cfg)
+        header = None
+    elif reader == "nts":
+        body = _read_nts_recanvass(cfg)
         header = None
     elif reader == "zip_wide":
         body = _read_zip_wide(cfg)

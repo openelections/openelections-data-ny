@@ -1,0 +1,543 @@
+county,precinct,office,district,party,candidate,votes
+St. Lawrence,BRASHER Ward: 000 001,Ballots Cast,,,,13
+St. Lawrence,BRASHER Ward: 000 001,Governor,,DEM,Andrew M. Cuomo,5
+St. Lawrence,BRASHER Ward: 000 001,Governor,,DEM,Randy A. Credico,3
+St. Lawrence,BRASHER Ward: 000 001,Governor,,DEM,Zephyr R. Teachout,5
+St. Lawrence,BRASHER Ward: 000 001,Lieutenant Governor,,DEM,Kathy C. Hochul,8
+St. Lawrence,BRASHER Ward: 000 001,Lieutenant Governor,,DEM,Timothy Wu,4
+St. Lawrence,BRASHER Ward: 000 001,Lieutenant Governor,,,Over Votes,1
+St. Lawrence,BRASHER Ward: 000 002,Ballots Cast,,,,16
+St. Lawrence,BRASHER Ward: 000 002,Governor,,DEM,Andrew M. Cuomo,3
+St. Lawrence,BRASHER Ward: 000 002,Governor,,DEM,Randy A. Credico,3
+St. Lawrence,BRASHER Ward: 000 002,Governor,,DEM,Zephyr R. Teachout,7
+St. Lawrence,BRASHER Ward: 000 002,Governor,,,Under Votes,3
+St. Lawrence,BRASHER Ward: 000 002,Lieutenant Governor,,DEM,Hillary Clinton,1
+St. Lawrence,BRASHER Ward: 000 002,Lieutenant Governor,,DEM,Kathy C. Hochul,5
+St. Lawrence,BRASHER Ward: 000 002,Lieutenant Governor,,DEM,Timothy Wu,5
+St. Lawrence,BRASHER Ward: 000 002,Lieutenant Governor,,,Over Votes,5
+St. Lawrence,CANTON Ward: 000 001,Ballots Cast,,,,74
+St. Lawrence,CANTON Ward: 000 001,Governor,,DEM,Andrew M. Cuomo,8
+St. Lawrence,CANTON Ward: 000 001,Governor,,DEM,Randy A. Credico,1
+St. Lawrence,CANTON Ward: 000 001,Governor,,DEM,Zephyr R. Teachout,65
+St. Lawrence,CANTON Ward: 000 001,Lieutenant Governor,,DEM,Kathy C. Hochul,11
+St. Lawrence,CANTON Ward: 000 001,Lieutenant Governor,,DEM,Timothy Wu,60
+St. Lawrence,CANTON Ward: 000 001,Lieutenant Governor,,,Over Votes,3
+St. Lawrence,CANTON Ward: 000 002,Ballots Cast,,,,35
+St. Lawrence,CANTON Ward: 000 002,Governor,,DEM,Andrew M. Cuomo,12
+St. Lawrence,CANTON Ward: 000 002,Governor,,DEM,Randy A. Credico,1
+St. Lawrence,CANTON Ward: 000 002,Governor,,DEM,Zephyr R. Teachout,21
+St. Lawrence,CANTON Ward: 000 002,Governor,,,Under Votes,1
+St. Lawrence,CANTON Ward: 000 002,Lieutenant Governor,,DEM,Kathy C. Hochul,10
+St. Lawrence,CANTON Ward: 000 002,Lieutenant Governor,,DEM,Timothy Wu,19
+St. Lawrence,CANTON Ward: 000 002,Lieutenant Governor,,,Over Votes,6
+St. Lawrence,CANTON Ward: 000 003,Ballots Cast,,,,50
+St. Lawrence,CANTON Ward: 000 003,Governor,,DEM,Andrew M. Cuomo,15
+St. Lawrence,CANTON Ward: 000 003,Governor,,DEM,Randy A. Credico,1
+St. Lawrence,CANTON Ward: 000 003,Governor,,DEM,Zephyr R. Teachout,34
+St. Lawrence,CANTON Ward: 000 003,Lieutenant Governor,,DEM,Kathy C. Hochul,16
+St. Lawrence,CANTON Ward: 000 003,Lieutenant Governor,,DEM,Timothy Wu,31
+St. Lawrence,CANTON Ward: 000 003,Lieutenant Governor,,,Over Votes,3
+St. Lawrence,CANTON Ward: 000 004,Ballots Cast,,,,5
+St. Lawrence,CANTON Ward: 000 004,Governor,,DEM,Andrew M. Cuomo,2
+St. Lawrence,CANTON Ward: 000 004,Governor,,DEM,Randy A. Credico,1
+St. Lawrence,CANTON Ward: 000 004,Governor,,DEM,Zephyr R. Teachout,2
+St. Lawrence,CANTON Ward: 000 004,Lieutenant Governor,,DEM,Kathy C. Hochul,2
+St. Lawrence,CANTON Ward: 000 004,Lieutenant Governor,,DEM,Timothy Wu,2
+St. Lawrence,CANTON Ward: 000 004,Lieutenant Governor,,,Over Votes,1
+St. Lawrence,CANTON Ward: 000 005,Ballots Cast,,,,9
+St. Lawrence,CANTON Ward: 000 005,Governor,,DEM,Andrew M. Cuomo,1
+St. Lawrence,CANTON Ward: 000 005,Governor,,DEM,Zephyr R. Teachout,8
+St. Lawrence,CANTON Ward: 000 005,Lieutenant Governor,,DEM,Kathy C. Hochul,2
+St. Lawrence,CANTON Ward: 000 005,Lieutenant Governor,,DEM,Timothy Wu,7
+St. Lawrence,CANTON Ward: 000 006,Ballots Cast,,,,31
+St. Lawrence,CANTON Ward: 000 006,Governor,,DEM,Andrew M. Cuomo,10
+St. Lawrence,CANTON Ward: 000 006,Governor,,DEM,Randy A. Credico,1
+St. Lawrence,CANTON Ward: 000 006,Governor,,DEM,Zephyr R. Teachout,18
+St. Lawrence,CANTON Ward: 000 006,Governor,,,Under Votes,2
+St. Lawrence,CANTON Ward: 000 006,Lieutenant Governor,,DEM,Kathy C. Hochul,12
+St. Lawrence,CANTON Ward: 000 006,Lieutenant Governor,,DEM,Timothy Wu,16
+St. Lawrence,CANTON Ward: 000 006,Lieutenant Governor,,,Over Votes,3
+St. Lawrence,CANTON Ward: 000 007,Ballots Cast,,,,7
+St. Lawrence,CANTON Ward: 000 007,Governor,,DEM,Andrew M. Cuomo,4
+St. Lawrence,CANTON Ward: 000 007,Governor,,DEM,Zephyr R. Teachout,2
+St. Lawrence,CANTON Ward: 000 007,Governor,,,Under Votes,1
+St. Lawrence,CANTON Ward: 000 007,Lieutenant Governor,,DEM,Kathy C. Hochul,4
+St. Lawrence,CANTON Ward: 000 007,Lieutenant Governor,,DEM,Timothy Wu,3
+St. Lawrence,CANTON Ward: 000 008,Ballots Cast,,,,37
+St. Lawrence,CANTON Ward: 000 008,Governor,,DEM,Andrew M. Cuomo,8
+St. Lawrence,CANTON Ward: 000 008,Governor,,DEM,Randy A. Credico,2
+St. Lawrence,CANTON Ward: 000 008,Governor,,DEM,Zephyr R. Teachout,25
+St. Lawrence,CANTON Ward: 000 008,Governor,,,Under Votes,2
+St. Lawrence,CANTON Ward: 000 008,Lieutenant Governor,,DEM,Kathy C. Hochul,8
+St. Lawrence,CANTON Ward: 000 008,Lieutenant Governor,,DEM,Timothy Wu,22
+St. Lawrence,CANTON Ward: 000 008,Lieutenant Governor,,,Over Votes,7
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 001,Ballots Cast,,,,34
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 001,Governor,,DEM,Andrew M. Cuomo,26
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 001,Governor,,DEM,Randy A. Credico,3
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 001,Governor,,DEM,Zephyr R. Teachout,5
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 001,Lieutenant Governor,,DEM,Kathy C. Hochul,23
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 001,Lieutenant Governor,,DEM,Timothy Wu,6
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 001,Lieutenant Governor,,,Over Votes,5
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 002,Ballots Cast,,,,13
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 002,Governor,,DEM,Andrew M. Cuomo,6
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 002,Governor,,DEM,Randy A. Credico,2
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 002,Governor,,DEM,Zephyr R. Teachout,5
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 002,Lieutenant Governor,,DEM,Kathy C. Hochul,10
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 002,Lieutenant Governor,,DEM,Timothy Wu,2
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 002,Lieutenant Governor,,,Over Votes,1
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 003,Ballots Cast,,,,34
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 003,Governor,,DEM,Andrew M. Cuomo,16
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 003,Governor,,DEM,Zephyr R. Teachout,17
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 003,Governor,,,Under Votes,1
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 003,Lieutenant Governor,,DEM,Kathy C. Hochul,15
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 003,Lieutenant Governor,,DEM,Timothy Wu,16
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 003,Lieutenant Governor,,,Over Votes,3
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 004,Ballots Cast,,,,30
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 004,Governor,,DEM,Andrew M. Cuomo,8
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 004,Governor,,DEM,Zephyr R. Teachout,19
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 004,Governor,,,Under Votes,3
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 004,Lieutenant Governor,,DEM,Hillary Clinton,1
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 004,Lieutenant Governor,,DEM,Kathy C. Hochul,11
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 004,Lieutenant Governor,,DEM,Timothy Wu,14
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 004,Lieutenant Governor,,,Over Votes,4
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 005,Ballots Cast,,,,14
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 005,Governor,,DEM,Andrew M. Cuomo,8
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 005,Governor,,DEM,Randy A. Credico,1
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 005,Governor,,DEM,Zephyr R. Teachout,5
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 005,Lieutenant Governor,,DEM,Kathy C. Hochul,6
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 005,Lieutenant Governor,,DEM,Timothy Wu,7
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 005,Lieutenant Governor,,,Over Votes,1
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 006,Ballots Cast,,,,17
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 006,Governor,,DEM,Andrew M. Cuomo,12
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 006,Governor,,DEM,Randy A. Credico,1
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 006,Governor,,DEM,Zephyr R. Teachout,4
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 006,Lieutenant Governor,,DEM,Kathy C. Hochul,8
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 006,Lieutenant Governor,,DEM,Timothy Wu,7
+St. Lawrence,CITY OF OGDENSBURG Ward: 000 006,Lieutenant Governor,,,Over Votes,2
+St. Lawrence,CLIFTON Ward: 000 001,Ballots Cast,,,,10
+St. Lawrence,CLIFTON Ward: 000 001,Governor,,DEM,Andrew M. Cuomo,4
+St. Lawrence,CLIFTON Ward: 000 001,Governor,,DEM,Zephyr R. Teachout,6
+St. Lawrence,CLIFTON Ward: 000 001,Lieutenant Governor,,DEM,Kathy C. Hochul,4
+St. Lawrence,CLIFTON Ward: 000 001,Lieutenant Governor,,DEM,Timothy Wu,6
+St. Lawrence,CLIFTON Ward: 000 002,Ballots Cast,,,,9
+St. Lawrence,CLIFTON Ward: 000 002,Governor,,DEM,Andrew M. Cuomo,3
+St. Lawrence,CLIFTON Ward: 000 002,Governor,,DEM,Zephyr R. Teachout,6
+St. Lawrence,CLIFTON Ward: 000 002,Lieutenant Governor,,DEM,Kathy C. Hochul,4
+St. Lawrence,CLIFTON Ward: 000 002,Lieutenant Governor,,DEM,Timothy Wu,5
+St. Lawrence,COLTON Ward: 000 001,Ballots Cast,,,,84
+St. Lawrence,COLTON Ward: 000 001,Governor,,DEM,Andrew M. Cuomo,50
+St. Lawrence,COLTON Ward: 000 001,Governor,,DEM,Randy A. Credico,3
+St. Lawrence,COLTON Ward: 000 001,Governor,,DEM,Zephyr R. Teachout,26
+St. Lawrence,COLTON Ward: 000 001,Governor,,,Under Votes,5
+St. Lawrence,COLTON Ward: 000 001,Lieutenant Governor,,DEM,Kathy C. Hochul,41
+St. Lawrence,COLTON Ward: 000 001,Lieutenant Governor,,DEM,Timothy Wu,25
+St. Lawrence,COLTON Ward: 000 001,Lieutenant Governor,,,Over Votes,18
+St. Lawrence,DEKALB Ward: 000 001,Ballots Cast,,,,23
+St. Lawrence,DEKALB Ward: 000 001,Governor,,DEM,Andrew M. Cuomo,11
+St. Lawrence,DEKALB Ward: 000 001,Governor,,DEM,Randy A. Credico,2
+St. Lawrence,DEKALB Ward: 000 001,Governor,,DEM,Zephyr R. Teachout,8
+St. Lawrence,DEKALB Ward: 000 001,Governor,,,Under Votes,2
+St. Lawrence,DEKALB Ward: 000 001,Lieutenant Governor,,DEM,Kathy C. Hochul,12
+St. Lawrence,DEKALB Ward: 000 001,Lieutenant Governor,,DEM,Timothy Wu,8
+St. Lawrence,DEKALB Ward: 000 001,Lieutenant Governor,,,Over Votes,3
+St. Lawrence,DEKALB Ward: 000 002,Ballots Cast,,,,14
+St. Lawrence,DEKALB Ward: 000 002,Governor,,DEM,Andrew M. Cuomo,4
+St. Lawrence,DEKALB Ward: 000 002,Governor,,DEM,Randy A. Credico,4
+St. Lawrence,DEKALB Ward: 000 002,Governor,,DEM,Zephyr R. Teachout,5
+St. Lawrence,DEKALB Ward: 000 002,Governor,,,Over Votes,1
+St. Lawrence,DEKALB Ward: 000 002,Lieutenant Governor,,DEM,Kathy C. Hochul,7
+St. Lawrence,DEKALB Ward: 000 002,Lieutenant Governor,,DEM,Timothy Wu,4
+St. Lawrence,DEKALB Ward: 000 002,Lieutenant Governor,,,Over Votes,3
+St. Lawrence,DEPEYSTER Ward: 000 001,Ballots Cast,,,,8
+St. Lawrence,DEPEYSTER Ward: 000 001,Governor,,DEM,Andrew M. Cuomo,4
+St. Lawrence,DEPEYSTER Ward: 000 001,Governor,,DEM,Zephyr R. Teachout,3
+St. Lawrence,DEPEYSTER Ward: 000 001,Governor,,,Under Votes,1
+St. Lawrence,DEPEYSTER Ward: 000 001,Lieutenant Governor,,DEM,Kathy C. Hochul,4
+St. Lawrence,DEPEYSTER Ward: 000 001,Lieutenant Governor,,DEM,Timothy Wu,3
+St. Lawrence,DEPEYSTER Ward: 000 001,Lieutenant Governor,,,Over Votes,1
+St. Lawrence,EDWARDS Ward: 000 001,Ballots Cast,,,,10
+St. Lawrence,EDWARDS Ward: 000 001,Governor,,DEM,Andrew M. Cuomo,5
+St. Lawrence,EDWARDS Ward: 000 001,Governor,,DEM,Zephyr R. Teachout,4
+St. Lawrence,EDWARDS Ward: 000 001,Governor,,,Under Votes,1
+St. Lawrence,EDWARDS Ward: 000 001,Lieutenant Governor,,DEM,Kathy C. Hochul,6
+St. Lawrence,EDWARDS Ward: 000 001,Lieutenant Governor,,DEM,Timothy Wu,2
+St. Lawrence,EDWARDS Ward: 000 001,Lieutenant Governor,,,Over Votes,2
+St. Lawrence,FINE Ward: 000 001,Ballots Cast,,,,19
+St. Lawrence,FINE Ward: 000 001,Governor,,DEM,Andrew M. Cuomo,11
+St. Lawrence,FINE Ward: 000 001,Governor,,DEM,Howie Hawkins,1
+St. Lawrence,FINE Ward: 000 001,Governor,,DEM,Randy A. Credico,1
+St. Lawrence,FINE Ward: 000 001,Governor,,DEM,Zephyr R. Teachout,6
+St. Lawrence,FINE Ward: 000 001,Lieutenant Governor,,DEM,Howie Hawkins,1
+St. Lawrence,FINE Ward: 000 001,Lieutenant Governor,,DEM,Kathy C. Hochul,13
+St. Lawrence,FINE Ward: 000 001,Lieutenant Governor,,DEM,Timothy Wu,3
+St. Lawrence,FINE Ward: 000 001,Lieutenant Governor,,,Over Votes,2
+St. Lawrence,FOWLER Ward: 000 001,Ballots Cast,,,,9
+St. Lawrence,FOWLER Ward: 000 001,Governor,,DEM,Andrew M. Cuomo,4
+St. Lawrence,FOWLER Ward: 000 001,Governor,,DEM,Zephyr R. Teachout,5
+St. Lawrence,FOWLER Ward: 000 001,Lieutenant Governor,,DEM,Kathy C. Hochul,3
+St. Lawrence,FOWLER Ward: 000 001,Lieutenant Governor,,DEM,Timothy Wu,4
+St. Lawrence,FOWLER Ward: 000 001,Lieutenant Governor,,,Over Votes,2
+St. Lawrence,FOWLER Ward: 000 002,Ballots Cast,,,,18
+St. Lawrence,FOWLER Ward: 000 002,Governor,,DEM,Andrew M. Cuomo,8
+St. Lawrence,FOWLER Ward: 000 002,Governor,,DEM,Zephyr R. Teachout,10
+St. Lawrence,FOWLER Ward: 000 002,Lieutenant Governor,,DEM,Kathy C. Hochul,7
+St. Lawrence,FOWLER Ward: 000 002,Lieutenant Governor,,DEM,Timothy Wu,8
+St. Lawrence,FOWLER Ward: 000 002,Lieutenant Governor,,,Over Votes,3
+St. Lawrence,GOUVERNEUR Ward: 000 001,Ballots Cast,,,,19
+St. Lawrence,GOUVERNEUR Ward: 000 001,Governor,,DEM,Andrew M. Cuomo,10
+St. Lawrence,GOUVERNEUR Ward: 000 001,Governor,,DEM,Zephyr R. Teachout,9
+St. Lawrence,GOUVERNEUR Ward: 000 001,Lieutenant Governor,,DEM,Kathy C. Hochul,10
+St. Lawrence,GOUVERNEUR Ward: 000 001,Lieutenant Governor,,DEM,Timothy Wu,6
+St. Lawrence,GOUVERNEUR Ward: 000 001,Lieutenant Governor,,,Over Votes,3
+St. Lawrence,GOUVERNEUR Ward: 000 002,Ballots Cast,,,,18
+St. Lawrence,GOUVERNEUR Ward: 000 002,Governor,,DEM,Andrew M. Cuomo,13
+St. Lawrence,GOUVERNEUR Ward: 000 002,Governor,,DEM,Zephyr R. Teachout,4
+St. Lawrence,GOUVERNEUR Ward: 000 002,Governor,,,Under Votes,1
+St. Lawrence,GOUVERNEUR Ward: 000 002,Lieutenant Governor,,DEM,Kathy C. Hochul,13
+St. Lawrence,GOUVERNEUR Ward: 000 002,Lieutenant Governor,,DEM,Timothy Wu,4
+St. Lawrence,GOUVERNEUR Ward: 000 002,Lieutenant Governor,,,Over Votes,1
+St. Lawrence,GOUVERNEUR Ward: 000 003,Ballots Cast,,,,6
+St. Lawrence,GOUVERNEUR Ward: 000 003,Governor,,DEM,Andrew M. Cuomo,1
+St. Lawrence,GOUVERNEUR Ward: 000 003,Governor,,DEM,Zephyr R. Teachout,5
+St. Lawrence,GOUVERNEUR Ward: 000 003,Lieutenant Governor,,DEM,Kathy C. Hochul,2
+St. Lawrence,GOUVERNEUR Ward: 000 003,Lieutenant Governor,,DEM,Timothy Wu,4
+St. Lawrence,GOUVERNEUR Ward: 000 004,Ballots Cast,,,,14
+St. Lawrence,GOUVERNEUR Ward: 000 004,Governor,,DEM,Andrew M. Cuomo,9
+St. Lawrence,GOUVERNEUR Ward: 000 004,Governor,,DEM,Randy A. Credico,2
+St. Lawrence,GOUVERNEUR Ward: 000 004,Governor,,DEM,Zephyr R. Teachout,2
+St. Lawrence,GOUVERNEUR Ward: 000 004,Governor,,,Under Votes,1
+St. Lawrence,GOUVERNEUR Ward: 000 004,Lieutenant Governor,,DEM,Kathy C. Hochul,10
+St. Lawrence,GOUVERNEUR Ward: 000 004,Lieutenant Governor,,DEM,Timothy Wu,1
+St. Lawrence,GOUVERNEUR Ward: 000 004,Lieutenant Governor,,,Over Votes,3
+St. Lawrence,HAMMOND Ward: 000 001,Ballots Cast,,,,20
+St. Lawrence,HAMMOND Ward: 000 001,Governor,,DEM,Andrew M. Cuomo,12
+St. Lawrence,HAMMOND Ward: 000 001,Governor,,DEM,Randy A. Credico,1
+St. Lawrence,HAMMOND Ward: 000 001,Governor,,DEM,Zephyr R. Teachout,7
+St. Lawrence,HAMMOND Ward: 000 001,Lieutenant Governor,,DEM,Kathy C. Hochul,16
+St. Lawrence,HAMMOND Ward: 000 001,Lieutenant Governor,,DEM,Timothy Wu,4
+St. Lawrence,HERMON Ward: 000 001,Ballots Cast,,,,22
+St. Lawrence,HERMON Ward: 000 001,Governor,,DEM,Andrew M. Cuomo,12
+St. Lawrence,HERMON Ward: 000 001,Governor,,DEM,Randy A. Credico,2
+St. Lawrence,HERMON Ward: 000 001,Governor,,DEM,Zephyr R. Teachout,8
+St. Lawrence,HERMON Ward: 000 001,Lieutenant Governor,,DEM,Kathy C. Hochul,15
+St. Lawrence,HERMON Ward: 000 001,Lieutenant Governor,,DEM,Timothy Wu,6
+St. Lawrence,HERMON Ward: 000 001,Lieutenant Governor,,,Over Votes,1
+St. Lawrence,HOPKINTON Ward: 000 001,Ballots Cast,,,,15
+St. Lawrence,HOPKINTON Ward: 000 001,Governor,,DEM,Andrew M. Cuomo,6
+St. Lawrence,HOPKINTON Ward: 000 001,Governor,,DEM,Zephyr R. Teachout,9
+St. Lawrence,HOPKINTON Ward: 000 001,Lieutenant Governor,,DEM,Kathy C. Hochul,8
+St. Lawrence,HOPKINTON Ward: 000 001,Lieutenant Governor,,DEM,Timothy Wu,5
+St. Lawrence,HOPKINTON Ward: 000 001,Lieutenant Governor,,,Over Votes,2
+St. Lawrence,LAWRENCE Ward: 000 001,Ballots Cast,,,,18
+St. Lawrence,LAWRENCE Ward: 000 001,Governor,,DEM,Andrew M. Cuomo,11
+St. Lawrence,LAWRENCE Ward: 000 001,Governor,,DEM,Randy A. Credico,1
+St. Lawrence,LAWRENCE Ward: 000 001,Governor,,DEM,Zephyr R. Teachout,5
+St. Lawrence,LAWRENCE Ward: 000 001,Governor,,,Under Votes,1
+St. Lawrence,LAWRENCE Ward: 000 001,Lieutenant Governor,,DEM,Kathy C. Hochul,9
+St. Lawrence,LAWRENCE Ward: 000 001,Lieutenant Governor,,DEM,Timothy Wu,7
+St. Lawrence,LAWRENCE Ward: 000 001,Lieutenant Governor,,,Over Votes,2
+St. Lawrence,LISBON Ward: 000 001,Ballots Cast,,,,2
+St. Lawrence,LISBON Ward: 000 001,Governor,,DEM,Andrew M. Cuomo,1
+St. Lawrence,LISBON Ward: 000 001,Governor,,DEM,Zephyr R. Teachout,1
+St. Lawrence,LISBON Ward: 000 001,Lieutenant Governor,,DEM,Kathy C. Hochul,1
+St. Lawrence,LISBON Ward: 000 001,Lieutenant Governor,,DEM,Timothy Wu,1
+St. Lawrence,LISBON Ward: 000 002,Ballots Cast,,,,11
+St. Lawrence,LISBON Ward: 000 002,Governor,,DEM,Andrew M. Cuomo,4
+St. Lawrence,LISBON Ward: 000 002,Governor,,DEM,Randy A. Credico,1
+St. Lawrence,LISBON Ward: 000 002,Governor,,DEM,Zephyr R. Teachout,6
+St. Lawrence,LISBON Ward: 000 002,Lieutenant Governor,,DEM,Kathy C. Hochul,4
+St. Lawrence,LISBON Ward: 000 002,Lieutenant Governor,,DEM,Timothy Wu,7
+St. Lawrence,LISBON Ward: 000 003,Ballots Cast,,,,12
+St. Lawrence,LISBON Ward: 000 003,Governor,,DEM,Andrew M. Cuomo,4
+St. Lawrence,LISBON Ward: 000 003,Governor,,DEM,Randy A. Credico,3
+St. Lawrence,LISBON Ward: 000 003,Governor,,DEM,Zephyr R. Teachout,5
+St. Lawrence,LISBON Ward: 000 003,Lieutenant Governor,,DEM,Kathy C. Hochul,5
+St. Lawrence,LISBON Ward: 000 003,Lieutenant Governor,,DEM,Timothy Wu,5
+St. Lawrence,LISBON Ward: 000 003,Lieutenant Governor,,,Over Votes,2
+St. Lawrence,LOUISVILLE Ward: 000 001,Ballots Cast,,,,18
+St. Lawrence,LOUISVILLE Ward: 000 001,Governor,,DEM,Andrew M. Cuomo,10
+St. Lawrence,LOUISVILLE Ward: 000 001,Governor,,DEM,Zephyr R. Teachout,7
+St. Lawrence,LOUISVILLE Ward: 000 001,Governor,,,Under Votes,1
+St. Lawrence,LOUISVILLE Ward: 000 001,Lieutenant Governor,,DEM,Kathy C. Hochul,12
+St. Lawrence,LOUISVILLE Ward: 000 001,Lieutenant Governor,,DEM,Timothy Wu,6
+St. Lawrence,LOUISVILLE Ward: 000 002,Ballots Cast,,,,17
+St. Lawrence,LOUISVILLE Ward: 000 002,Governor,,DEM,Andrew M. Cuomo,8
+St. Lawrence,LOUISVILLE Ward: 000 002,Governor,,DEM,Randy A. Credico,1
+St. Lawrence,LOUISVILLE Ward: 000 002,Governor,,DEM,Zephyr R. Teachout,7
+St. Lawrence,LOUISVILLE Ward: 000 002,Governor,,,Under Votes,1
+St. Lawrence,LOUISVILLE Ward: 000 002,Lieutenant Governor,,DEM,Kathy C. Hochul,11
+St. Lawrence,LOUISVILLE Ward: 000 002,Lieutenant Governor,,DEM,Timothy Wu,4
+St. Lawrence,LOUISVILLE Ward: 000 002,Lieutenant Governor,,,Over Votes,2
+St. Lawrence,LOUISVILLE Ward: 000 003,Ballots Cast,,,,14
+St. Lawrence,LOUISVILLE Ward: 000 003,Governor,,DEM,Andrew M. Cuomo,7
+St. Lawrence,LOUISVILLE Ward: 000 003,Governor,,DEM,Zephyr R. Teachout,7
+St. Lawrence,LOUISVILLE Ward: 000 003,Lieutenant Governor,,DEM,Kathy C. Hochul,11
+St. Lawrence,LOUISVILLE Ward: 000 003,Lieutenant Governor,,DEM,Timothy Wu,3
+St. Lawrence,LOUISVILLE Ward: 000 004,Ballots Cast,,,,6
+St. Lawrence,LOUISVILLE Ward: 000 004,Governor,,DEM,Andrew M. Cuomo,3
+St. Lawrence,LOUISVILLE Ward: 000 004,Governor,,DEM,Zephyr R. Teachout,3
+St. Lawrence,LOUISVILLE Ward: 000 004,Lieutenant Governor,,DEM,Kathy C. Hochul,2
+St. Lawrence,LOUISVILLE Ward: 000 004,Lieutenant Governor,,DEM,Timothy Wu,3
+St. Lawrence,LOUISVILLE Ward: 000 004,Lieutenant Governor,,,Over Votes,1
+St. Lawrence,MACOMB Ward: 000 001,Ballots Cast,,,,7
+St. Lawrence,MACOMB Ward: 000 001,Governor,,DEM,Andrew M. Cuomo,4
+St. Lawrence,MACOMB Ward: 000 001,Governor,,DEM,Zephyr R. Teachout,3
+St. Lawrence,MACOMB Ward: 000 001,Lieutenant Governor,,DEM,Kathy C. Hochul,2
+St. Lawrence,MACOMB Ward: 000 001,Lieutenant Governor,,DEM,Timothy Wu,5
+St. Lawrence,MADRID Ward: 000 001,Ballots Cast,,,,35
+St. Lawrence,MADRID Ward: 000 001,Governor,,DEM,Andrew M. Cuomo,11
+St. Lawrence,MADRID Ward: 000 001,Governor,,DEM,Randy A. Credico,1
+St. Lawrence,MADRID Ward: 000 001,Governor,,DEM,Zephyr R. Teachout,22
+St. Lawrence,MADRID Ward: 000 001,Governor,,,Under Votes,1
+St. Lawrence,MADRID Ward: 000 001,Lieutenant Governor,,DEM,Kathy C. Hochul,13
+St. Lawrence,MADRID Ward: 000 001,Lieutenant Governor,,DEM,Timothy Wu,15
+St. Lawrence,MADRID Ward: 000 001,Lieutenant Governor,,,Over Votes,7
+St. Lawrence,MASSENA Ward: 000 001,Ballots Cast,,,,35
+St. Lawrence,MASSENA Ward: 000 001,Governor,,DEM,Andrew M. Cuomo,22
+St. Lawrence,MASSENA Ward: 000 001,Governor,,DEM,Zephyr R. Teachout,13
+St. Lawrence,MASSENA Ward: 000 001,Lieutenant Governor,,DEM,Kathy C. Hochul,17
+St. Lawrence,MASSENA Ward: 000 001,Lieutenant Governor,,DEM,Timothy Wu,14
+St. Lawrence,MASSENA Ward: 000 001,Lieutenant Governor,,,Over Votes,4
+St. Lawrence,MASSENA Ward: 000 002,Ballots Cast,,,,31
+St. Lawrence,MASSENA Ward: 000 002,Governor,,DEM,Andrew M. Cuomo,16
+St. Lawrence,MASSENA Ward: 000 002,Governor,,DEM,Randy A. Credico,3
+St. Lawrence,MASSENA Ward: 000 002,Governor,,DEM,Zephyr R. Teachout,12
+St. Lawrence,MASSENA Ward: 000 002,Lieutenant Governor,,DEM,Kathy C. Hochul,15
+St. Lawrence,MASSENA Ward: 000 002,Lieutenant Governor,,DEM,Timothy Wu,14
+St. Lawrence,MASSENA Ward: 000 002,Lieutenant Governor,,,Over Votes,2
+St. Lawrence,MASSENA Ward: 000 003,Ballots Cast,,,,40
+St. Lawrence,MASSENA Ward: 000 003,Governor,,DEM,Andrew M. Cuomo,27
+St. Lawrence,MASSENA Ward: 000 003,Governor,,DEM,Zephyr R. Teachout,13
+St. Lawrence,MASSENA Ward: 000 003,Lieutenant Governor,,DEM,Kathy C. Hochul,25
+St. Lawrence,MASSENA Ward: 000 003,Lieutenant Governor,,DEM,Timothy Wu,12
+St. Lawrence,MASSENA Ward: 000 003,Lieutenant Governor,,,Over Votes,3
+St. Lawrence,MASSENA Ward: 000 004,Ballots Cast,,,,18
+St. Lawrence,MASSENA Ward: 000 004,Governor,,DEM,Andrew M. Cuomo,9
+St. Lawrence,MASSENA Ward: 000 004,Governor,,DEM,Randy A. Credico,1
+St. Lawrence,MASSENA Ward: 000 004,Governor,,DEM,Zephyr R. Teachout,7
+St. Lawrence,MASSENA Ward: 000 004,Governor,,,Under Votes,1
+St. Lawrence,MASSENA Ward: 000 004,Lieutenant Governor,,DEM,Kathy C. Hochul,8
+St. Lawrence,MASSENA Ward: 000 004,Lieutenant Governor,,DEM,Timothy Wu,7
+St. Lawrence,MASSENA Ward: 000 004,Lieutenant Governor,,,Over Votes,3
+St. Lawrence,MASSENA Ward: 000 005,Ballots Cast,,,,36
+St. Lawrence,MASSENA Ward: 000 005,Governor,,DEM,Andrew M. Cuomo,21
+St. Lawrence,MASSENA Ward: 000 005,Governor,,DEM,Randy A. Credico,2
+St. Lawrence,MASSENA Ward: 000 005,Governor,,DEM,Zephyr R. Teachout,11
+St. Lawrence,MASSENA Ward: 000 005,Governor,,,Over Votes,1
+St. Lawrence,MASSENA Ward: 000 005,Governor,,,Under Votes,1
+St. Lawrence,MASSENA Ward: 000 005,Lieutenant Governor,,DEM,Kathy C. Hochul,17
+St. Lawrence,MASSENA Ward: 000 005,Lieutenant Governor,,DEM,Timothy Wu,14
+St. Lawrence,MASSENA Ward: 000 005,Lieutenant Governor,,,Over Votes,5
+St. Lawrence,MASSENA Ward: 000 006,Ballots Cast,,,,16
+St. Lawrence,MASSENA Ward: 000 006,Governor,,DEM,Andrew M. Cuomo,9
+St. Lawrence,MASSENA Ward: 000 006,Governor,,DEM,Zephyr R. Teachout,7
+St. Lawrence,MASSENA Ward: 000 006,Lieutenant Governor,,DEM,Kathy C. Hochul,8
+St. Lawrence,MASSENA Ward: 000 006,Lieutenant Governor,,DEM,Timothy Wu,7
+St. Lawrence,MASSENA Ward: 000 006,Lieutenant Governor,,,Over Votes,1
+St. Lawrence,MASSENA Ward: 000 007,Ballots Cast,,,,20
+St. Lawrence,MASSENA Ward: 000 007,Governor,,DEM,Andrew M. Cuomo,13
+St. Lawrence,MASSENA Ward: 000 007,Governor,,DEM,Zephyr R. Teachout,7
+St. Lawrence,MASSENA Ward: 000 007,Lieutenant Governor,,DEM,Kathy C. Hochul,13
+St. Lawrence,MASSENA Ward: 000 007,Lieutenant Governor,,DEM,Timothy Wu,4
+St. Lawrence,MASSENA Ward: 000 007,Lieutenant Governor,,,Over Votes,3
+St. Lawrence,MASSENA Ward: 000 008,Ballots Cast,,,,22
+St. Lawrence,MASSENA Ward: 000 008,Governor,,DEM,Andrew M. Cuomo,8
+St. Lawrence,MASSENA Ward: 000 008,Governor,,DEM,Randy A. Credico,2
+St. Lawrence,MASSENA Ward: 000 008,Governor,,DEM,Zephyr R. Teachout,11
+St. Lawrence,MASSENA Ward: 000 008,Governor,,,Under Votes,1
+St. Lawrence,MASSENA Ward: 000 008,Lieutenant Governor,,DEM,Kathy C. Hochul,12
+St. Lawrence,MASSENA Ward: 000 008,Lieutenant Governor,,DEM,Timothy Wu,7
+St. Lawrence,MASSENA Ward: 000 008,Lieutenant Governor,,,Over Votes,3
+St. Lawrence,MORRISTOWN Ward: 000 001,Ballots Cast,,,,8
+St. Lawrence,MORRISTOWN Ward: 000 001,Governor,,DEM,Andrew M. Cuomo,3
+St. Lawrence,MORRISTOWN Ward: 000 001,Governor,,DEM,Randy A. Credico,1
+St. Lawrence,MORRISTOWN Ward: 000 001,Governor,,DEM,Zephyr R. Teachout,3
+St. Lawrence,MORRISTOWN Ward: 000 001,Governor,,,Under Votes,1
+St. Lawrence,MORRISTOWN Ward: 000 001,Lieutenant Governor,,DEM,Kathy C. Hochul,3
+St. Lawrence,MORRISTOWN Ward: 000 001,Lieutenant Governor,,DEM,Timothy Wu,5
+St. Lawrence,MORRISTOWN Ward: 000 002,Ballots Cast,,,,22
+St. Lawrence,MORRISTOWN Ward: 000 002,Governor,,DEM,Andrew M. Cuomo,10
+St. Lawrence,MORRISTOWN Ward: 000 002,Governor,,DEM,Zephyr R. Teachout,12
+St. Lawrence,MORRISTOWN Ward: 000 002,Lieutenant Governor,,DEM,Kathy C. Hochul,11
+St. Lawrence,MORRISTOWN Ward: 000 002,Lieutenant Governor,,DEM,Timothy Wu,10
+St. Lawrence,MORRISTOWN Ward: 000 002,Lieutenant Governor,,,Over Votes,1
+St. Lawrence,NORFOLK Ward: 000 001,Ballots Cast,,,,21
+St. Lawrence,NORFOLK Ward: 000 001,Governor,,DEM,Andrew M. Cuomo,11
+St. Lawrence,NORFOLK Ward: 000 001,Governor,,DEM,Randy A. Credico,2
+St. Lawrence,NORFOLK Ward: 000 001,Governor,,DEM,Zephyr R. Teachout,7
+St. Lawrence,NORFOLK Ward: 000 001,Governor,,,Under Votes,1
+St. Lawrence,NORFOLK Ward: 000 001,Lieutenant Governor,,DEM,Kathy C. Hochul,15
+St. Lawrence,NORFOLK Ward: 000 001,Lieutenant Governor,,DEM,Timothy Wu,5
+St. Lawrence,NORFOLK Ward: 000 001,Lieutenant Governor,,,Over Votes,1
+St. Lawrence,NORFOLK Ward: 000 002,Ballots Cast,,,,30
+St. Lawrence,NORFOLK Ward: 000 002,Governor,,DEM,Andrew M. Cuomo,12
+St. Lawrence,NORFOLK Ward: 000 002,Governor,,DEM,Randy A. Credico,5
+St. Lawrence,NORFOLK Ward: 000 002,Governor,,DEM,Zephyr R. Teachout,12
+St. Lawrence,NORFOLK Ward: 000 002,Governor,,,Under Votes,1
+St. Lawrence,NORFOLK Ward: 000 002,Lieutenant Governor,,DEM,Kathy C. Hochul,20
+St. Lawrence,NORFOLK Ward: 000 002,Lieutenant Governor,,DEM,Timothy Wu,9
+St. Lawrence,NORFOLK Ward: 000 002,Lieutenant Governor,,,Over Votes,1
+St. Lawrence,NORFOLK Ward: 000 003,Ballots Cast,,,,30
+St. Lawrence,NORFOLK Ward: 000 003,Governor,,DEM,Andrew M. Cuomo,17
+St. Lawrence,NORFOLK Ward: 000 003,Governor,,DEM,Randy A. Credico,2
+St. Lawrence,NORFOLK Ward: 000 003,Governor,,DEM,Zephyr R. Teachout,11
+St. Lawrence,NORFOLK Ward: 000 003,Lieutenant Governor,,DEM,Kathy C. Hochul,14
+St. Lawrence,NORFOLK Ward: 000 003,Lieutenant Governor,,DEM,Timothy Wu,14
+St. Lawrence,NORFOLK Ward: 000 003,Lieutenant Governor,,,Over Votes,2
+St. Lawrence,OSWEGATCHIE Ward: 000 001,Ballots Cast,,,,12
+St. Lawrence,OSWEGATCHIE Ward: 000 001,Governor,,DEM,Andrew M. Cuomo,5
+St. Lawrence,OSWEGATCHIE Ward: 000 001,Governor,,DEM,Randy A. Credico,2
+St. Lawrence,OSWEGATCHIE Ward: 000 001,Governor,,DEM,Zephyr R. Teachout,5
+St. Lawrence,OSWEGATCHIE Ward: 000 001,Lieutenant Governor,,DEM,Kathy C. Hochul,6
+St. Lawrence,OSWEGATCHIE Ward: 000 001,Lieutenant Governor,,DEM,Timothy Wu,5
+St. Lawrence,OSWEGATCHIE Ward: 000 001,Lieutenant Governor,,,Over Votes,1
+St. Lawrence,OSWEGATCHIE Ward: 000 002,Ballots Cast,,,,15
+St. Lawrence,OSWEGATCHIE Ward: 000 002,Governor,,DEM,Andrew M. Cuomo,10
+St. Lawrence,OSWEGATCHIE Ward: 000 002,Governor,,DEM,Zephyr R. Teachout,5
+St. Lawrence,OSWEGATCHIE Ward: 000 002,Lieutenant Governor,,DEM,Kathy C. Hochul,4
+St. Lawrence,OSWEGATCHIE Ward: 000 002,Lieutenant Governor,,DEM,Timothy Wu,7
+St. Lawrence,OSWEGATCHIE Ward: 000 002,Lieutenant Governor,,,Over Votes,4
+St. Lawrence,OSWEGATCHIE Ward: 000 003,Ballots Cast,,,,5
+St. Lawrence,OSWEGATCHIE Ward: 000 003,Governor,,DEM,Andrew M. Cuomo,2
+St. Lawrence,OSWEGATCHIE Ward: 000 003,Governor,,DEM,Zephyr R. Teachout,3
+St. Lawrence,OSWEGATCHIE Ward: 000 003,Lieutenant Governor,,DEM,Kathy C. Hochul,2
+St. Lawrence,OSWEGATCHIE Ward: 000 003,Lieutenant Governor,,DEM,Timothy Wu,3
+St. Lawrence,PARISHVILLE Ward: 000 001,Ballots Cast,,,,8
+St. Lawrence,PARISHVILLE Ward: 000 001,Governor,,DEM,Andrew M. Cuomo,4
+St. Lawrence,PARISHVILLE Ward: 000 001,Governor,,DEM,Zephyr R. Teachout,3
+St. Lawrence,PARISHVILLE Ward: 000 001,Governor,,,Under Votes,1
+St. Lawrence,PARISHVILLE Ward: 000 001,Lieutenant Governor,,DEM,Kathy C. Hochul,3
+St. Lawrence,PARISHVILLE Ward: 000 001,Lieutenant Governor,,DEM,Timothy Wu,2
+St. Lawrence,PARISHVILLE Ward: 000 001,Lieutenant Governor,,,Over Votes,3
+St. Lawrence,PARISHVILLE Ward: 000 002,Ballots Cast,,,,21
+St. Lawrence,PARISHVILLE Ward: 000 002,Governor,,DEM,Andrew M. Cuomo,8
+St. Lawrence,PARISHVILLE Ward: 000 002,Governor,,DEM,Zephyr R. Teachout,13
+St. Lawrence,PARISHVILLE Ward: 000 002,Lieutenant Governor,,DEM,Kathy C. Hochul,9
+St. Lawrence,PARISHVILLE Ward: 000 002,Lieutenant Governor,,DEM,Timothy Wu,10
+St. Lawrence,PARISHVILLE Ward: 000 002,Lieutenant Governor,,,Over Votes,2
+St. Lawrence,PIERCEFIELD Ward: 000 001,Ballots Cast,,,,12
+St. Lawrence,PIERCEFIELD Ward: 000 001,Governor,,DEM,Andrew M. Cuomo,4
+St. Lawrence,PIERCEFIELD Ward: 000 001,Governor,,DEM,Randy A. Credico,1
+St. Lawrence,PIERCEFIELD Ward: 000 001,Governor,,DEM,Zephyr R. Teachout,7
+St. Lawrence,PIERCEFIELD Ward: 000 001,Lieutenant Governor,,DEM,Kathy C. Hochul,2
+St. Lawrence,PIERCEFIELD Ward: 000 001,Lieutenant Governor,,DEM,Timothy Wu,5
+St. Lawrence,PIERCEFIELD Ward: 000 001,Lieutenant Governor,,,Over Votes,5
+St. Lawrence,PIERREPONT Ward: 000 001,Ballots Cast,,,,35
+St. Lawrence,PIERREPONT Ward: 000 001,Governor,,DEM,Andrew M. Cuomo,12
+St. Lawrence,PIERREPONT Ward: 000 001,Governor,,DEM,Randy A. Credico,1
+St. Lawrence,PIERREPONT Ward: 000 001,Governor,,DEM,Zephyr R. Teachout,22
+St. Lawrence,PIERREPONT Ward: 000 001,Lieutenant Governor,,DEM,Kathy C. Hochul,12
+St. Lawrence,PIERREPONT Ward: 000 001,Lieutenant Governor,,DEM,Timothy Wu,23
+St. Lawrence,PIERREPONT Ward: 000 002,Ballots Cast,,,,20
+St. Lawrence,PIERREPONT Ward: 000 002,Governor,,DEM,Andrew M. Cuomo,5
+St. Lawrence,PIERREPONT Ward: 000 002,Governor,,DEM,Zephyr R. Teachout,15
+St. Lawrence,PIERREPONT Ward: 000 002,Lieutenant Governor,,DEM,Kathy C. Hochul,4
+St. Lawrence,PIERREPONT Ward: 000 002,Lieutenant Governor,,DEM,Timothy Wu,14
+St. Lawrence,PIERREPONT Ward: 000 002,Lieutenant Governor,,,Over Votes,2
+St. Lawrence,PITCAIRN Ward: 000 001,Ballots Cast,,,,11
+St. Lawrence,PITCAIRN Ward: 000 001,Governor,,DEM,Andrew M. Cuomo,3
+St. Lawrence,PITCAIRN Ward: 000 001,Governor,,DEM,Randy A. Credico,1
+St. Lawrence,PITCAIRN Ward: 000 001,Governor,,DEM,Zephyr R. Teachout,5
+St. Lawrence,PITCAIRN Ward: 000 001,Governor,,,Under Votes,2
+St. Lawrence,PITCAIRN Ward: 000 001,Lieutenant Governor,,DEM,Kathy C. Hochul,5
+St. Lawrence,PITCAIRN Ward: 000 001,Lieutenant Governor,,DEM,Timothy Wu,6
+St. Lawrence,POTSDAM Ward: 000 001,Ballots Cast,,,,29
+St. Lawrence,POTSDAM Ward: 000 001,Governor,,DEM,Andrew M. Cuomo,9
+St. Lawrence,POTSDAM Ward: 000 001,Governor,,DEM,Randy A. Credico,1
+St. Lawrence,POTSDAM Ward: 000 001,Governor,,DEM,Zephyr R. Teachout,19
+St. Lawrence,POTSDAM Ward: 000 001,Lieutenant Governor,,DEM,Kathy C. Hochul,11
+St. Lawrence,POTSDAM Ward: 000 001,Lieutenant Governor,,DEM,Timothy Wu,18
+St. Lawrence,POTSDAM Ward: 000 002,Ballots Cast,,,,17
+St. Lawrence,POTSDAM Ward: 000 002,Governor,,DEM,Andrew M. Cuomo,7
+St. Lawrence,POTSDAM Ward: 000 002,Governor,,DEM,Randy A. Credico,1
+St. Lawrence,POTSDAM Ward: 000 002,Governor,,DEM,Zephyr R. Teachout,9
+St. Lawrence,POTSDAM Ward: 000 002,Lieutenant Governor,,DEM,Kathy C. Hochul,7
+St. Lawrence,POTSDAM Ward: 000 002,Lieutenant Governor,,DEM,Timothy Wu,9
+St. Lawrence,POTSDAM Ward: 000 002,Lieutenant Governor,,,Over Votes,1
+St. Lawrence,POTSDAM Ward: 000 003,Ballots Cast,,,,16
+St. Lawrence,POTSDAM Ward: 000 003,Governor,,DEM,Andrew M. Cuomo,4
+St. Lawrence,POTSDAM Ward: 000 003,Governor,,DEM,Zephyr R. Teachout,12
+St. Lawrence,POTSDAM Ward: 000 003,Lieutenant Governor,,DEM,Kathy C. Hochul,6
+St. Lawrence,POTSDAM Ward: 000 003,Lieutenant Governor,,DEM,Timothy Wu,10
+St. Lawrence,POTSDAM Ward: 000 004,Ballots Cast,,,,21
+St. Lawrence,POTSDAM Ward: 000 004,Governor,,DEM,Andrew M. Cuomo,6
+St. Lawrence,POTSDAM Ward: 000 004,Governor,,DEM,Randy A. Credico,1
+St. Lawrence,POTSDAM Ward: 000 004,Governor,,DEM,Zephyr R. Teachout,14
+St. Lawrence,POTSDAM Ward: 000 004,Lieutenant Governor,,DEM,Kathy C. Hochul,9
+St. Lawrence,POTSDAM Ward: 000 004,Lieutenant Governor,,DEM,Timothy Wu,12
+St. Lawrence,POTSDAM Ward: 000 005,Ballots Cast,,,,67
+St. Lawrence,POTSDAM Ward: 000 005,Governor,,DEM,Andrew M. Cuomo,17
+St. Lawrence,POTSDAM Ward: 000 005,Governor,,DEM,Hillary Clinton,1
+St. Lawrence,POTSDAM Ward: 000 005,Governor,,DEM,Randy A. Credico,1
+St. Lawrence,POTSDAM Ward: 000 005,Governor,,DEM,Zephyr R. Teachout,43
+St. Lawrence,POTSDAM Ward: 000 005,Governor,,,Under Votes,5
+St. Lawrence,POTSDAM Ward: 000 005,Lieutenant Governor,,DEM,Kathy C. Hochul,25
+St. Lawrence,POTSDAM Ward: 000 005,Lieutenant Governor,,DEM,Timothy Wu,35
+St. Lawrence,POTSDAM Ward: 000 005,Lieutenant Governor,,,Over Votes,7
+St. Lawrence,POTSDAM Ward: 000 006,Ballots Cast,,,,34
+St. Lawrence,POTSDAM Ward: 000 006,Governor,,DEM,Andrew M. Cuomo,9
+St. Lawrence,POTSDAM Ward: 000 006,Governor,,DEM,Zephyr R. Teachout,25
+St. Lawrence,POTSDAM Ward: 000 006,Lieutenant Governor,,DEM,Kathy C. Hochul,9
+St. Lawrence,POTSDAM Ward: 000 006,Lieutenant Governor,,DEM,Timothy Wu,23
+St. Lawrence,POTSDAM Ward: 000 006,Lieutenant Governor,,,Over Votes,2
+St. Lawrence,POTSDAM Ward: 000 007,Ballots Cast,,,,62
+St. Lawrence,POTSDAM Ward: 000 007,Governor,,DEM,Andrew M. Cuomo,16
+St. Lawrence,POTSDAM Ward: 000 007,Governor,,DEM,Zephyr R. Teachout,46
+St. Lawrence,POTSDAM Ward: 000 007,Lieutenant Governor,,DEM,Kathy C. Hochul,19
+St. Lawrence,POTSDAM Ward: 000 007,Lieutenant Governor,,DEM,Timothy Wu,41
+St. Lawrence,POTSDAM Ward: 000 007,Lieutenant Governor,,,Over Votes,2
+St. Lawrence,POTSDAM Ward: 000 008,Ballots Cast,,,,25
+St. Lawrence,POTSDAM Ward: 000 008,Governor,,DEM,Andrew M. Cuomo,16
+St. Lawrence,POTSDAM Ward: 000 008,Governor,,DEM,Zephyr R. Teachout,9
+St. Lawrence,POTSDAM Ward: 000 008,Lieutenant Governor,,DEM,Kathy C. Hochul,14
+St. Lawrence,POTSDAM Ward: 000 008,Lieutenant Governor,,DEM,Timothy Wu,8
+St. Lawrence,POTSDAM Ward: 000 008,Lieutenant Governor,,,Over Votes,3
+St. Lawrence,ROSSIE Ward: 000 001,Ballots Cast,,,,11
+St. Lawrence,ROSSIE Ward: 000 001,Governor,,DEM,Andrew M. Cuomo,4
+St. Lawrence,ROSSIE Ward: 000 001,Governor,,DEM,Zephyr R. Teachout,7
+St. Lawrence,ROSSIE Ward: 000 001,Lieutenant Governor,,DEM,Kathy C. Hochul,3
+St. Lawrence,ROSSIE Ward: 000 001,Lieutenant Governor,,DEM,Timothy Wu,4
+St. Lawrence,ROSSIE Ward: 000 001,Lieutenant Governor,,,Over Votes,4
+St. Lawrence,RUSSELL Ward: 000 001,Ballots Cast,,,,19
+St. Lawrence,RUSSELL Ward: 000 001,Governor,,DEM,Andrew M. Cuomo,5
+St. Lawrence,RUSSELL Ward: 000 001,Governor,,DEM,Randy A. Credico,2
+St. Lawrence,RUSSELL Ward: 000 001,Governor,,DEM,Zephyr R. Teachout,11
+St. Lawrence,RUSSELL Ward: 000 001,Governor,,,Under Votes,1
+St. Lawrence,RUSSELL Ward: 000 001,Lieutenant Governor,,DEM,Kathy C. Hochul,3
+St. Lawrence,RUSSELL Ward: 000 001,Lieutenant Governor,,DEM,Timothy Wu,13
+St. Lawrence,RUSSELL Ward: 000 001,Lieutenant Governor,,,Over Votes,3
+St. Lawrence,STOCKHOLM Ward: 000 001,Ballots Cast,,,,21
+St. Lawrence,STOCKHOLM Ward: 000 001,Governor,,DEM,Andrew M. Cuomo,13
+St. Lawrence,STOCKHOLM Ward: 000 001,Governor,,DEM,Zephyr R. Teachout,8
+St. Lawrence,STOCKHOLM Ward: 000 001,Lieutenant Governor,,DEM,Kathy C. Hochul,8
+St. Lawrence,STOCKHOLM Ward: 000 001,Lieutenant Governor,,DEM,Timothy Wu,12
+St. Lawrence,STOCKHOLM Ward: 000 001,Lieutenant Governor,,,Over Votes,1
+St. Lawrence,STOCKHOLM Ward: 000 002,Ballots Cast,,,,16
+St. Lawrence,STOCKHOLM Ward: 000 002,Governor,,DEM,Andrew M. Cuomo,6
+St. Lawrence,STOCKHOLM Ward: 000 002,Governor,,DEM,Randy A. Credico,2
+St. Lawrence,STOCKHOLM Ward: 000 002,Governor,,DEM,Zephyr R. Teachout,7
+St. Lawrence,STOCKHOLM Ward: 000 002,Governor,,,Under Votes,1
+St. Lawrence,STOCKHOLM Ward: 000 002,Lieutenant Governor,,DEM,Kathy C. Hochul,9
+St. Lawrence,STOCKHOLM Ward: 000 002,Lieutenant Governor,,DEM,Timothy Wu,6
+St. Lawrence,STOCKHOLM Ward: 000 002,Lieutenant Governor,,,Over Votes,1
+St. Lawrence,STOCKHOLM Ward: 000 003,Ballots Cast,,,,9
+St. Lawrence,STOCKHOLM Ward: 000 003,Governor,,DEM,Andrew M. Cuomo,4
+St. Lawrence,STOCKHOLM Ward: 000 003,Governor,,DEM,Zephyr R. Teachout,5
+St. Lawrence,STOCKHOLM Ward: 000 003,Lieutenant Governor,,DEM,Kathy C. Hochul,1
+St. Lawrence,STOCKHOLM Ward: 000 003,Lieutenant Governor,,DEM,Timothy Wu,7
+St. Lawrence,STOCKHOLM Ward: 000 003,Lieutenant Governor,,,Over Votes,1
+St. Lawrence,WADDINGTON Ward: 000 001,Ballots Cast,,,,22
+St. Lawrence,WADDINGTON Ward: 000 001,Governor,,DEM,Andrew M. Cuomo,15
+St. Lawrence,WADDINGTON Ward: 000 001,Governor,,DEM,Randy A. Credico,1
+St. Lawrence,WADDINGTON Ward: 000 001,Governor,,DEM,Zephyr R. Teachout,4
+St. Lawrence,WADDINGTON Ward: 000 001,Governor,,,Under Votes,2
+St. Lawrence,WADDINGTON Ward: 000 001,Lieutenant Governor,,DEM,Kathy C. Hochul,13
+St. Lawrence,WADDINGTON Ward: 000 001,Lieutenant Governor,,DEM,Timothy Wu,5
+St. Lawrence,WADDINGTON Ward: 000 001,Lieutenant Governor,,,Over Votes,4
+St. Lawrence,WADDINGTON Ward: 000 002,Ballots Cast,,,,27
+St. Lawrence,WADDINGTON Ward: 000 002,Governor,,DEM,Andrew M. Cuomo,15
+St. Lawrence,WADDINGTON Ward: 000 002,Governor,,DEM,Randy A. Credico,1
+St. Lawrence,WADDINGTON Ward: 000 002,Governor,,DEM,Zephyr R. Teachout,11
+St. Lawrence,WADDINGTON Ward: 000 002,Lieutenant Governor,,DEM,Kathy C. Hochul,17
+St. Lawrence,WADDINGTON Ward: 000 002,Lieutenant Governor,,DEM,Timothy Wu,8
+St. Lawrence,WADDINGTON Ward: 000 002,Lieutenant Governor,,,Over Votes,2
