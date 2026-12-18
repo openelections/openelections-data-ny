@@ -26,5 +26,8 @@ CONFIG = CountyConfig(
     engine_opts={
         "borough_prefix": "Bronx NY",
         "source_dir": str(DEFAULT_SOURCE_DIR / "2018"),
+        # the directory also holds the June-26 federal-primary EDLevels
+        # (see bronx_fed.py); pin the September set explicitly
+        "file_glob": "Bronx NY 2018 State Primary*EDLevel.csv",
     },
 )

@@ -585,35 +585,67 @@ def _read_jefferson(cfg):
     ``engine_opts['jefferson_sheets']`` lists the sheet names to parse, in
     order; the office cell is the sheet title itself (party suffix like
     ``' - Dem'`` / ``' - Ref'`` feeds the row party; the config's ``office_map``
-    canonicalizes the office).
+    canonicalizes the office).  ``engine_opts['jefferson_parties']`` may map a
+    sheet title to an explicit party code for titles the suffix rules miss.
+    A configured sheet that resolves is parsed; one that does NOT resolve in
+    the workbook is an error -- for the REFORM line, whose contest has no
+    anchor, silently dropping a re-named sheet would shrink the CSV with zero
+    hard-failures.
     """
     import openpyxl
     sheets = list(cfg.engine_opts["jefferson_sheets"])
+    parties = cfg.engine_opts.get("jefferson_parties") or {}
     wb = openpyxl.load_workbook(cfg.resolve_source(), data_only=True)
     by_stripped = {sn.strip(): sn for sn in wb.sheetnames}
     out: list[list] = []
     for want in sheets:
         real = by_stripped.get(want.strip())
         if real is None:
-            continue
-        out.extend(_read_jefferson_sheet(wb[real], want.strip()))
+            raise ValueError(
+                f"{cfg.slug}: sheet {want.strip()!r} (jefferson_sheets) not "
+                f"found in {cfg.resolve_source().name}; "
+                f"sheets: {sorted(wb.sheetnames)}")
+        out.extend(_read_jefferson_sheet(
+            wb[real], want.strip(),
+            bool(cfg.engine_opts.get("jefferson_tvc_includes_nonvotes")),
+            parties.get(want.strip())))
     return out
 
 
-def _read_jefferson_sheet(ws, title):
-    """Parse one Jefferson canvass sheet into synthesized long-format rows."""
+def _read_jefferson_sheet(ws, title, tvc_includes_nonvotes=False,
+                          party=None):
+    """Parse one Jefferson canvass sheet into synthesized long-format rows.
+
+    ``'*'`` cells (NTS prints them where a breakdown is suppressed / not
+    stated) are treated as absent -- a guarded int-pick, never ``to_int``
+    (which would read the asterisk as 0).  When ``tvc_includes_nonvotes`` is
+    set (2018 federal workbook), the Blanks and Voids columns are emitted as
+    synthetic ``blank`` / ``void`` rows (the config maps those ballot labels
+    to under/over) because that workbook's 'Total Votes Cast' counts them;
+    the default layout's TVC excludes blanks/voids, so nothing is emitted.
+    """
     import datetime
     rows = [list(r) for r in ws.iter_rows(values_only=True)]
-    ed_header = next(i for i, r in enumerate(rows)
-                     if r and r[0] is not None and str(r[0]).strip() == "ED")
+    ed_header = next((i for i, r in enumerate(rows)
+                      if r and r[0] is not None and str(r[0]).strip() == "ED"), None)
+    if ed_header is None:
+        raise ValueError(f"sheet {title!r}: no 'ED' header row")
     h0 = rows[0]
-    total_col = next(i for i, v in enumerate(h0)
-                     if v and "Total Votes Cast" in str(v))
+    total_col = next((i for i, v in enumerate(h0)
+                      if v and "Total Votes Cast" in str(v)), None)
+    if total_col is None:
+        raise ValueError(f"sheet {title!r}: no 'Total Votes Cast' column")
     cands = [i for i, v in enumerate(h0)
              if v and i >= 7 and not any(
                  t in str(v) for t in ("Write-in", "Blanks", "Voids",
                                        "Total", "Turnout", "Registration"))]
     wi = [i for i, v in enumerate(h0) if v and str(v).strip() == "Write-ins"]
+    blanks = [i for i, v in enumerate(h0) if v and str(v).strip() == "Blanks"]
+    voids = [i for i, v in enumerate(h0) if v and str(v).strip() == "Voids"]
+
+    def num(v):
+        return int(v) if isinstance(v, (int, float)) else None
+
     out: list[list] = []
     for r in rows[ed_header + 2:]:
         if not r or r[0] is None or r[total_col] is None:
@@ -627,18 +659,86 @@ def _read_jefferson_sheet(ws, title):
             c0 = "%d/%d" % (c0.month, c0.day)  # Excel date-corrupted 'M/D ED'
         else:
             c0 = str(c0).strip()
-        out.append([c0, title, None, "Total Votes Cast", None, None,
-                    to_int(r[total_col]) if r[total_col] is not None else None])
+        out.append([c0, title, None, "Total Votes Cast", None, party,
+                    num(r[total_col])])
         for ci in cands:
-            v = r[ci + 3]
+            v = num(r[ci + 3])
             if v is None:
-                continue  # choice breakdown absent (Suppressed in the engine)
-            out.append([c0, title, None, _s(h0[ci]).strip(), None, None,
-                        to_int(v)])
+                continue  # '*' or blank: choice breakdown not stated
+            out.append([c0, title, None, _s(h0[ci]).strip(), None, party, v])
         if wi:
-            v = r[wi[0] + 3]
-            out.append([c0, title, None, "Write-in", None, None,
-                        to_int(v) if v is not None else None])
+            v = num(r[wi[0] + 3])
+            if v:  # zero write-ins omitted, so they cannot mask Suppressed
+                out.append([c0, title, None, "Write-in", None, party, v])
+        if tvc_includes_nonvotes:
+            if blanks:
+                v = num(r[blanks[0] + 3])
+                if v:
+                    out.append([c0, title, None, "blank", None, None, v])
+            if voids:
+                v = num(r[voids[0] + 3])
+                if v:
+                    out.append([c0, title, None, "void", None, None, v])
+    return out
+
+
+def _read_pdf_sovc(cfg):
+    """Read ruled SOVC-style PDFs whose pages come out of ``pdfplumber.find_tables``
+    as one clean table (Dutchess/Cattaraugus 2018 federal primary).
+
+    ``engine_opts['sovc_pdf_tables']``: one spec per kept table --
+
+      page            pdfplumber page index
+      table           which find_tables() hit on that page (default 0)
+      office          synthetic office cell (the config's office_map
+                      canonicalizes + parties it, e.g. ``'U.S. House 19 (DEM)'``)
+      party           optional explicit party code (overrides title suffix)
+      cands           candidate names, positional over the candidate range
+      cols            {precinct, cands=(start, end), wi, total,
+                       under=None, over=None}  -- row indices, ED in col 0
+
+    Rows named Sub-total / TOTAL / Cumulative (and the column-header rows)
+    are skipped; the first two rows are always the header.  Absent cells are
+    passed through raw so the engine's suppression logic applies.
+    """
+    import pdfplumber
+    out: list[list] = []
+    with pdfplumber.open(cfg.resolve_source()) as doc:
+        for spec in cfg.engine_opts["sovc_pdf_tables"]:
+            pg = doc.pages[spec["page"]]
+            data = pg.find_tables()[spec.get("table", 0)].extract()
+            cols = spec["cols"]
+            cs, ce = cols["cands"]
+            if spec.get("cands") and (ce - cs) != len(spec["cands"]):
+                raise ValueError(
+                    f"{cfg.slug}: sovc_pdf spec {spec.get('office')!r} page "
+                    f"{spec['page']}: candidate range ({cs},{ce}) does not "
+                    f"match {len(spec['cands'])} configured names")
+            for r in data[1:]:
+                if not r or len(r) <= max(cols["total"], ce - 1, cs):
+                    continue
+                name = _s(r[0]) if r[0] is not None else ""
+                if not name:
+                    continue
+                tot = _s(r[cols["total"]])
+                if not tot.replace(",", "").isdigit():
+                    continue  # header row ('ELECTION DISTRICT') / junk col row
+                if name.lower() in ("sub-total", "total", "cumulative"):
+                    continue
+                out.append([name, spec["office"], None, "Total Votes Cast",
+                            None, spec.get("party") or "", r[cols["total"]]])
+                for ci, cand in enumerate(spec["cands"]):
+                    out.append([name, spec["office"], None, cand, None,
+                                spec.get("party") or "", r[cs + ci]])
+                if cols.get("wi") is not None:
+                    out.append([name, spec["office"], None, "Write-in", None,
+                                spec.get("party") or "", r[cols["wi"]]])
+                if cols.get("under") is not None:
+                    out.append([name, spec["office"], None, "Under Votes",
+                                None, "", r[cols["under"]]])
+                if cols.get("over") is not None:
+                    out.append([name, spec["office"], None, "Over Votes",
+                                None, "", r[cols["over"]]])
     return out
 
 
@@ -3199,6 +3299,9 @@ def parse(cfg: CountyConfig) -> ParseResult:
         header = None
     elif reader == "jefferson":
         body = _read_jefferson(cfg)
+        header = None
+    elif reader == "pdf_sovc":
+        body = _read_pdf_sovc(cfg)
         header = None
     elif reader == "zip_wide":
         body = _read_zip_wide(cfg)
