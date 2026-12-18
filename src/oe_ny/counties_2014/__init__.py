@@ -1,0 +1,49 @@
+"""Registry of 2014 primary per-county configs: slug -> CountyConfig.
+
+Mirrors ``counties_2024``.  Each county lives in its own module exposing a
+module-level ``CONFIG``; new counties are added to ``_MODULES`` below.  2014
+ran two primaries -- federal (20140624) and state (20140909).  The
+state-primary module keeps the bare slug; a county module for the June
+federal primary carries ``KEY_SUFFIX = "@20140624"``.  Sources sit directly
+under ``<sources>/2014/``, so configs pass explicit ``source`` paths.
+"""
+from __future__ import annotations
+
+import importlib
+
+from ..model import CountyConfig
+
+_MODULES = [
+    # state primary (20140909)
+    "chautauqua",  # certified blocks XLSX (cert_blocks reader)
+    "cortland",  # certified blocks XLS (cert_blocks reader)
+    "seneca",  # certified blocks XLSX (cert_blocks reader)
+    "rensselaer",  # certified blocks XLS (cert_blocks reader)
+    # federal primary (20140624)
+    "cortland_fed",  # certified blocks XLS (cert_blocks reader)
+    "hamilton_fed",  # certified blocks XLSX (cert_blocks reader)
+]
+
+
+def _load() -> dict[str, CountyConfig]:
+    out: dict[str, CountyConfig] = {}
+    for name in _MODULES:
+        try:
+            mod = importlib.import_module(f".{name}", __name__)
+        except ModuleNotFoundError:
+            continue
+        cfg = getattr(mod, "CONFIG", None)
+        if cfg is not None:
+            out[cfg.slug + getattr(mod, "KEY_SUFFIX", "")] = cfg
+    return out
+
+
+def all_configs() -> dict[str, CountyConfig]:
+    return _load()
+
+
+def get(slug: str) -> CountyConfig:
+    cfgs = _load()
+    if slug not in cfgs:
+        raise KeyError(f"no config for county slug {slug!r}")
+    return cfgs[slug]

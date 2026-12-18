@@ -742,6 +742,126 @@ def _read_pdf_sovc(cfg):
     return out
 
 
+def _read_cert_blocks(cfg):
+    """Read the 2014-era "certified blocks" XLSX/XLS county workbooks
+    (Chautauqua / Cortland / Hamilton / Rensselaer / Seneca style): several
+    contests stacked in one sheet, candidates as columns, precinct labels in
+    col 0 (or in a later col with a leading band col, Cortland).
+
+    ``engine_opts['cert_blocks']``: list of block specs; each spec is iterated
+    over the sheet independently, so stacked contests sharing a header row
+    (Cortland's Governor at col 2, Lieutenant Governor at col 10) each give
+    their own ``title_col``::
+
+        sheet       sheet name
+        title       block-title text; the block starts at the row whose
+                    ``title_col`` (default 0) begins with it
+        title_col   column holding the office title
+        end         precinct-label (case-fold, startswith) ending the block
+                    ('TOTAL VOTES' / 'Total' / 'GRAND TOTAL' / 'COUNTY
+                    TOTALS'); sheets without one run to the end
+        office      synthetic office cell (config office_map canonicalizes)
+        party       party code for the contest's rows
+        cands       positional candidate names over ``cols['cands']``
+        cols        {precinct, cands=(a, b), total=N|None (synthesized as
+                    cand+wi votes when absent), wi=N|None, under=N|None,
+                    over=N|None, lump=N|None (combined Blank/Void, emitted
+                    as Under Votes -- primary voids are negligible)}
+
+    Subtotal rows ('TOTAL', 'CITY TOTALS', ...) and rows without a full
+    numeric candidate row (embedded headers) are skipped; the config's
+    anchors carry the county totals.
+    """
+    import pandas as pd
+    out: list[list] = []
+    cache: dict[object, list] = {}
+
+    def rows_for(sheet):
+        if sheet not in cache:
+            path = str(cfg.resolve_source())
+            engine = "calamine" if path.lower().endswith(".xls") else None
+            df = pd.read_excel(path, header=None, sheet_name=sheet,
+                               engine=engine).fillna("")
+            cache[sheet] = [list(r) for r in df.itertuples(index=False)]
+        return cache[sheet]
+
+    for spec in cfg.engine_opts["cert_blocks"]:
+        cols = spec["cols"]
+        cs, ce = cols["cands"]
+        if spec.get("cands") and (ce - cs) != len(spec["cands"]):
+            raise ValueError(
+                f"{cfg.slug}: cert_blocks spec {spec['office']!r}: candidate "
+                f"range {(cs, ce)} != {len(spec['cands'])} names")
+        title = spec["title"].lower()
+        tcol = spec.get("title_col", 0)
+        ends = tuple(e.lower() for e in spec.get("end", ()))
+        pcol = cols["precinct"]
+        in_block = False
+        for row in rows_for(spec["sheet"]):
+            c_title = str(row[tcol]).strip() if tcol < len(row) else ""
+            if not in_block:
+                if c_title.lower().startswith(title):
+                    in_block = True
+                continue
+            prec = " ".join(str(row[pcol]).split()) if pcol < len(row) else ""
+            low = prec.lower()
+            if any(e and low.startswith(e) for e in ends):
+                in_block = False
+                continue
+            if (low in _CERT_TOTAL_LABELS or low.endswith("totals")
+                    or low.startswith("total ")):
+                continue  # town/city/county subtotal inside the block
+            if not prec:
+                continue
+            votes = []
+            for ci in range(cs, ce):
+                val = _cert_num(row[ci]) if ci < len(row) else None
+                if val is None:
+                    break
+                votes.append(val)
+            if len(votes) != ce - cs:
+                continue  # blank / embedded header fragment
+            party = spec["party"]
+            if cols.get("total") is not None and cols["total"] < len(row):
+                total = _cert_num(row[cols["total"]])
+            else:
+                total = sum(votes)
+                if cols.get("wi") is not None and cols["wi"] < len(row):
+                    total += _cert_num(row[cols["wi"]]) or 0
+            out.append([prec, spec["office"], None, "Total Votes Cast",
+                        None, party, total])
+            for ci, cand in enumerate(spec["cands"]):
+                out.append([prec, spec["office"], None, cand, None,
+                            party, votes[ci]])
+            if cols.get("wi") is not None and cols["wi"] < len(row):
+                wv = _cert_num(row[cols["wi"]])
+                if wv:
+                    out.append([prec, spec["office"], None, "Write-in",
+                                None, party, wv])
+            for kind, key in (("Under Votes", "lump"), ("Under Votes", "under"),
+                              ("Over Votes", "over")):
+                if cols.get(key) is not None and cols[key] < len(row):
+                    val = _cert_num(row[cols[key]])
+                    if val:
+                        out.append([prec, spec["office"], None, kind,
+                                    None, "", val])
+    return out
+
+
+_CERT_TOTAL_LABELS = {"total", "totals", "total votes", "grand total"}
+
+
+def _cert_num(v):
+    """Numeric cell -> int; text/blank -> None.  Guards against reading
+    header fragments as 0 votes."""
+    if v is None:
+        return None
+    if isinstance(v, (int, float)):
+        return int(v)
+    s = str(v).replace(",", "").strip()
+    return int(s) if s.lstrip("-").isdigit() else None
+
+
 def _read_zip_wide(cfg):
     """Read Monroe-style reports: a zip of one-XLSX-per-contest, flat precinct
     rows with candidates as columns and explicit WI/OV/UV columns.
@@ -874,16 +994,29 @@ def _read_html_wide(cfg):
                       non-precinct write-in lists carry no ED-level data, and
                       a county-total-only contest is dropped rather than
                       mis-emitted as a precinct.
+      title_tag       tag holding the contest title directly before the
+                      table (default 'h2'; Cayuga's 2014 pages use '<p>')
+      no_thead        tables whose header row is the first plain ``<tr>``
+                      rather than a real ``<thead>/<tbody>`` (Cayuga style)
     """
     import re
     text = open(cfg.resolve_source(), encoding="utf-8",
                 errors="replace").read()
     drop = {re.sub(r"\s+", " ", t).strip()
             for t in (cfg.engine_opts.get("drop_contests") or [])}
+    title_tag = cfg.engine_opts.get("title_tag", "h2")
+    no_thead = bool(cfg.engine_opts.get("no_thead"))
     _PREC_LABELS = {"ed", "precinct", "election district"}
     out: list[list] = []
-    for m in re.finditer(r"<h2[^>]*>(.*?)</h2>\s*(?:<p>)?\s*<table[^>]*>"
-                         r"(.*?)</table>", text, re.S):
+    # tempered: the title text may carry inner tags (2026 anchors, e.g.
+    # '<h2><a name="X"></a>Contest</h2>') but must not runaway across a row
+    # or table boundary into the next contest
+    _TITLE_BODY = r"((?:(?!</table[^>]*>|<tr[ >]).)*?)"
+    for m in re.finditer(r"<%s[^>]*>%s</%s>\s*(?:<p>)?\s*<table[^>]*>"
+                         r"(.*?)</table>" % (re.escape(title_tag),
+                                             _TITLE_BODY,
+                                             re.escape(title_tag)),
+                         text, re.S):
         raw_title = re.sub(r"\s+", " ", m.group(1)).strip()
         if raw_title in drop:
             continue
@@ -893,10 +1026,25 @@ def _read_html_wide(cfg):
         table = m.group(2)
         thead = re.search(r"<thead>(.*?)</thead>", table, re.S)
         tbody = re.search(r"<tbody>(.*?)</tbody>", table, re.S)
+        if no_thead and (not thead or not tbody):
+            # the title table and any untagged table share the page; treat
+            # the first full <tr> as the header and the rest as body rows
+            # only when the table's first header cell is the precinct label
+            row_matches = list(re.finditer(r"<tr[^>]*>.*?</tr>", table, re.S))
+            if len(row_matches) < 2:
+                continue
+            hdr_cells = re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>",
+                                   row_matches[0].group(0), re.S)
+            if not hdr_cells or _clean_html_text(hdr_cells[0]).lower() \
+                    not in _PREC_LABELS:
+                continue
+            thead = row_matches[0].group(0)
+            tbody = "".join(r.group(0) for r in row_matches[1:])
         if not thead or not tbody:
             continue
+        thead_text = thead.group(1) if hasattr(thead, "group") else thead
         ths = [x for x in re.findall(r"<(?:th|td)[^>]*>(.*?)</(?:th|td)>",
-                                     thead.group(1), re.S)]
+                                     thead_text, re.S)]
         colspec: list[tuple[str, str]] = []  # (label, party_code); "__wi__" = write-in
         contest_party = ""
         for th in ths:
@@ -928,7 +1076,8 @@ def _read_html_wide(cfg):
             if code and not contest_party:
                 contest_party = code
             colspec.append((name, code))
-        for tr in re.findall(r"<tr>(.*?)</tr>", tbody.group(1), re.S):
+        tbody_text = tbody.group(1) if hasattr(tbody, "group") else tbody
+        for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", tbody_text, re.S):
             # first cell may be a <td> (2026) or <th scope="row"> (2018)
             cells = re.findall(r"<(?:td|th)[^>]*>(.*?)</(?:td|th)>", tr, re.S)
             if len(cells) < 2:
@@ -3302,6 +3451,9 @@ def parse(cfg: CountyConfig) -> ParseResult:
         header = None
     elif reader == "pdf_sovc":
         body = _read_pdf_sovc(cfg)
+        header = None
+    elif reader == "cert_blocks":
+        body = _read_cert_blocks(cfg)
         header = None
     elif reader == "zip_wide":
         body = _read_zip_wide(cfg)
