@@ -993,7 +993,12 @@ def _nts_tie_out(slug, ed_sums, ward_cols, ward_vals, layout, anchors):
     diffs = []
     for i, col in enumerate(anchors):
         got = ed_sums.get(col, 0)
-        idx = ward_cols.index(col) if col in ward_cols else None
+        # the ward row's own x1s may differ from the clustered anchor by a
+        # rounding step -- match within tolerance, not by exact value
+        wcol = min(ward_cols, key=lambda c: abs(c - col)) \
+            if ward_cols else None
+        idx = ward_cols.index(wcol) if wcol is not None \
+            and abs(wcol - col) <= 8 else None
         want = ward_vals[idx] if idx is not None and idx < len(ward_vals) \
             else 0
         if got != want:
