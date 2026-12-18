@@ -682,63 +682,173 @@ def _read_jefferson_sheet(ws, title, tvc_includes_nonvotes=False,
     return out
 
 
+def _sovc_sources(cfg):
+    """Sources list for the sovc/pdf_lines readers: engine_opts
+    ``sovc_pdf_sources`` (list) or the single configured ``source``."""
+    return list(cfg.engine_opts.get("sovc_pdf_sources") or [cfg.resolve_source()])
+
+
 def _read_pdf_sovc(cfg):
-    """Read ruled SOVC-style PDFs whose pages come out of ``pdfplumber.find_tables``
-    as one clean table (Dutchess/Cattaraugus 2018 federal primary).
+    """Read ruled SOVC-style PDFs whose pages come out of
+    ``pdfplumber.find_tables`` as one clean table (Dutchess/Cattaraugus
+    2014-2018 style).
 
     ``engine_opts['sovc_pdf_tables']``: one spec per kept table --
 
-      page            pdfplumber page index
-      table           which find_tables() hit on that page (default 0)
+      page(s)         page index, or list of indices (Steuben's contests span
+                      two pages of identical tables)
+      table           which find_tables() hit on each page (default 0)
       office          synthetic office cell (the config's office_map
                       canonicalizes + parties it, e.g. ``'U.S. House 19 (DEM)'``)
       party           optional explicit party code (overrides title suffix)
       cands           candidate names, positional over the candidate range
-      cols            {precinct, cands=(start, end), wi, total,
+      cols            {precinct: 0, cands=(start, end), wi, total,
                        under=None, over=None}  -- row indices, ED in col 0
+      skip_labels     extra precinct labels to drop (town-total rows whose
+                      cells are numeric, 'TOWN TOTAL', ...)
 
-    Rows named Sub-total / TOTAL / Cumulative (and the column-header rows)
-    are skipped; the first two rows are always the header.  Absent cells are
-    passed through raw so the engine's suppression logic applies.
+    Rows named Sub-total / TOTAL / Cumulative and the header rows are
+    skipped; rows whose 'total' cell is not numeric (title/spans) are
+    skipped.  Absent cells pass through raw so the engine's suppression
+    logic applies.
     """
     import pdfplumber
+    sources = _sovc_sources(cfg)
     out: list[list] = []
-    with pdfplumber.open(cfg.resolve_source()) as doc:
-        for spec in cfg.engine_opts["sovc_pdf_tables"]:
-            pg = doc.pages[spec["page"]]
-            data = pg.find_tables()[spec.get("table", 0)].extract()
-            cols = spec["cols"]
-            cs, ce = cols["cands"]
-            if spec.get("cands") and (ce - cs) != len(spec["cands"]):
-                raise ValueError(
-                    f"{cfg.slug}: sovc_pdf spec {spec.get('office')!r} page "
-                    f"{spec['page']}: candidate range ({cs},{ce}) does not "
-                    f"match {len(spec['cands'])} configured names")
-            for r in data[1:]:
-                if not r or len(r) <= max(cols["total"], ce - 1, cs):
-                    continue
-                name = _s(r[0]) if r[0] is not None else ""
-                if not name:
-                    continue
-                tot = _s(r[cols["total"]])
-                if not tot.replace(",", "").isdigit():
-                    continue  # header row ('ELECTION DISTRICT') / junk col row
-                if name.lower() in ("sub-total", "total", "cumulative"):
-                    continue
-                out.append([name, spec["office"], None, "Total Votes Cast",
-                            None, spec.get("party") or "", r[cols["total"]]])
-                for ci, cand in enumerate(spec["cands"]):
-                    out.append([name, spec["office"], None, cand, None,
-                                spec.get("party") or "", r[cs + ci]])
-                if cols.get("wi") is not None:
-                    out.append([name, spec["office"], None, "Write-in", None,
-                                spec.get("party") or "", r[cols["wi"]]])
-                if cols.get("under") is not None:
-                    out.append([name, spec["office"], None, "Under Votes",
-                                None, "", r[cols["under"]]])
-                if cols.get("over") is not None:
-                    out.append([name, spec["office"], None, "Over Votes",
-                                None, "", r[cols["over"]]])
+    for spec in cfg.engine_opts["sovc_pdf_tables"]:
+        pages = spec["pages"] if "pages" in spec else [spec["page"]]
+        skip = set(spec.get("skip_labels") or ())
+        with pdfplumber.open(sources[spec.get("source", 0)]) as doc:
+            for pi in pages:
+                data = doc.pages[pi].find_tables()[spec.get("table", 0)]
+                data = data.extract()
+                cols = spec["cols"]
+                cs, ce = cols["cands"]
+                if spec.get("cands") and (ce - cs) != len(spec["cands"]):
+                    raise ValueError(
+                        f"{cfg.slug}: sovc_pdf spec {spec.get('office')!r} "
+                        f"page {pi}: candidate range ({cs},{ce}) does not "
+                        f"match {len(spec['cands'])} configured names")
+                for r in data[1:]:
+                    if not r or len(r) <= max(cols["total"], ce - 1, cs):
+                        continue
+                    name = _s(r[0]) if r[0] is not None else ""
+                    if not name:
+                        continue
+                    low = name.lower()
+                    if low.startswith("total") or low in skip:
+                        continue
+                    tot = _s(r[cols["total"]])
+                    if not tot.replace(",", "").isdigit():
+                        continue  # header row ('ELECTION DISTRICT') / junk row
+                    if low.endswith("total") or low in skip:
+                        continue
+                    out.append([name, spec["office"], None, "Total Votes Cast",
+                                None, spec.get("party") or "", r[cols["total"]]])
+                    for ci, cand in enumerate(spec["cands"]):
+                        out.append([name, spec["office"], None, cand, None,
+                                    spec.get("party") or "", r[cs + ci]])
+                    if cols.get("wi") is not None:
+                        out.append([name, spec["office"], None, "Write-in",
+                                    None, spec.get("party") or "",
+                                    r[cols["wi"]]])
+                    if cols.get("under") is not None:
+                        out.append([name, spec["office"], None, "Under Votes",
+                                    None, "", r[cols["under"]]])
+                    if cols.get("over") is not None:
+                        out.append([name, spec["office"], None, "Over Votes",
+                                    None, "", r[cols["over"]]])
+        for row in spec.get("fill") or []:
+            # EDs the source's own Total includes but never printed (dropped
+            # from a page): reconstructed by column arithmetic -- each
+            # candidate's value is forced by Total-minus-printed-rows.  The
+            # config documents the reconstruction; keep only when the
+            # corroboration is airtight.
+            prec = row["prec"]
+            out.append([prec, spec["office"], None, "Total Votes Cast",
+                        None, spec.get("party") or "", row["total"]])
+            for cand, v in zip(spec["cands"], row["cands"]):
+                out.append([prec, spec["office"], None, cand, None,
+                            spec.get("party") or "", v])
+            if row.get("wi"):
+                out.append([prec, spec["office"], None, "Write-in", None,
+                            spec.get("party") or "", row["wi"]])
+            if row.get("under"):
+                out.append([prec, spec["office"], None, "Under Votes",
+                            None, "", row["under"]])
+            if row.get("over"):
+                out.append([prec, spec["office"], None, "Over Votes",
+                            None, "", row["over"]])
+    return out
+
+
+def _read_pdf_lines(cfg):
+    """Read ruled-free line-oriented SOVC PDFs (Delaware's 2014 style:
+    "TOWN DIST. WHOLE # cands... BLANKS" rows, ED-continuation rows without
+    the town, and TOWN TOTAL subtotals).
+
+    ``engine_opts['pdf_line_tables']``: one spec per contest; each spec is
+    iterated over its (source, pages) independently::
+
+        source / pages  index into ``sovc_pdf_sources`` / pdf page(s)
+        office, party   synthetic office cell and row party
+        cands           candidate names (order = line columns)
+        skip_prefix     leading text (case-fold) of lines to drop entirely
+        blank_last      when True (Delaware: "Write-ins are included in
+                        blanks"), the trailing column is the Blank/Void lump
+                        and is emitted as Under Votes
+
+    Every data line ends in (dist, whole, cands..., trailing); a line whose
+    leading tokens are the previous town's name continues that town.  Header
+    lines have a non-numeric tail and are skipped; TOWN TOTAL / TOTAL
+    subtotals are skipped and the config's anchors carry the totals.
+    """
+    import pdfplumber
+    sources = _sovc_sources(cfg)
+    out: list[list] = []
+    for spec in cfg.engine_opts["pdf_line_tables"]:
+        cand_n = len(spec["cands"])
+        row_w = cand_n + 3  # dist, whole, cands..., blank
+        skip = tuple(p.lower() for p in spec.get("skip_prefix", ()))
+        party = spec["party"]
+        office = spec["office"]
+        blank_last = bool(spec.get("blank_last", True))
+        town = ""
+        with pdfplumber.open(sources[spec.get("source", 0)]) as doc:
+            pages = spec["pages"] if "pages" in spec else [spec["page"]]
+            for pi in pages:
+                for line in (doc.pages[pi].extract_text() or "").split("\n"):
+                    toks = line.split()
+                    if not toks:
+                        continue
+                    low = " ".join(toks).lower()
+                    if any(low.startswith(p) for p in skip):
+                        continue
+                    for k, tok in enumerate(toks):
+                        if not tok.replace("-", "").isdigit():
+                            continue
+                        # everything from k on must be numeric
+                        tail = toks[k:]
+                        if len(tail) != row_w or \
+                                any(not "".join(x).isdigit() for x in tail):
+                            break
+                        if not tok.lstrip("-").isdigit():
+                            break
+                        dist = int(tail[0])
+                        whole = int(tail[1])
+                        cands = [int(x) for x in tail[2:2 + cand_n]]
+                        blank = int(tail[-1]) if blank_last else 0
+                        town = " ".join(toks[:k]) or town
+                        prec = f"{town} {dist}".strip()
+                        out.append([prec, office, None, "Total Votes Cast",
+                                    None, party, whole])
+                        for cand, v in zip(spec["cands"], cands):
+                            out.append([prec, office, None, cand, None,
+                                        party, v])
+                        if blank_last and blank:
+                            out.append([prec, office, None, "Under Votes",
+                                        None, "", blank])
+                        break
     return out
 
 
@@ -3454,6 +3564,9 @@ def parse(cfg: CountyConfig) -> ParseResult:
         header = None
     elif reader == "cert_blocks":
         body = _read_cert_blocks(cfg)
+        header = None
+    elif reader == "pdf_lines":
+        body = _read_pdf_lines(cfg)
         header = None
     elif reader == "zip_wide":
         body = _read_zip_wide(cfg)
