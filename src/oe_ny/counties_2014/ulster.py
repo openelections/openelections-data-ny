@@ -9,9 +9,14 @@ printed COUNTY TOTAL row (Governor 4680/2018/186/105/10/6 = 7005,
 Lieutenant Governor 2178/4530/280/11/6) AND the certified statewide
 governor.csv line (Teachout 4680, Cuomo 2018, Credico 186).  The machine
 row and the Affidavit/Absentee row of each ED are merged into one per-ED
-row.  The PDF's later contests (Family Court Judge on three party lines
--- county-level -- and the write-in-only State Senate 46th GREEN line)
-are not yet transcribed.
+row.  The same transcription was later extended to the two remaining
+Ulster contests: Member of Assembly 101st District REP (Farber/Tenney;
+Affidavit rows merged, column sums = printed TOTAL 80/316 -> 396) and
+the write-in-only State Senate 46th GREEN line (write-in rows; column
+sums = printed TOTAL 39 write-ins + 3 blanks + 8 voids = 50; the source
+names the write-ins county-level only -- Tkacyk 36, Teachout 2,
+Craine 1 -- so per-ED rows carry a generic 'Write-in').  Family Court
+Judge on three party lines is county-level and not transcribed.
 """
 from ..model import CountyConfig, ParseResult
 
@@ -181,6 +186,48 @@ LT = [
 ]
 
 
+# precinct: (Farber, Tenney) -- AD-101 REP, Affidavit rows merged in
+AD101 = [
+    ('Denning 1', (1, 14)),
+    ('Denning 2', (0, 6)),
+    ('Hardenburgh 1,2', (3, 8)),      # machine (0,6) + Aff (3,2)
+    ('Shawangunk 1,2,6', (32, 72)),   # (29,65) + Aff (3,7)
+    ('Shawangunk 3,5,7', (14, 86)),   # (9,84) + Aff (5,2)
+    ('Shawangunk 4', (5, 23)),        # (3,22) + Aff (2,1)
+    ('Wawarsing 1,2,3,4,10', (9, 35)),  # (9,34) + Aff (0,1)
+    ('Wawarsing 5', (4, 18)),         # (4,14) + Aff (0,4)
+    ('Wawarsing 6', (1, 14)),         # (1,12) + Aff (0,2)
+    ('Wawarsing 7,8,9', (9, 28)),     # (8,22) + Aff (1,6)
+    ('Wawarsing 11', (0, 4)),         # (0,1) + Aff (0,3)
+    ('Wawarsing 12', (2, 8)),         # (2,7) + Aff (0,1)
+]
+
+# precinct: write-in votes -- State Senate 46 GRE (write-in-only line;
+# rows printing only Blanks/Voids carry none and are omitted)
+SEN46_GRE_WI = [
+    ('Kingston Ward 1-1,2,3', 1),
+    ('Kingston Ward 2-1,2', 4),
+    ('Kingston Ward 5-1,2,3', 1),
+    ('Kingston Ward 6-1', 1),
+    ('Kingston Ward 8-1,2,3', 3),
+    ('Esopus 1,2,5,6', 1),
+    ('Esopus 7', 3),
+    ('Hurley 1,3,5,7', 1),            # Affidavit/Absentee row (machine 0)
+    ('Hurley 2,4,6,8', 5),
+    ('Lloyd 1,7', 1),
+    ('Marbletown 1,7', 1),
+    ('Marbletown 4', 3),
+    ('Marbletown 6', 1),
+    ('Saugerties 1,2,3,4,14', 1),
+    ('Saugerties 5,9,15,16', 3),
+    ('Saugerties 6', 1),
+    ('Ulster 5,8,9,10', 2),
+    ('Woodstock 1,4,7,8', 2),
+    ('Woodstock 3,6', 1),
+    ('Woodstock 5,9', 3),
+]
+
+
 GOV_TOTALS = (4680, 2018, 186, 105, 10, 6)   # source & certified
 LT_TOTALS = (2178, 4530, 280, 11, 6)         # source
 
@@ -205,6 +252,16 @@ def parse(cfg):
                 rows.append((precinct, "Lieutenant Governor", "", party, name,
                              votes))
                 psum[("Lieutenant Governor", "", party)] += votes
+    for precinct, (far, ten) in AD101:
+        for name, votes in (("Christopher P. Farber", far),
+                            ("Claudia Tenney", ten)):
+            if votes:
+                rows.append((precinct, "Member of Assembly", "101", "REP",
+                             name, votes))
+                psum[("Member of Assembly", "101", "REP")] += votes
+    for precinct, wi in SEN46_GRE_WI:
+        wisum[("State Senate", "46")] += wi
+        rows.append((precinct, "State Senate", "46", "GRE", "Write-in", wi))
     prec_order = list(dict.fromkeys(r[0] for r in rows))
     res = ParseResult(rows=rows, prec_order=prec_order)
     res.psum = psum
@@ -213,8 +270,10 @@ def parse(cfg):
 
 
 _ANCHORS = {
-    ("Governor", "", "DEM"): 4680 + 2018 + 186,       # 6864 -- certified line
+    ("Governor", "", "DEM"): 4680 + 2018 + 186,       # 6884 -- certified line
     ("Lieutenant Governor", "", "DEM"): 2178 + 4530,  # 6708
+    ("Member of Assembly", "101", "REP"): 80 + 316,   # 396 -- source TOTAL
+    ("State Senate", "46", "_WI"): 39,                # source TOTAL write-ins
 }
 
 CONFIG = CountyConfig(
