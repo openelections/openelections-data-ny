@@ -48,7 +48,8 @@ OFFICE_MAP = {
 
 # Statewide/citywide offices with no real district -- the source's district key
 # is a marker like "NYC", not a district number, so it is blanked.
-DISTRICTLESS_OFFICES = {"Comptroller", "President", "U.S. Senate"}
+DISTRICTLESS_OFFICES = {"Comptroller", "President", "U.S. Senate",
+                        "Governor", "Lieutenant Governor", "Attorney General"}
 
 # NYC party name -> OpenElections code (matches oe_ny common.party_code).
 PARTY_MAP = {
@@ -90,12 +91,15 @@ def _party_code(party: str, unit: str) -> str:
 
 
 def _candidate(unit: str) -> str:
-    """Unit Name -> candidate, stripping a trailing '(Party)' parenthetical."""
+    """Unit Name -> candidate, stripping a trailing '(Party)' parenthetical and
+    collapsing internal whitespace runs (the BoE's PDF-exported CSVs carry
+    double spaces between initials, e.g. 'Yanna M.  Henriquez' -- the committed
+    borough CSVs are single-spaced, so --check only passes with the collapse)."""
     name = (unit or "").strip()
     m = _CAND_PAREN.match(name)
     if m:
-        return m.group(1).strip()
-    return name
+        name = m.group(1).strip()
+    return re.sub(r"\s+", " ", name)
 
 
 def parse_file(path):

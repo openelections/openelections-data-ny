@@ -101,6 +101,11 @@ PARTY_NORM: dict[str, str] = {
     "ECO": "ECO",
     "IND": "IND", "INDEPENDENCE": "IND",
     "LOCAL 607": "Local 607",
+    # minor lines carried by the 2018-era county sources
+    "REF": "REF", "REFORM": "REF", "REFORM PARTY": "REF",
+    "GRE": "GRE", "GREEN": "GRE", "GREEN PARTY": "GRE",
+    "WEP": "WEP", "WEP PARTY": "WEP", "WOMEN'S EQUALITY": "WEP",
+    "WOMENS EQUALITY": "WEP", "WOMEN EQUALITY": "WEP",
 }
 
 
