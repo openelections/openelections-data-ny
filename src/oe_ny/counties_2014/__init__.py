@@ -33,6 +33,7 @@ _MODULES = [
     "suffolk",  # CER fixed-width txt (suffolk_cer reader)
     "orleans",  # transposed town-columns XLS (orleans reader)
     "montgomery",  # image-transcribed SOVC PDF (literal table config)
+    "ulster",  # image-transcribed Gov+LtGov (literal table config)
     "chemung",  # Recanvass Report, bare ED rows (nts reader)
     "jefferson",  # Re-Canvas, bare ED rows (nts reader)
     # federal primary (20140624)
