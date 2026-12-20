@@ -21,10 +21,14 @@ WARDS/TOWNS column label plus DST number, emitted as '1ST WARD 1',
 'CLAY 19', etc., matching the general CSV's naming style.  The 14
 Governor write-ins (13 rows, no candidate names printed) are carried
 in wisum with a _WI anchor, following the Ulster convention; they are
-not emitted as rows.  The report's other contests are transcribed
-elsewhere/TODO: LT GOVERNOR-DEMOCRATIC (pages 6-10), SHERIFF-
-CONSERVATIVE (pages 14-19); CITY COURT JUDGE-DEMOCRATIC (pages 11-13)
-is a City of Syracuse contest and is dropped.
+not emitted as rows.  The report's LT GOVERNOR-DEMOCRATIC (pages 6-9)
+is transcribed the same way and verified the same way: its rows tie
+their whole-number column (all 177 rows), and the section's printed
+WARD TOTAL row (4135/2221/1422/7/485), TOWN TOTAL row
+(4563/2419/1790/15/339) and GRAND TOTAL row (8698/4640/3212/22/824)
+equal this table's sums exactly (county write-ins 22).  Remaining:
+SHERIFF-CONSERVATIVE (pages 14-19); CITY COURT JUDGE-DEMOCRATIC
+(pages 11-13) is a City of Syracuse contest and is dropped.
 """
 from ..model import CountyConfig, ParseResult
 from collections import defaultdict
@@ -131,11 +135,199 @@ VOTES = [
 ]
 
 
+LT = [
+
+# precinct: (Kathy C. Hochul, Timothy Wu, write-in)
+# -- Lt Governor-DEM, pages 6-9; every row ties its whole-number
+# column (B+C+D+Voids/Blanks = A), and the printed city WARD TOTAL
+# row (4135/2221/1422/7/485), TOWN TOTAL row (4563/2419/1790/15/339)
+# and GRAND TOTAL row (8698/4640/3212/22/824) equal the sums of this
+# table exactly.
+    ('1ST WARD 1', (42, 18, 0)),
+    ('1ST WARD 3', (24, 8, 0)),
+    ('1ST WARD 4', (12, 9, 0)),
+    ('2ND WARD 1', (12, 8, 0)),
+    ('2ND WARD 2', (15, 19, 0)),
+    ('3RD WARD 1', (18, 6, 0)),
+    ('3RD WARD 3', (43, 25, 0)),
+    ('4TH WARD 1', (34, 20, 0)),
+    ('4TH WARD 4', (41, 31, 0)),
+    ('4TH WARD 5', (44, 41, 0)),
+    ('4TH WARD 8', (55, 33, 0)),
+    ('4TH WARD 9', (64, 45, 0)),
+    ('5TH WARD 1', (26, 22, 0)),
+    ('5TH WARD 2', (25, 15, 0)),
+    ('6TH WARD 1', (41, 28, 0)),
+    ('6TH WARD 2', (11, 8, 0)),
+    ('6TH WARD 3', (38, 16, 0)),
+    ('7TH WARD 1', (50, 24, 0)),
+    ('8TH WARD 1', (26, 9, 0)),
+    ('8TH WARD 2', (40, 29, 0)),
+    ('9TH WARD 1', (13, 8, 0)),
+    ('9TH WARD 5', (20, 4, 0)),
+    ('10TH WARD 2', (15, 6, 0)),
+    ('11TH WARD 1', (7, 7, 0)),
+    ('11TH WARD 2', (26, 11, 1)),
+    ('11TH WARD 4', (82, 74, 0)),
+    ('11TH WARD 7', (59, 20, 2)),
+    ('12TH WARD 1', (43, 7, 0)),
+    ('12TH WARD 4', (51, 17, 0)),
+    ('13TH WARD 3', (37, 43, 1)),
+    ('13TH WARD 5', (33, 9, 0)),
+    ('13TH WARD 6', (47, 13, 0)),
+    ('13TH WARD 7', (73, 38, 0)),
+    ('13TH WARD 9', (43, 23, 0)),
+    ('14TH WARD 2', (19, 15, 0)),
+    ('14TH WARD 3', (40, 9, 0)),
+    ('14TH WARD 4', (55, 45, 0)),
+    ('14TH WARD 9', (69, 21, 0)),
+    ('15TH WARD 2', (28, 7, 0)),
+    ('16TH WARD 1', (4, 4, 0)),
+    ('16TH WARD 2', (62, 92, 0)),
+    ('16TH WARD 4', (30, 10, 1)),
+    ('17TH WARD 1', (83, 86, 1)),
+    ('17TH WARD 3', (30, 42, 0)),
+    ('17TH WARD 4', (30, 32, 0)),
+    ('17TH WARD 5', (31, 13, 0)),
+    ('17TH WARD 7', (148, 102, 1)),
+    ('17TH WARD 10', (70, 33, 0)),
+    ('17TH WARD 11', (17, 0, 0)),
+    ('17TH WARD 13', (121, 113, 0)),
+    ('17TH WARD 17', (28, 17, 0)),
+    ('18TH WARD 1', (28, 6, 0)),
+    ('18TH WARD 2', (26, 8, 0)),
+    ('19TH WARD 1', (37, 17, 0)),
+    ('19TH WARD 5', (13, 5, 0)),
+    ('19TH WARD 6', (42, 51, 0)),
+    ('CAMILLUS 1', (12, 8, 0)),
+    ('CAMILLUS 2', (14, 12, 0)),
+    ('CAMILLUS 3', (20, 11, 0)),
+    ('CAMILLUS 4', (25, 10, 0)),
+    ('CAMILLUS 5', (23, 12, 0)),
+    ('CAMILLUS 8', (37, 29, 0)),
+    ('CAMILLUS 13', (10, 10, 0)),
+    ('CAMILLUS 14', (12, 4, 0)),
+    ('CAMILLUS 15', (17, 14, 0)),
+    ('CICERO 1', (3, 5, 0)),
+    ('CICERO 2', (26, 14, 1)),
+    ('CICERO 3', (16, 1, 0)),
+    ('CICERO 4', (7, 5, 0)),
+    ('CICERO 5', (16, 6, 1)),
+    ('CICERO 9', (13, 7, 0)),
+    ('CICERO 12', (28, 13, 0)),
+    ('CICERO 13', (14, 9, 0)),
+    ('CICERO 15', (39, 21, 0)),
+    ('CICERO 18', (13, 10, 0)),
+    ('CICERO 19', (17, 14, 1)),
+    ('CLAY 2', (25, 8, 0)),
+    ('CLAY 3', (17, 13, 0)),
+    ('CLAY 4', (15, 14, 0)),
+    ('CLAY 5', (23, 20, 1)),
+    ('CLAY 6', (46, 25, 0)),
+    ('CLAY 8', (14, 11, 1)),
+    ('CLAY 9', (22, 14, 0)),
+    ('CLAY 10', (34, 22, 0)),
+    ('CLAY 12', (32, 17, 0)),
+    ('CLAY 14', (18, 11, 0)),
+    ('CLAY 15', (23, 17, 0)),
+    ('CLAY 16', (14, 8, 0)),
+    ('CLAY 19', (8, 2, 0)),
+    ('CLAY 23', (18, 7, 0)),
+    ('CLAY 28', (22, 13, 1)),
+    ('CLAY 40', (16, 3, 0)),
+    ('DEWITT 1', (22, 24, 0)),
+    ('DEWITT 2', (53, 58, 0)),
+    ('DEWITT 3', (43, 39, 0)),
+    ('DEWITT 4', (39, 35, 0)),
+    ('DEWITT 7', (12, 5, 0)),
+    ('DEWITT 9', (20, 11, 1)),
+    ('DEWITT 10', (38, 35, 1)),
+    ('DEWITT 12', (35, 16, 0)),
+    ('DEWITT 13', (16, 7, 0)),
+    ('DEWITT 14', (42, 22, 0)),
+    ('DEWITT 15', (15, 19, 0)),
+    ('DEWITT 19', (15, 16, 1)),
+    ('ELBRIDGE 1', (19, 8, 0)),
+    ('ELBRIDGE 2', (10, 11, 0)),
+    ('FABIUS 1', (14, 10, 0)),
+    ('GEDDES 1', (41, 18, 0)),
+    ('GEDDES 2', (13, 16, 0)),
+    ('GEDDES 5', (21, 13, 0)),
+    ('GEDDES 6', (29, 24, 0)),
+    ('GEDDES 9', (15, 2, 0)),
+    ('GEDDES 16', (23, 15, 0)),
+    ('LAFAYETTE 1', (9, 17, 0)),
+    ('LAFAYETTE 3', (10, 12, 0)),
+    ('LYSANDER 1', (11, 11, 0)),
+    ('LYSANDER 2', (10, 14, 0)),
+    ('LYSANDER 4', (19, 14, 0)),
+    ('LYSANDER 5', (11, 15, 0)),
+    ('LYSANDER 6', (19, 24, 0)),
+    ('LYSANDER 8', (16, 18, 0)),
+    ('LYSANDER 12', (16, 8, 0)),
+    ('LYSANDER 16', (13, 16, 0)),
+    ('MANLIUS 1', (11, 3, 1)),
+    ('MANLIUS 2', (12, 8, 0)),
+    ('MANLIUS 3', (10, 6, 0)),
+    ('MANLIUS 4', (27, 22, 0)),
+    ('MANLIUS 5', (16, 18, 1)),
+    ('MANLIUS 6', (28, 24, 2)),
+    ('MANLIUS 8', (41, 45, 0)),
+    ('MANLIUS 9', (37, 14, 0)),
+    ('MANLIUS 13', (13, 22, 0)),
+    ('MANLIUS 14', (18, 17, 0)),
+    ('MANLIUS 18', (27, 23, 0)),
+    ('MANLIUS 26', (41, 31, 0)),
+    ('MANLIUS 27', (11, 17, 0)),
+    ('MANLIUS 31', (16, 14, 0)),
+    ('MARCELLUS 1', (33, 27, 0)),
+    ('MARCELLUS 3', (21, 13, 0)),
+    ('ONONDAGA 1', (19, 6, 0)),
+    ('ONONDAGA 2', (11, 17, 0)),
+    ('ONONDAGA 3', (29, 20, 0)),
+    ('ONONDAGA 4', (25, 13, 0)),
+    ('ONONDAGA 5', (16, 16, 0)),
+    ('ONONDAGA 6', (5, 6, 0)),
+    ('ONONDAGA 9', (13, 11, 0)),
+    ('ONONDAGA 13', (23, 19, 0)),
+    ('ONONDAGA 15', (19, 17, 1)),
+    ('ONONDAGA 18', (15, 9, 0)),
+    ('OTISCO 1', (18, 13, 0)),
+    ('POMPEY 1', (10, 18, 1)),
+    ('POMPEY 3', (9, 21, 0)),
+    ('POMPEY 5', (9, 5, 0)),
+    ('SALINA 1', (22, 20, 0)),
+    ('SALINA 2', (23, 13, 0)),
+    ('SALINA 3', (17, 21, 0)),
+    ('SALINA 5', (17, 6, 0)),
+    ('SALINA 6', (16, 6, 0)),
+    ('SALINA 7', (30, 10, 0)),
+    ('SALINA 8', (13, 7, 0)),
+    ('SALINA 10', (19, 17, 0)),
+    ('SALINA 14', (7, 6, 0)),
+    ('SALINA 15', (20, 16, 0)),
+    ('SALINA 16', (19, 10, 0)),
+    ('SALINA 18', (11, 7, 0)),
+    ('SALINA 23', (30, 19, 0)),
+    ('SKANEATELES 1', (35, 38, 0)),
+    ('SKANEATELES 4', (29, 35, 0)),
+    ('SKANEATELES 5', (13, 10, 0)),
+    ('SPAFFORD 1', (15, 13, 0)),
+    ('TULLY 1', (24, 28, 0)),
+    ('VAN BUREN 1', (7, 3, 0)),
+    ('VAN BUREN 2', (11, 2, 0)),
+    ('VAN BUREN 4', (27, 9, 0)),
+    ('VAN BUREN 5', (12, 9, 0)),
+    ('VAN BUREN 6', (29, 10, 0)),
+    ('VAN BUREN 9', (12, 7, 0)),]
+
+
 def parse(cfg):
-    """Emit the Governor-DEM rows; write-ins stay in wisum."""
+    """Emit the Governor and Lt Governor DEM rows; write-ins stay in wisum."""
     rows = []
     psum = defaultdict(int)
     wisum = defaultdict(int)
+    lt_by_p = dict(LT)
     for precinct, (t, c, cr, wi) in VOTES:
         for name, votes in (("Zephyr R. Teachout", t),
                             ("Andrew M. Cuomo", c),
@@ -144,6 +336,14 @@ def parse(cfg):
                 rows.append((precinct, "Governor", "", "DEM", name, votes))
                 psum[("Governor", "", "DEM")] += votes
         wisum[("Governor", "")] += wi
+        h, wu, lwi = lt_by_p[precinct]
+        for name, votes in (("Kathy C. Hochul", h),
+                            ("Timothy Wu", wu)):
+            if votes:
+                rows.append((precinct, "Lieutenant Governor", "", "DEM",
+                             name, votes))
+                psum[("Lieutenant Governor", "", "DEM")] += votes
+        wisum[("Lieutenant Governor", "")] += lwi
     prec_order = list(dict.fromkeys(r[0] for r in rows))
     res = ParseResult(rows=rows, prec_order=prec_order)
     res.psum = psum
@@ -154,9 +354,12 @@ def parse(cfg):
 _ANCHORS = {
     ("Governor", "", "DEM"): 3680 + 4650 + 234,   # 8564 -- certified line
     ("Governor", "", "_WI"): 14,                  # printed county write-ins
+    ("Lieutenant Governor", "", "DEM"): 4640 + 3212,  # 7852 -- printed total
+    ("Lieutenant Governor", "", "_WI"): 22,       # printed county write-ins
 }
 
 CONFIG = CountyConfig(
+
     county="Onondaga",
     slug="onondaga",
     engine="primary",
