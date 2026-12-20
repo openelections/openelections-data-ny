@@ -1,0 +1,473 @@
+county,precinct,office,district,party,candidate,votes
+Onondaga,1ST WARD 1,Governor,,DEM,Andrew M. Cuomo,46
+Onondaga,1ST WARD 1,Governor,,DEM,Randy A. Credico,5
+Onondaga,1ST WARD 1,Governor,,DEM,Zephyr R. Teachout,16
+Onondaga,1ST WARD 3,Governor,,DEM,Andrew M. Cuomo,32
+Onondaga,1ST WARD 3,Governor,,DEM,Randy A. Credico,1
+Onondaga,1ST WARD 3,Governor,,DEM,Zephyr R. Teachout,3
+Onondaga,1ST WARD 4,Governor,,DEM,Andrew M. Cuomo,14
+Onondaga,1ST WARD 4,Governor,,DEM,Zephyr R. Teachout,7
+Onondaga,2ND WARD 1,Governor,,DEM,Andrew M. Cuomo,13
+Onondaga,2ND WARD 1,Governor,,DEM,Zephyr R. Teachout,9
+Onondaga,2ND WARD 2,Governor,,DEM,Andrew M. Cuomo,19
+Onondaga,2ND WARD 2,Governor,,DEM,Randy A. Credico,2
+Onondaga,2ND WARD 2,Governor,,DEM,Zephyr R. Teachout,15
+Onondaga,3RD WARD 1,Governor,,DEM,Andrew M. Cuomo,23
+Onondaga,3RD WARD 1,Governor,,DEM,Zephyr R. Teachout,5
+Onondaga,3RD WARD 3,Governor,,DEM,Andrew M. Cuomo,53
+Onondaga,3RD WARD 3,Governor,,DEM,Randy A. Credico,2
+Onondaga,3RD WARD 3,Governor,,DEM,Zephyr R. Teachout,22
+Onondaga,4TH WARD 1,Governor,,DEM,Andrew M. Cuomo,31
+Onondaga,4TH WARD 1,Governor,,DEM,Randy A. Credico,1
+Onondaga,4TH WARD 1,Governor,,DEM,Zephyr R. Teachout,27
+Onondaga,4TH WARD 4,Governor,,DEM,Andrew M. Cuomo,51
+Onondaga,4TH WARD 4,Governor,,DEM,Randy A. Credico,2
+Onondaga,4TH WARD 4,Governor,,DEM,Zephyr R. Teachout,28
+Onondaga,4TH WARD 5,Governor,,DEM,Andrew M. Cuomo,45
+Onondaga,4TH WARD 5,Governor,,DEM,Randy A. Credico,1
+Onondaga,4TH WARD 5,Governor,,DEM,Zephyr R. Teachout,51
+Onondaga,4TH WARD 8,Governor,,DEM,Andrew M. Cuomo,51
+Onondaga,4TH WARD 8,Governor,,DEM,Randy A. Credico,5
+Onondaga,4TH WARD 8,Governor,,DEM,Zephyr R. Teachout,40
+Onondaga,4TH WARD 9,Governor,,DEM,Andrew M. Cuomo,70
+Onondaga,4TH WARD 9,Governor,,DEM,Randy A. Credico,4
+Onondaga,4TH WARD 9,Governor,,DEM,Zephyr R. Teachout,48
+Onondaga,5TH WARD 1,Governor,,DEM,Andrew M. Cuomo,26
+Onondaga,5TH WARD 1,Governor,,DEM,Randy A. Credico,1
+Onondaga,5TH WARD 1,Governor,,DEM,Zephyr R. Teachout,25
+Onondaga,5TH WARD 2,Governor,,DEM,Andrew M. Cuomo,34
+Onondaga,5TH WARD 2,Governor,,DEM,Randy A. Credico,3
+Onondaga,5TH WARD 2,Governor,,DEM,Zephyr R. Teachout,12
+Onondaga,6TH WARD 1,Governor,,DEM,Andrew M. Cuomo,56
+Onondaga,6TH WARD 1,Governor,,DEM,Randy A. Credico,1
+Onondaga,6TH WARD 1,Governor,,DEM,Zephyr R. Teachout,19
+Onondaga,6TH WARD 2,Governor,,DEM,Andrew M. Cuomo,17
+Onondaga,6TH WARD 2,Governor,,DEM,Zephyr R. Teachout,7
+Onondaga,6TH WARD 3,Governor,,DEM,Andrew M. Cuomo,48
+Onondaga,6TH WARD 3,Governor,,DEM,Randy A. Credico,2
+Onondaga,6TH WARD 3,Governor,,DEM,Zephyr R. Teachout,8
+Onondaga,7TH WARD 1,Governor,,DEM,Andrew M. Cuomo,46
+Onondaga,7TH WARD 1,Governor,,DEM,Randy A. Credico,3
+Onondaga,7TH WARD 1,Governor,,DEM,Zephyr R. Teachout,28
+Onondaga,8TH WARD 1,Governor,,DEM,Andrew M. Cuomo,29
+Onondaga,8TH WARD 1,Governor,,DEM,Zephyr R. Teachout,8
+Onondaga,8TH WARD 2,Governor,,DEM,Andrew M. Cuomo,41
+Onondaga,8TH WARD 2,Governor,,DEM,Randy A. Credico,4
+Onondaga,8TH WARD 2,Governor,,DEM,Zephyr R. Teachout,34
+Onondaga,9TH WARD 1,Governor,,DEM,Andrew M. Cuomo,12
+Onondaga,9TH WARD 1,Governor,,DEM,Randy A. Credico,1
+Onondaga,9TH WARD 1,Governor,,DEM,Zephyr R. Teachout,8
+Onondaga,9TH WARD 5,Governor,,DEM,Andrew M. Cuomo,22
+Onondaga,9TH WARD 5,Governor,,DEM,Randy A. Credico,1
+Onondaga,9TH WARD 5,Governor,,DEM,Zephyr R. Teachout,1
+Onondaga,10TH WARD 2,Governor,,DEM,Andrew M. Cuomo,17
+Onondaga,10TH WARD 2,Governor,,DEM,Zephyr R. Teachout,6
+Onondaga,11TH WARD 1,Governor,,DEM,Andrew M. Cuomo,12
+Onondaga,11TH WARD 1,Governor,,DEM,Zephyr R. Teachout,4
+Onondaga,11TH WARD 2,Governor,,DEM,Andrew M. Cuomo,33
+Onondaga,11TH WARD 2,Governor,,DEM,Randy A. Credico,1
+Onondaga,11TH WARD 2,Governor,,DEM,Zephyr R. Teachout,8
+Onondaga,11TH WARD 4,Governor,,DEM,Andrew M. Cuomo,89
+Onondaga,11TH WARD 4,Governor,,DEM,Randy A. Credico,5
+Onondaga,11TH WARD 4,Governor,,DEM,Zephyr R. Teachout,85
+Onondaga,11TH WARD 7,Governor,,DEM,Andrew M. Cuomo,59
+Onondaga,11TH WARD 7,Governor,,DEM,Randy A. Credico,2
+Onondaga,11TH WARD 7,Governor,,DEM,Zephyr R. Teachout,24
+Onondaga,12TH WARD 1,Governor,,DEM,Andrew M. Cuomo,53
+Onondaga,12TH WARD 1,Governor,,DEM,Randy A. Credico,1
+Onondaga,12TH WARD 1,Governor,,DEM,Zephyr R. Teachout,4
+Onondaga,12TH WARD 4,Governor,,DEM,Andrew M. Cuomo,56
+Onondaga,12TH WARD 4,Governor,,DEM,Randy A. Credico,3
+Onondaga,12TH WARD 4,Governor,,DEM,Zephyr R. Teachout,15
+Onondaga,13TH WARD 3,Governor,,DEM,Andrew M. Cuomo,36
+Onondaga,13TH WARD 3,Governor,,DEM,Randy A. Credico,3
+Onondaga,13TH WARD 3,Governor,,DEM,Zephyr R. Teachout,52
+Onondaga,13TH WARD 5,Governor,,DEM,Andrew M. Cuomo,32
+Onondaga,13TH WARD 5,Governor,,DEM,Zephyr R. Teachout,18
+Onondaga,13TH WARD 6,Governor,,DEM,Andrew M. Cuomo,55
+Onondaga,13TH WARD 6,Governor,,DEM,Randy A. Credico,3
+Onondaga,13TH WARD 6,Governor,,DEM,Zephyr R. Teachout,9
+Onondaga,13TH WARD 7,Governor,,DEM,Andrew M. Cuomo,80
+Onondaga,13TH WARD 7,Governor,,DEM,Zephyr R. Teachout,35
+Onondaga,13TH WARD 9,Governor,,DEM,Andrew M. Cuomo,51
+Onondaga,13TH WARD 9,Governor,,DEM,Randy A. Credico,3
+Onondaga,13TH WARD 9,Governor,,DEM,Zephyr R. Teachout,16
+Onondaga,14TH WARD 2,Governor,,DEM,Andrew M. Cuomo,29
+Onondaga,14TH WARD 2,Governor,,DEM,Randy A. Credico,1
+Onondaga,14TH WARD 2,Governor,,DEM,Zephyr R. Teachout,10
+Onondaga,14TH WARD 3,Governor,,DEM,Andrew M. Cuomo,47
+Onondaga,14TH WARD 3,Governor,,DEM,Randy A. Credico,1
+Onondaga,14TH WARD 3,Governor,,DEM,Zephyr R. Teachout,8
+Onondaga,14TH WARD 4,Governor,,DEM,Andrew M. Cuomo,52
+Onondaga,14TH WARD 4,Governor,,DEM,Randy A. Credico,3
+Onondaga,14TH WARD 4,Governor,,DEM,Zephyr R. Teachout,60
+Onondaga,14TH WARD 9,Governor,,DEM,Andrew M. Cuomo,81
+Onondaga,14TH WARD 9,Governor,,DEM,Randy A. Credico,2
+Onondaga,14TH WARD 9,Governor,,DEM,Zephyr R. Teachout,22
+Onondaga,15TH WARD 2,Governor,,DEM,Andrew M. Cuomo,37
+Onondaga,15TH WARD 2,Governor,,DEM,Randy A. Credico,1
+Onondaga,16TH WARD 1,Governor,,DEM,Andrew M. Cuomo,3
+Onondaga,16TH WARD 1,Governor,,DEM,Zephyr R. Teachout,6
+Onondaga,16TH WARD 2,Governor,,DEM,Andrew M. Cuomo,59
+Onondaga,16TH WARD 2,Governor,,DEM,Randy A. Credico,1
+Onondaga,16TH WARD 2,Governor,,DEM,Zephyr R. Teachout,112
+Onondaga,16TH WARD 4,Governor,,DEM,Andrew M. Cuomo,49
+Onondaga,16TH WARD 4,Governor,,DEM,Zephyr R. Teachout,3
+Onondaga,17TH WARD 1,Governor,,DEM,Andrew M. Cuomo,82
+Onondaga,17TH WARD 1,Governor,,DEM,Randy A. Credico,3
+Onondaga,17TH WARD 1,Governor,,DEM,Zephyr R. Teachout,103
+Onondaga,17TH WARD 3,Governor,,DEM,Andrew M. Cuomo,32
+Onondaga,17TH WARD 3,Governor,,DEM,Randy A. Credico,1
+Onondaga,17TH WARD 3,Governor,,DEM,Zephyr R. Teachout,50
+Onondaga,17TH WARD 4,Governor,,DEM,Andrew M. Cuomo,41
+Onondaga,17TH WARD 4,Governor,,DEM,Randy A. Credico,2
+Onondaga,17TH WARD 4,Governor,,DEM,Zephyr R. Teachout,29
+Onondaga,17TH WARD 5,Governor,,DEM,Andrew M. Cuomo,33
+Onondaga,17TH WARD 5,Governor,,DEM,Randy A. Credico,3
+Onondaga,17TH WARD 5,Governor,,DEM,Zephyr R. Teachout,12
+Onondaga,17TH WARD 7,Governor,,DEM,Andrew M. Cuomo,132
+Onondaga,17TH WARD 7,Governor,,DEM,Randy A. Credico,3
+Onondaga,17TH WARD 7,Governor,,DEM,Zephyr R. Teachout,132
+Onondaga,17TH WARD 10,Governor,,DEM,Andrew M. Cuomo,90
+Onondaga,17TH WARD 10,Governor,,DEM,Randy A. Credico,3
+Onondaga,17TH WARD 10,Governor,,DEM,Zephyr R. Teachout,24
+Onondaga,17TH WARD 11,Governor,,DEM,Andrew M. Cuomo,20
+Onondaga,17TH WARD 11,Governor,,DEM,Zephyr R. Teachout,1
+Onondaga,17TH WARD 13,Governor,,DEM,Andrew M. Cuomo,114
+Onondaga,17TH WARD 13,Governor,,DEM,Randy A. Credico,3
+Onondaga,17TH WARD 13,Governor,,DEM,Zephyr R. Teachout,136
+Onondaga,17TH WARD 17,Governor,,DEM,Andrew M. Cuomo,29
+Onondaga,17TH WARD 17,Governor,,DEM,Randy A. Credico,2
+Onondaga,17TH WARD 17,Governor,,DEM,Zephyr R. Teachout,16
+Onondaga,18TH WARD 1,Governor,,DEM,Andrew M. Cuomo,33
+Onondaga,18TH WARD 1,Governor,,DEM,Randy A. Credico,5
+Onondaga,18TH WARD 1,Governor,,DEM,Zephyr R. Teachout,4
+Onondaga,18TH WARD 2,Governor,,DEM,Andrew M. Cuomo,38
+Onondaga,18TH WARD 2,Governor,,DEM,Randy A. Credico,1
+Onondaga,18TH WARD 2,Governor,,DEM,Zephyr R. Teachout,2
+Onondaga,19TH WARD 1,Governor,,DEM,Andrew M. Cuomo,54
+Onondaga,19TH WARD 1,Governor,,DEM,Randy A. Credico,3
+Onondaga,19TH WARD 1,Governor,,DEM,Zephyr R. Teachout,5
+Onondaga,19TH WARD 5,Governor,,DEM,Andrew M. Cuomo,19
+Onondaga,19TH WARD 5,Governor,,DEM,Randy A. Credico,1
+Onondaga,19TH WARD 5,Governor,,DEM,Zephyr R. Teachout,1
+Onondaga,19TH WARD 6,Governor,,DEM,Andrew M. Cuomo,43
+Onondaga,19TH WARD 6,Governor,,DEM,Randy A. Credico,2
+Onondaga,19TH WARD 6,Governor,,DEM,Zephyr R. Teachout,59
+Onondaga,CAMILLUS 1,Governor,,DEM,Andrew M. Cuomo,12
+Onondaga,CAMILLUS 1,Governor,,DEM,Zephyr R. Teachout,8
+Onondaga,CAMILLUS 2,Governor,,DEM,Andrew M. Cuomo,6
+Onondaga,CAMILLUS 2,Governor,,DEM,Zephyr R. Teachout,19
+Onondaga,CAMILLUS 3,Governor,,DEM,Andrew M. Cuomo,18
+Onondaga,CAMILLUS 3,Governor,,DEM,Randy A. Credico,1
+Onondaga,CAMILLUS 3,Governor,,DEM,Zephyr R. Teachout,13
+Onondaga,CAMILLUS 4,Governor,,DEM,Andrew M. Cuomo,26
+Onondaga,CAMILLUS 4,Governor,,DEM,Zephyr R. Teachout,14
+Onondaga,CAMILLUS 5,Governor,,DEM,Andrew M. Cuomo,25
+Onondaga,CAMILLUS 5,Governor,,DEM,Randy A. Credico,1
+Onondaga,CAMILLUS 5,Governor,,DEM,Zephyr R. Teachout,10
+Onondaga,CAMILLUS 8,Governor,,DEM,Andrew M. Cuomo,33
+Onondaga,CAMILLUS 8,Governor,,DEM,Randy A. Credico,3
+Onondaga,CAMILLUS 8,Governor,,DEM,Zephyr R. Teachout,35
+Onondaga,CAMILLUS 13,Governor,,DEM,Andrew M. Cuomo,8
+Onondaga,CAMILLUS 13,Governor,,DEM,Zephyr R. Teachout,15
+Onondaga,CAMILLUS 14,Governor,,DEM,Andrew M. Cuomo,11
+Onondaga,CAMILLUS 14,Governor,,DEM,Zephyr R. Teachout,5
+Onondaga,CAMILLUS 15,Governor,,DEM,Andrew M. Cuomo,17
+Onondaga,CAMILLUS 15,Governor,,DEM,Zephyr R. Teachout,15
+Onondaga,CICERO 1,Governor,,DEM,Andrew M. Cuomo,3
+Onondaga,CICERO 1,Governor,,DEM,Zephyr R. Teachout,5
+Onondaga,CICERO 2,Governor,,DEM,Andrew M. Cuomo,21
+Onondaga,CICERO 2,Governor,,DEM,Zephyr R. Teachout,18
+Onondaga,CICERO 3,Governor,,DEM,Andrew M. Cuomo,11
+Onondaga,CICERO 3,Governor,,DEM,Zephyr R. Teachout,7
+Onondaga,CICERO 4,Governor,,DEM,Andrew M. Cuomo,5
+Onondaga,CICERO 4,Governor,,DEM,Randy A. Credico,2
+Onondaga,CICERO 4,Governor,,DEM,Zephyr R. Teachout,7
+Onondaga,CICERO 5,Governor,,DEM,Andrew M. Cuomo,17
+Onondaga,CICERO 5,Governor,,DEM,Zephyr R. Teachout,8
+Onondaga,CICERO 9,Governor,,DEM,Andrew M. Cuomo,8
+Onondaga,CICERO 9,Governor,,DEM,Randy A. Credico,1
+Onondaga,CICERO 9,Governor,,DEM,Zephyr R. Teachout,14
+Onondaga,CICERO 12,Governor,,DEM,Andrew M. Cuomo,21
+Onondaga,CICERO 12,Governor,,DEM,Randy A. Credico,5
+Onondaga,CICERO 12,Governor,,DEM,Zephyr R. Teachout,21
+Onondaga,CICERO 13,Governor,,DEM,Andrew M. Cuomo,12
+Onondaga,CICERO 13,Governor,,DEM,Randy A. Credico,1
+Onondaga,CICERO 13,Governor,,DEM,Zephyr R. Teachout,14
+Onondaga,CICERO 15,Governor,,DEM,Andrew M. Cuomo,41
+Onondaga,CICERO 15,Governor,,DEM,Randy A. Credico,2
+Onondaga,CICERO 15,Governor,,DEM,Zephyr R. Teachout,19
+Onondaga,CICERO 18,Governor,,DEM,Andrew M. Cuomo,14
+Onondaga,CICERO 18,Governor,,DEM,Randy A. Credico,1
+Onondaga,CICERO 18,Governor,,DEM,Zephyr R. Teachout,8
+Onondaga,CICERO 19,Governor,,DEM,Andrew M. Cuomo,14
+Onondaga,CICERO 19,Governor,,DEM,Randy A. Credico,1
+Onondaga,CICERO 19,Governor,,DEM,Zephyr R. Teachout,18
+Onondaga,CLAY 2,Governor,,DEM,Andrew M. Cuomo,22
+Onondaga,CLAY 2,Governor,,DEM,Randy A. Credico,1
+Onondaga,CLAY 2,Governor,,DEM,Zephyr R. Teachout,13
+Onondaga,CLAY 3,Governor,,DEM,Andrew M. Cuomo,18
+Onondaga,CLAY 3,Governor,,DEM,Randy A. Credico,1
+Onondaga,CLAY 3,Governor,,DEM,Zephyr R. Teachout,15
+Onondaga,CLAY 4,Governor,,DEM,Andrew M. Cuomo,15
+Onondaga,CLAY 4,Governor,,DEM,Randy A. Credico,2
+Onondaga,CLAY 4,Governor,,DEM,Zephyr R. Teachout,14
+Onondaga,CLAY 5,Governor,,DEM,Andrew M. Cuomo,30
+Onondaga,CLAY 5,Governor,,DEM,Zephyr R. Teachout,19
+Onondaga,CLAY 6,Governor,,DEM,Andrew M. Cuomo,39
+Onondaga,CLAY 6,Governor,,DEM,Randy A. Credico,2
+Onondaga,CLAY 6,Governor,,DEM,Zephyr R. Teachout,33
+Onondaga,CLAY 8,Governor,,DEM,Andrew M. Cuomo,18
+Onondaga,CLAY 8,Governor,,DEM,Randy A. Credico,1
+Onondaga,CLAY 8,Governor,,DEM,Zephyr R. Teachout,10
+Onondaga,CLAY 9,Governor,,DEM,Andrew M. Cuomo,23
+Onondaga,CLAY 9,Governor,,DEM,Zephyr R. Teachout,15
+Onondaga,CLAY 10,Governor,,DEM,Andrew M. Cuomo,29
+Onondaga,CLAY 10,Governor,,DEM,Randy A. Credico,3
+Onondaga,CLAY 10,Governor,,DEM,Zephyr R. Teachout,25
+Onondaga,CLAY 12,Governor,,DEM,Andrew M. Cuomo,30
+Onondaga,CLAY 12,Governor,,DEM,Randy A. Credico,2
+Onondaga,CLAY 12,Governor,,DEM,Zephyr R. Teachout,20
+Onondaga,CLAY 14,Governor,,DEM,Andrew M. Cuomo,16
+Onondaga,CLAY 14,Governor,,DEM,Randy A. Credico,1
+Onondaga,CLAY 14,Governor,,DEM,Zephyr R. Teachout,14
+Onondaga,CLAY 15,Governor,,DEM,Andrew M. Cuomo,21
+Onondaga,CLAY 15,Governor,,DEM,Randy A. Credico,2
+Onondaga,CLAY 15,Governor,,DEM,Zephyr R. Teachout,21
+Onondaga,CLAY 16,Governor,,DEM,Andrew M. Cuomo,12
+Onondaga,CLAY 16,Governor,,DEM,Zephyr R. Teachout,11
+Onondaga,CLAY 19,Governor,,DEM,Andrew M. Cuomo,6
+Onondaga,CLAY 19,Governor,,DEM,Zephyr R. Teachout,4
+Onondaga,CLAY 23,Governor,,DEM,Andrew M. Cuomo,13
+Onondaga,CLAY 23,Governor,,DEM,Zephyr R. Teachout,12
+Onondaga,CLAY 28,Governor,,DEM,Andrew M. Cuomo,20
+Onondaga,CLAY 28,Governor,,DEM,Randy A. Credico,2
+Onondaga,CLAY 28,Governor,,DEM,Zephyr R. Teachout,17
+Onondaga,CLAY 40,Governor,,DEM,Andrew M. Cuomo,15
+Onondaga,CLAY 40,Governor,,DEM,Zephyr R. Teachout,8
+Onondaga,DEWITT 1,Governor,,DEM,Andrew M. Cuomo,16
+Onondaga,DEWITT 1,Governor,,DEM,Randy A. Credico,1
+Onondaga,DEWITT 1,Governor,,DEM,Zephyr R. Teachout,31
+Onondaga,DEWITT 2,Governor,,DEM,Andrew M. Cuomo,46
+Onondaga,DEWITT 2,Governor,,DEM,Randy A. Credico,3
+Onondaga,DEWITT 2,Governor,,DEM,Zephyr R. Teachout,69
+Onondaga,DEWITT 3,Governor,,DEM,Andrew M. Cuomo,33
+Onondaga,DEWITT 3,Governor,,DEM,Randy A. Credico,2
+Onondaga,DEWITT 3,Governor,,DEM,Zephyr R. Teachout,49
+Onondaga,DEWITT 4,Governor,,DEM,Andrew M. Cuomo,39
+Onondaga,DEWITT 4,Governor,,DEM,Zephyr R. Teachout,38
+Onondaga,DEWITT 7,Governor,,DEM,Andrew M. Cuomo,11
+Onondaga,DEWITT 7,Governor,,DEM,Randy A. Credico,1
+Onondaga,DEWITT 7,Governor,,DEM,Zephyr R. Teachout,6
+Onondaga,DEWITT 9,Governor,,DEM,Andrew M. Cuomo,24
+Onondaga,DEWITT 9,Governor,,DEM,Randy A. Credico,1
+Onondaga,DEWITT 9,Governor,,DEM,Zephyr R. Teachout,10
+Onondaga,DEWITT 10,Governor,,DEM,Andrew M. Cuomo,34
+Onondaga,DEWITT 10,Governor,,DEM,Randy A. Credico,2
+Onondaga,DEWITT 10,Governor,,DEM,Zephyr R. Teachout,42
+Onondaga,DEWITT 12,Governor,,DEM,Andrew M. Cuomo,28
+Onondaga,DEWITT 12,Governor,,DEM,Randy A. Credico,3
+Onondaga,DEWITT 12,Governor,,DEM,Zephyr R. Teachout,22
+Onondaga,DEWITT 13,Governor,,DEM,Andrew M. Cuomo,18
+Onondaga,DEWITT 13,Governor,,DEM,Zephyr R. Teachout,11
+Onondaga,DEWITT 14,Governor,,DEM,Andrew M. Cuomo,35
+Onondaga,DEWITT 14,Governor,,DEM,Randy A. Credico,4
+Onondaga,DEWITT 14,Governor,,DEM,Zephyr R. Teachout,35
+Onondaga,DEWITT 15,Governor,,DEM,Andrew M. Cuomo,15
+Onondaga,DEWITT 15,Governor,,DEM,Zephyr R. Teachout,19
+Onondaga,DEWITT 19,Governor,,DEM,Andrew M. Cuomo,16
+Onondaga,DEWITT 19,Governor,,DEM,Randy A. Credico,1
+Onondaga,DEWITT 19,Governor,,DEM,Zephyr R. Teachout,21
+Onondaga,ELBRIDGE 1,Governor,,DEM,Andrew M. Cuomo,16
+Onondaga,ELBRIDGE 1,Governor,,DEM,Randy A. Credico,1
+Onondaga,ELBRIDGE 1,Governor,,DEM,Zephyr R. Teachout,11
+Onondaga,ELBRIDGE 2,Governor,,DEM,Andrew M. Cuomo,8
+Onondaga,ELBRIDGE 2,Governor,,DEM,Randy A. Credico,1
+Onondaga,ELBRIDGE 2,Governor,,DEM,Zephyr R. Teachout,11
+Onondaga,FABIUS 1,Governor,,DEM,Andrew M. Cuomo,12
+Onondaga,FABIUS 1,Governor,,DEM,Randy A. Credico,1
+Onondaga,FABIUS 1,Governor,,DEM,Zephyr R. Teachout,15
+Onondaga,GEDDES 1,Governor,,DEM,Andrew M. Cuomo,30
+Onondaga,GEDDES 1,Governor,,DEM,Randy A. Credico,3
+Onondaga,GEDDES 1,Governor,,DEM,Zephyr R. Teachout,28
+Onondaga,GEDDES 2,Governor,,DEM,Andrew M. Cuomo,13
+Onondaga,GEDDES 2,Governor,,DEM,Randy A. Credico,1
+Onondaga,GEDDES 2,Governor,,DEM,Zephyr R. Teachout,19
+Onondaga,GEDDES 5,Governor,,DEM,Andrew M. Cuomo,18
+Onondaga,GEDDES 5,Governor,,DEM,Randy A. Credico,4
+Onondaga,GEDDES 5,Governor,,DEM,Zephyr R. Teachout,15
+Onondaga,GEDDES 6,Governor,,DEM,Andrew M. Cuomo,33
+Onondaga,GEDDES 6,Governor,,DEM,Randy A. Credico,2
+Onondaga,GEDDES 6,Governor,,DEM,Zephyr R. Teachout,24
+Onondaga,GEDDES 9,Governor,,DEM,Andrew M. Cuomo,7
+Onondaga,GEDDES 9,Governor,,DEM,Randy A. Credico,2
+Onondaga,GEDDES 9,Governor,,DEM,Zephyr R. Teachout,10
+Onondaga,GEDDES 16,Governor,,DEM,Andrew M. Cuomo,15
+Onondaga,GEDDES 16,Governor,,DEM,Randy A. Credico,2
+Onondaga,GEDDES 16,Governor,,DEM,Zephyr R. Teachout,22
+Onondaga,LAFAYETTE 1,Governor,,DEM,Andrew M. Cuomo,10
+Onondaga,LAFAYETTE 1,Governor,,DEM,Zephyr R. Teachout,16
+Onondaga,LAFAYETTE 3,Governor,,DEM,Andrew M. Cuomo,7
+Onondaga,LAFAYETTE 3,Governor,,DEM,Randy A. Credico,1
+Onondaga,LAFAYETTE 3,Governor,,DEM,Zephyr R. Teachout,15
+Onondaga,LYSANDER 1,Governor,,DEM,Andrew M. Cuomo,12
+Onondaga,LYSANDER 1,Governor,,DEM,Zephyr R. Teachout,10
+Onondaga,LYSANDER 2,Governor,,DEM,Andrew M. Cuomo,8
+Onondaga,LYSANDER 2,Governor,,DEM,Zephyr R. Teachout,16
+Onondaga,LYSANDER 4,Governor,,DEM,Andrew M. Cuomo,10
+Onondaga,LYSANDER 4,Governor,,DEM,Zephyr R. Teachout,23
+Onondaga,LYSANDER 5,Governor,,DEM,Andrew M. Cuomo,14
+Onondaga,LYSANDER 5,Governor,,DEM,Zephyr R. Teachout,18
+Onondaga,LYSANDER 6,Governor,,DEM,Andrew M. Cuomo,21
+Onondaga,LYSANDER 6,Governor,,DEM,Zephyr R. Teachout,24
+Onondaga,LYSANDER 8,Governor,,DEM,Andrew M. Cuomo,12
+Onondaga,LYSANDER 8,Governor,,DEM,Randy A. Credico,2
+Onondaga,LYSANDER 8,Governor,,DEM,Zephyr R. Teachout,22
+Onondaga,LYSANDER 12,Governor,,DEM,Andrew M. Cuomo,15
+Onondaga,LYSANDER 12,Governor,,DEM,Zephyr R. Teachout,12
+Onondaga,LYSANDER 16,Governor,,DEM,Andrew M. Cuomo,13
+Onondaga,LYSANDER 16,Governor,,DEM,Zephyr R. Teachout,19
+Onondaga,MANLIUS 1,Governor,,DEM,Andrew M. Cuomo,5
+Onondaga,MANLIUS 1,Governor,,DEM,Randy A. Credico,1
+Onondaga,MANLIUS 1,Governor,,DEM,Zephyr R. Teachout,8
+Onondaga,MANLIUS 2,Governor,,DEM,Andrew M. Cuomo,14
+Onondaga,MANLIUS 2,Governor,,DEM,Zephyr R. Teachout,8
+Onondaga,MANLIUS 3,Governor,,DEM,Andrew M. Cuomo,12
+Onondaga,MANLIUS 3,Governor,,DEM,Zephyr R. Teachout,4
+Onondaga,MANLIUS 4,Governor,,DEM,Andrew M. Cuomo,28
+Onondaga,MANLIUS 4,Governor,,DEM,Randy A. Credico,1
+Onondaga,MANLIUS 4,Governor,,DEM,Zephyr R. Teachout,21
+Onondaga,MANLIUS 5,Governor,,DEM,Andrew M. Cuomo,13
+Onondaga,MANLIUS 5,Governor,,DEM,Zephyr R. Teachout,25
+Onondaga,MANLIUS 6,Governor,,DEM,Andrew M. Cuomo,27
+Onondaga,MANLIUS 6,Governor,,DEM,Randy A. Credico,2
+Onondaga,MANLIUS 6,Governor,,DEM,Zephyr R. Teachout,27
+Onondaga,MANLIUS 8,Governor,,DEM,Andrew M. Cuomo,32
+Onondaga,MANLIUS 8,Governor,,DEM,Randy A. Credico,2
+Onondaga,MANLIUS 8,Governor,,DEM,Zephyr R. Teachout,53
+Onondaga,MANLIUS 9,Governor,,DEM,Andrew M. Cuomo,33
+Onondaga,MANLIUS 9,Governor,,DEM,Randy A. Credico,4
+Onondaga,MANLIUS 9,Governor,,DEM,Zephyr R. Teachout,14
+Onondaga,MANLIUS 13,Governor,,DEM,Andrew M. Cuomo,15
+Onondaga,MANLIUS 13,Governor,,DEM,Randy A. Credico,1
+Onondaga,MANLIUS 13,Governor,,DEM,Zephyr R. Teachout,20
+Onondaga,MANLIUS 14,Governor,,DEM,Andrew M. Cuomo,19
+Onondaga,MANLIUS 14,Governor,,DEM,Zephyr R. Teachout,18
+Onondaga,MANLIUS 18,Governor,,DEM,Andrew M. Cuomo,21
+Onondaga,MANLIUS 18,Governor,,DEM,Randy A. Credico,1
+Onondaga,MANLIUS 18,Governor,,DEM,Zephyr R. Teachout,29
+Onondaga,MANLIUS 26,Governor,,DEM,Andrew M. Cuomo,26
+Onondaga,MANLIUS 26,Governor,,DEM,Randy A. Credico,4
+Onondaga,MANLIUS 26,Governor,,DEM,Zephyr R. Teachout,46
+Onondaga,MANLIUS 27,Governor,,DEM,Andrew M. Cuomo,14
+Onondaga,MANLIUS 27,Governor,,DEM,Zephyr R. Teachout,17
+Onondaga,MANLIUS 31,Governor,,DEM,Andrew M. Cuomo,14
+Onondaga,MANLIUS 31,Governor,,DEM,Randy A. Credico,2
+Onondaga,MANLIUS 31,Governor,,DEM,Zephyr R. Teachout,14
+Onondaga,MARCELLUS 1,Governor,,DEM,Andrew M. Cuomo,21
+Onondaga,MARCELLUS 1,Governor,,DEM,Randy A. Credico,2
+Onondaga,MARCELLUS 1,Governor,,DEM,Zephyr R. Teachout,39
+Onondaga,MARCELLUS 3,Governor,,DEM,Andrew M. Cuomo,23
+Onondaga,MARCELLUS 3,Governor,,DEM,Zephyr R. Teachout,14
+Onondaga,ONONDAGA 1,Governor,,DEM,Andrew M. Cuomo,17
+Onondaga,ONONDAGA 1,Governor,,DEM,Zephyr R. Teachout,8
+Onondaga,ONONDAGA 2,Governor,,DEM,Andrew M. Cuomo,11
+Onondaga,ONONDAGA 2,Governor,,DEM,Zephyr R. Teachout,18
+Onondaga,ONONDAGA 3,Governor,,DEM,Andrew M. Cuomo,24
+Onondaga,ONONDAGA 3,Governor,,DEM,Randy A. Credico,2
+Onondaga,ONONDAGA 3,Governor,,DEM,Zephyr R. Teachout,27
+Onondaga,ONONDAGA 4,Governor,,DEM,Andrew M. Cuomo,21
+Onondaga,ONONDAGA 4,Governor,,DEM,Randy A. Credico,1
+Onondaga,ONONDAGA 4,Governor,,DEM,Zephyr R. Teachout,17
+Onondaga,ONONDAGA 5,Governor,,DEM,Andrew M. Cuomo,17
+Onondaga,ONONDAGA 5,Governor,,DEM,Randy A. Credico,1
+Onondaga,ONONDAGA 5,Governor,,DEM,Zephyr R. Teachout,15
+Onondaga,ONONDAGA 6,Governor,,DEM,Andrew M. Cuomo,3
+Onondaga,ONONDAGA 6,Governor,,DEM,Zephyr R. Teachout,8
+Onondaga,ONONDAGA 9,Governor,,DEM,Andrew M. Cuomo,12
+Onondaga,ONONDAGA 9,Governor,,DEM,Randy A. Credico,1
+Onondaga,ONONDAGA 9,Governor,,DEM,Zephyr R. Teachout,12
+Onondaga,ONONDAGA 13,Governor,,DEM,Andrew M. Cuomo,27
+Onondaga,ONONDAGA 13,Governor,,DEM,Zephyr R. Teachout,21
+Onondaga,ONONDAGA 15,Governor,,DEM,Andrew M. Cuomo,19
+Onondaga,ONONDAGA 15,Governor,,DEM,Randy A. Credico,2
+Onondaga,ONONDAGA 15,Governor,,DEM,Zephyr R. Teachout,19
+Onondaga,ONONDAGA 18,Governor,,DEM,Andrew M. Cuomo,16
+Onondaga,ONONDAGA 18,Governor,,DEM,Randy A. Credico,1
+Onondaga,ONONDAGA 18,Governor,,DEM,Zephyr R. Teachout,9
+Onondaga,OTISCO 1,Governor,,DEM,Andrew M. Cuomo,15
+Onondaga,OTISCO 1,Governor,,DEM,Randy A. Credico,1
+Onondaga,OTISCO 1,Governor,,DEM,Zephyr R. Teachout,19
+Onondaga,POMPEY 1,Governor,,DEM,Andrew M. Cuomo,11
+Onondaga,POMPEY 1,Governor,,DEM,Zephyr R. Teachout,26
+Onondaga,POMPEY 3,Governor,,DEM,Andrew M. Cuomo,10
+Onondaga,POMPEY 3,Governor,,DEM,Randy A. Credico,1
+Onondaga,POMPEY 3,Governor,,DEM,Zephyr R. Teachout,19
+Onondaga,POMPEY 5,Governor,,DEM,Andrew M. Cuomo,8
+Onondaga,POMPEY 5,Governor,,DEM,Randy A. Credico,2
+Onondaga,POMPEY 5,Governor,,DEM,Zephyr R. Teachout,4
+Onondaga,SALINA 1,Governor,,DEM,Andrew M. Cuomo,24
+Onondaga,SALINA 1,Governor,,DEM,Randy A. Credico,2
+Onondaga,SALINA 1,Governor,,DEM,Zephyr R. Teachout,22
+Onondaga,SALINA 2,Governor,,DEM,Andrew M. Cuomo,20
+Onondaga,SALINA 2,Governor,,DEM,Randy A. Credico,2
+Onondaga,SALINA 2,Governor,,DEM,Zephyr R. Teachout,15
+Onondaga,SALINA 3,Governor,,DEM,Andrew M. Cuomo,18
+Onondaga,SALINA 3,Governor,,DEM,Randy A. Credico,1
+Onondaga,SALINA 3,Governor,,DEM,Zephyr R. Teachout,23
+Onondaga,SALINA 5,Governor,,DEM,Andrew M. Cuomo,15
+Onondaga,SALINA 5,Governor,,DEM,Randy A. Credico,1
+Onondaga,SALINA 5,Governor,,DEM,Zephyr R. Teachout,8
+Onondaga,SALINA 6,Governor,,DEM,Andrew M. Cuomo,18
+Onondaga,SALINA 6,Governor,,DEM,Zephyr R. Teachout,7
+Onondaga,SALINA 7,Governor,,DEM,Andrew M. Cuomo,24
+Onondaga,SALINA 7,Governor,,DEM,Randy A. Credico,1
+Onondaga,SALINA 7,Governor,,DEM,Zephyr R. Teachout,15
+Onondaga,SALINA 8,Governor,,DEM,Andrew M. Cuomo,10
+Onondaga,SALINA 8,Governor,,DEM,Zephyr R. Teachout,11
+Onondaga,SALINA 10,Governor,,DEM,Andrew M. Cuomo,22
+Onondaga,SALINA 10,Governor,,DEM,Randy A. Credico,2
+Onondaga,SALINA 10,Governor,,DEM,Zephyr R. Teachout,13
+Onondaga,SALINA 14,Governor,,DEM,Andrew M. Cuomo,6
+Onondaga,SALINA 14,Governor,,DEM,Randy A. Credico,1
+Onondaga,SALINA 14,Governor,,DEM,Zephyr R. Teachout,7
+Onondaga,SALINA 15,Governor,,DEM,Andrew M. Cuomo,24
+Onondaga,SALINA 15,Governor,,DEM,Randy A. Credico,1
+Onondaga,SALINA 15,Governor,,DEM,Zephyr R. Teachout,14
+Onondaga,SALINA 16,Governor,,DEM,Andrew M. Cuomo,16
+Onondaga,SALINA 16,Governor,,DEM,Randy A. Credico,1
+Onondaga,SALINA 16,Governor,,DEM,Zephyr R. Teachout,13
+Onondaga,SALINA 18,Governor,,DEM,Andrew M. Cuomo,8
+Onondaga,SALINA 18,Governor,,DEM,Zephyr R. Teachout,10
+Onondaga,SALINA 23,Governor,,DEM,Andrew M. Cuomo,30
+Onondaga,SALINA 23,Governor,,DEM,Randy A. Credico,3
+Onondaga,SALINA 23,Governor,,DEM,Zephyr R. Teachout,20
+Onondaga,SKANEATELES 1,Governor,,DEM,Andrew M. Cuomo,33
+Onondaga,SKANEATELES 1,Governor,,DEM,Randy A. Credico,1
+Onondaga,SKANEATELES 1,Governor,,DEM,Zephyr R. Teachout,43
+Onondaga,SKANEATELES 4,Governor,,DEM,Andrew M. Cuomo,22
+Onondaga,SKANEATELES 4,Governor,,DEM,Zephyr R. Teachout,47
+Onondaga,SKANEATELES 5,Governor,,DEM,Andrew M. Cuomo,12
+Onondaga,SKANEATELES 5,Governor,,DEM,Zephyr R. Teachout,11
+Onondaga,SPAFFORD 1,Governor,,DEM,Andrew M. Cuomo,15
+Onondaga,SPAFFORD 1,Governor,,DEM,Randy A. Credico,2
+Onondaga,SPAFFORD 1,Governor,,DEM,Zephyr R. Teachout,17
+Onondaga,TULLY 1,Governor,,DEM,Andrew M. Cuomo,16
+Onondaga,TULLY 1,Governor,,DEM,Randy A. Credico,6
+Onondaga,TULLY 1,Governor,,DEM,Zephyr R. Teachout,39
+Onondaga,VAN BUREN 1,Governor,,DEM,Andrew M. Cuomo,2
+Onondaga,VAN BUREN 1,Governor,,DEM,Randy A. Credico,2
+Onondaga,VAN BUREN 1,Governor,,DEM,Zephyr R. Teachout,8
+Onondaga,VAN BUREN 2,Governor,,DEM,Andrew M. Cuomo,11
+Onondaga,VAN BUREN 2,Governor,,DEM,Zephyr R. Teachout,5
+Onondaga,VAN BUREN 4,Governor,,DEM,Andrew M. Cuomo,27
+Onondaga,VAN BUREN 4,Governor,,DEM,Zephyr R. Teachout,15
+Onondaga,VAN BUREN 5,Governor,,DEM,Andrew M. Cuomo,10
+Onondaga,VAN BUREN 5,Governor,,DEM,Zephyr R. Teachout,11
+Onondaga,VAN BUREN 6,Governor,,DEM,Andrew M. Cuomo,23
+Onondaga,VAN BUREN 6,Governor,,DEM,Randy A. Credico,1
+Onondaga,VAN BUREN 6,Governor,,DEM,Zephyr R. Teachout,17
+Onondaga,VAN BUREN 9,Governor,,DEM,Andrew M. Cuomo,8
+Onondaga,VAN BUREN 9,Governor,,DEM,Randy A. Credico,1
+Onondaga,VAN BUREN 9,Governor,,DEM,Zephyr R. Teachout,11
