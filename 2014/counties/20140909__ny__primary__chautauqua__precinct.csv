@@ -1,0 +1,389 @@
+county,precinct,office,district,party,candidate,votes
+Chautauqua,Arkwright,Ballots Cast,,,,26
+Chautauqua,Arkwright,Governor,,DEM,Andrew M. Cuomo,11
+Chautauqua,Arkwright,Governor,,DEM,Randy A. Credico,3
+Chautauqua,Arkwright,Governor,,DEM,Zephyr R. Teachout,12
+Chautauqua,Arkwright,Lieutenant Governor,,DEM,Kathy C. Hochul,15
+Chautauqua,Arkwright,Lieutenant Governor,,DEM,Timothy Wu,11
+Chautauqua,"Busti 1,2,3",Ballots Cast,,,,95
+Chautauqua,"Busti 1,2,3",Governor,,DEM,Andrew M. Cuomo,62
+Chautauqua,"Busti 1,2,3",Governor,,DEM,Randy A. Credico,8
+Chautauqua,"Busti 1,2,3",Governor,,DEM,Zephyr R. Teachout,25
+Chautauqua,"Busti 1,2,3",Lieutenant Governor,,DEM,Kathy C. Hochul,73
+Chautauqua,"Busti 1,2,3",Lieutenant Governor,,DEM,Timothy Wu,19
+Chautauqua,"Busti 1,2,3",Lieutenant Governor,,,Under Votes,3
+Chautauqua,"Busti 4,5",Ballots Cast,,,,31
+Chautauqua,"Busti 4,5",Governor,,DEM,Andrew M. Cuomo,22
+Chautauqua,"Busti 4,5",Governor,,DEM,Randy A. Credico,4
+Chautauqua,"Busti 4,5",Governor,,DEM,Zephyr R. Teachout,5
+Chautauqua,"Busti 4,5",Lieutenant Governor,,DEM,Kathy C. Hochul,24
+Chautauqua,"Busti 4,5",Lieutenant Governor,,DEM,Timothy Wu,7
+Chautauqua,"Carroll 1,2",Ballots Cast,,,,43
+Chautauqua,"Carroll 1,2",Governor,,DEM,Andrew M. Cuomo,27
+Chautauqua,"Carroll 1,2",Governor,,DEM,Randy A. Credico,5
+Chautauqua,"Carroll 1,2",Governor,,DEM,Zephyr R. Teachout,10
+Chautauqua,"Carroll 1,2",Governor,,,Under Votes,1
+Chautauqua,"Carroll 1,2",Lieutenant Governor,,DEM,Kathy C. Hochul,32
+Chautauqua,"Carroll 1,2",Lieutenant Governor,,DEM,Timothy Wu,9
+Chautauqua,"Carroll 1,2",Lieutenant Governor,,DEM,Write-in,1
+Chautauqua,"Carroll 1,2",Lieutenant Governor,,,Under Votes,1
+Chautauqua,Charlotte,Ballots Cast,,,,30
+Chautauqua,Charlotte,Governor,,DEM,Andrew M. Cuomo,16
+Chautauqua,Charlotte,Governor,,DEM,Randy A. Credico,2
+Chautauqua,Charlotte,Governor,,DEM,Write-in,1
+Chautauqua,Charlotte,Governor,,DEM,Zephyr R. Teachout,8
+Chautauqua,Charlotte,Governor,,,Under Votes,3
+Chautauqua,Charlotte,Lieutenant Governor,,DEM,Kathy C. Hochul,21
+Chautauqua,Charlotte,Lieutenant Governor,,DEM,Timothy Wu,5
+Chautauqua,Charlotte,Lieutenant Governor,,,Under Votes,4
+Chautauqua,"Chautauqua 1,2,3,4",Ballots Cast,,,,123
+Chautauqua,"Chautauqua 1,2,3,4",Governor,,DEM,Andrew M. Cuomo,74
+Chautauqua,"Chautauqua 1,2,3,4",Governor,,DEM,Randy A. Credico,12
+Chautauqua,"Chautauqua 1,2,3,4",Governor,,DEM,Zephyr R. Teachout,34
+Chautauqua,"Chautauqua 1,2,3,4",Governor,,,Under Votes,3
+Chautauqua,"Chautauqua 1,2,3,4",Lieutenant Governor,,DEM,Kathy C. Hochul,83
+Chautauqua,"Chautauqua 1,2,3,4",Lieutenant Governor,,DEM,Timothy Wu,39
+Chautauqua,"Chautauqua 1,2,3,4",Lieutenant Governor,,,Under Votes,1
+Chautauqua,Cherry Creek,Ballots Cast,,,,24
+Chautauqua,Cherry Creek,Governor,,DEM,Andrew M. Cuomo,12
+Chautauqua,Cherry Creek,Governor,,DEM,Randy A. Credico,4
+Chautauqua,Cherry Creek,Governor,,DEM,Zephyr R. Teachout,7
+Chautauqua,Cherry Creek,Governor,,,Under Votes,1
+Chautauqua,Cherry Creek,Lieutenant Governor,,DEM,Kathy C. Hochul,16
+Chautauqua,Cherry Creek,Lieutenant Governor,,DEM,Timothy Wu,8
+Chautauqua,Clymer,Ballots Cast,,,,14
+Chautauqua,Clymer,Governor,,DEM,Andrew M. Cuomo,10
+Chautauqua,Clymer,Governor,,DEM,Randy A. Credico,1
+Chautauqua,Clymer,Governor,,DEM,Zephyr R. Teachout,3
+Chautauqua,Clymer,Lieutenant Governor,,DEM,Kathy C. Hochul,12
+Chautauqua,Clymer,Lieutenant Governor,,DEM,Timothy Wu,2
+Chautauqua,Dunkirk Town 1,Ballots Cast,,,,27
+Chautauqua,Dunkirk Town 1,Governor,,DEM,Andrew M. Cuomo,20
+Chautauqua,Dunkirk Town 1,Governor,,DEM,Randy A. Credico,2
+Chautauqua,Dunkirk Town 1,Governor,,DEM,Zephyr R. Teachout,5
+Chautauqua,Dunkirk Town 1,Lieutenant Governor,,DEM,Kathy C. Hochul,23
+Chautauqua,Dunkirk Town 1,Lieutenant Governor,,DEM,Timothy Wu,3
+Chautauqua,Dunkirk Town 1,Lieutenant Governor,,,Under Votes,1
+Chautauqua,Dunkirk Town 2,Ballots Cast,,,,41
+Chautauqua,Dunkirk Town 2,Governor,,DEM,Andrew M. Cuomo,33
+Chautauqua,Dunkirk Town 2,Governor,,DEM,Zephyr R. Teachout,6
+Chautauqua,Dunkirk Town 2,Governor,,,Under Votes,2
+Chautauqua,Dunkirk Town 2,Lieutenant Governor,,DEM,Kathy C. Hochul,33
+Chautauqua,Dunkirk Town 2,Lieutenant Governor,,DEM,Timothy Wu,4
+Chautauqua,Dunkirk Town 2,Lieutenant Governor,,,Under Votes,4
+Chautauqua,"Dunkirk 1-1,4-1",Ballots Cast,,,,40
+Chautauqua,"Dunkirk 1-1,4-1",Governor,,DEM,Andrew M. Cuomo,25
+Chautauqua,"Dunkirk 1-1,4-1",Governor,,DEM,Randy A. Credico,3
+Chautauqua,"Dunkirk 1-1,4-1",Governor,,DEM,Zephyr R. Teachout,12
+Chautauqua,"Dunkirk 1-1,4-1",Lieutenant Governor,,DEM,Kathy C. Hochul,32
+Chautauqua,"Dunkirk 1-1,4-1",Lieutenant Governor,,DEM,Timothy Wu,6
+Chautauqua,"Dunkirk 1-1,4-1",Lieutenant Governor,,,Under Votes,2
+Chautauqua,"Dunkirk 1-2,1-3",Ballots Cast,,,,81
+Chautauqua,"Dunkirk 1-2,1-3",Governor,,DEM,Andrew M. Cuomo,61
+Chautauqua,"Dunkirk 1-2,1-3",Governor,,DEM,Randy A. Credico,4
+Chautauqua,"Dunkirk 1-2,1-3",Governor,,DEM,Zephyr R. Teachout,13
+Chautauqua,"Dunkirk 1-2,1-3",Governor,,,Under Votes,3
+Chautauqua,"Dunkirk 1-2,1-3",Lieutenant Governor,,DEM,Kathy C. Hochul,65
+Chautauqua,"Dunkirk 1-2,1-3",Lieutenant Governor,,DEM,Timothy Wu,13
+Chautauqua,"Dunkirk 1-2,1-3",Lieutenant Governor,,,Under Votes,3
+Chautauqua,"Dunkirk 2-1,3-1",Ballots Cast,,,,35
+Chautauqua,"Dunkirk 2-1,3-1",Governor,,DEM,Andrew M. Cuomo,26
+Chautauqua,"Dunkirk 2-1,3-1",Governor,,DEM,Zephyr R. Teachout,9
+Chautauqua,"Dunkirk 2-1,3-1",Lieutenant Governor,,DEM,Kathy C. Hochul,26
+Chautauqua,"Dunkirk 2-1,3-1",Lieutenant Governor,,DEM,Timothy Wu,8
+Chautauqua,"Dunkirk 2-1,3-1",Lieutenant Governor,,,Under Votes,1
+Chautauqua,Dunkirk 2-2,Ballots Cast,,,,76
+Chautauqua,Dunkirk 2-2,Governor,,DEM,Andrew M. Cuomo,61
+Chautauqua,Dunkirk 2-2,Governor,,DEM,Randy A. Credico,5
+Chautauqua,Dunkirk 2-2,Governor,,DEM,Zephyr R. Teachout,7
+Chautauqua,Dunkirk 2-2,Governor,,,Under Votes,3
+Chautauqua,Dunkirk 2-2,Lieutenant Governor,,DEM,Kathy C. Hochul,62
+Chautauqua,Dunkirk 2-2,Lieutenant Governor,,DEM,Timothy Wu,13
+Chautauqua,Dunkirk 2-2,Lieutenant Governor,,,Under Votes,1
+Chautauqua,"Dunkirk 2-3,3-2,3-3",Ballots Cast,,,,92
+Chautauqua,"Dunkirk 2-3,3-2,3-3",Governor,,DEM,Andrew M. Cuomo,71
+Chautauqua,"Dunkirk 2-3,3-2,3-3",Governor,,DEM,Randy A. Credico,4
+Chautauqua,"Dunkirk 2-3,3-2,3-3",Governor,,DEM,Zephyr R. Teachout,17
+Chautauqua,"Dunkirk 2-3,3-2,3-3",Lieutenant Governor,,DEM,Kathy C. Hochul,73
+Chautauqua,"Dunkirk 2-3,3-2,3-3",Lieutenant Governor,,DEM,Timothy Wu,16
+Chautauqua,"Dunkirk 2-3,3-2,3-3",Lieutenant Governor,,,Under Votes,3
+Chautauqua,"Dunkirk 4-2,4-3",Ballots Cast,,,,37
+Chautauqua,"Dunkirk 4-2,4-3",Governor,,DEM,Andrew M. Cuomo,21
+Chautauqua,"Dunkirk 4-2,4-3",Governor,,DEM,Randy A. Credico,3
+Chautauqua,"Dunkirk 4-2,4-3",Governor,,DEM,Zephyr R. Teachout,12
+Chautauqua,"Dunkirk 4-2,4-3",Governor,,,Under Votes,1
+Chautauqua,"Dunkirk 4-2,4-3",Lieutenant Governor,,DEM,Kathy C. Hochul,27
+Chautauqua,"Dunkirk 4-2,4-3",Lieutenant Governor,,DEM,Timothy Wu,8
+Chautauqua,"Dunkirk 4-2,4-3",Lieutenant Governor,,,Under Votes,2
+Chautauqua,"Ellery 1,2",Ballots Cast,,,,35
+Chautauqua,"Ellery 1,2",Governor,,DEM,Andrew M. Cuomo,20
+Chautauqua,"Ellery 1,2",Governor,,DEM,Randy A. Credico,5
+Chautauqua,"Ellery 1,2",Governor,,DEM,Zephyr R. Teachout,10
+Chautauqua,"Ellery 1,2",Lieutenant Governor,,DEM,Kathy C. Hochul,24
+Chautauqua,"Ellery 1,2",Lieutenant Governor,,DEM,Timothy Wu,11
+Chautauqua,Ellery 3,Ballots Cast,,,,41
+Chautauqua,Ellery 3,Governor,,DEM,Andrew M. Cuomo,27
+Chautauqua,Ellery 3,Governor,,DEM,Randy A. Credico,6
+Chautauqua,Ellery 3,Governor,,DEM,Zephyr R. Teachout,7
+Chautauqua,Ellery 3,Governor,,,Under Votes,1
+Chautauqua,Ellery 3,Lieutenant Governor,,DEM,Kathy C. Hochul,27
+Chautauqua,Ellery 3,Lieutenant Governor,,DEM,Timothy Wu,12
+Chautauqua,Ellery 3,Lieutenant Governor,,,Under Votes,2
+Chautauqua,Ellicott 1-1,Ballots Cast,,,,21
+Chautauqua,Ellicott 1-1,Governor,,DEM,Andrew M. Cuomo,16
+Chautauqua,Ellicott 1-1,Governor,,DEM,Randy A. Credico,2
+Chautauqua,Ellicott 1-1,Governor,,DEM,Zephyr R. Teachout,2
+Chautauqua,Ellicott 1-1,Governor,,,Under Votes,1
+Chautauqua,Ellicott 1-1,Lieutenant Governor,,DEM,Kathy C. Hochul,19
+Chautauqua,Ellicott 1-1,Lieutenant Governor,,DEM,Timothy Wu,2
+Chautauqua,"Ellicott 1-2,2-1",Ballots Cast,,,,72
+Chautauqua,"Ellicott 1-2,2-1",Governor,,DEM,Andrew M. Cuomo,45
+Chautauqua,"Ellicott 1-2,2-1",Governor,,DEM,Randy A. Credico,4
+Chautauqua,"Ellicott 1-2,2-1",Governor,,DEM,Zephyr R. Teachout,20
+Chautauqua,"Ellicott 1-2,2-1",Governor,,,Under Votes,3
+Chautauqua,"Ellicott 1-2,2-1",Lieutenant Governor,,DEM,Kathy C. Hochul,50
+Chautauqua,"Ellicott 1-2,2-1",Lieutenant Governor,,DEM,Timothy Wu,18
+Chautauqua,"Ellicott 1-2,2-1",Lieutenant Governor,,,Under Votes,4
+Chautauqua,"Ellicott 2-2,2-3",Ballots Cast,,,,11
+Chautauqua,"Ellicott 2-2,2-3",Governor,,DEM,Andrew M. Cuomo,5
+Chautauqua,"Ellicott 2-2,2-3",Governor,,DEM,Randy A. Credico,1
+Chautauqua,"Ellicott 2-2,2-3",Governor,,DEM,Zephyr R. Teachout,5
+Chautauqua,"Ellicott 2-2,2-3",Lieutenant Governor,,DEM,Kathy C. Hochul,7
+Chautauqua,"Ellicott 2-2,2-3",Lieutenant Governor,,DEM,Timothy Wu,4
+Chautauqua,"Ellicott 3-1,3-2,4-1",Ballots Cast,,,,103
+Chautauqua,"Ellicott 3-1,3-2,4-1",Governor,,DEM,Andrew M. Cuomo,67
+Chautauqua,"Ellicott 3-1,3-2,4-1",Governor,,DEM,Randy A. Credico,10
+Chautauqua,"Ellicott 3-1,3-2,4-1",Governor,,DEM,Write-in,1
+Chautauqua,"Ellicott 3-1,3-2,4-1",Governor,,DEM,Zephyr R. Teachout,18
+Chautauqua,"Ellicott 3-1,3-2,4-1",Governor,,,Under Votes,7
+Chautauqua,"Ellicott 3-1,3-2,4-1",Lieutenant Governor,,DEM,Kathy C. Hochul,71
+Chautauqua,"Ellicott 3-1,3-2,4-1",Lieutenant Governor,,DEM,Timothy Wu,22
+Chautauqua,"Ellicott 3-1,3-2,4-1",Lieutenant Governor,,,Under Votes,10
+Chautauqua,"Ellicott 4-2,4-3",Ballots Cast,,,,29
+Chautauqua,"Ellicott 4-2,4-3",Governor,,DEM,Andrew M. Cuomo,15
+Chautauqua,"Ellicott 4-2,4-3",Governor,,DEM,Randy A. Credico,4
+Chautauqua,"Ellicott 4-2,4-3",Governor,,DEM,Zephyr R. Teachout,10
+Chautauqua,"Ellicott 4-2,4-3",Lieutenant Governor,,DEM,Kathy C. Hochul,18
+Chautauqua,"Ellicott 4-2,4-3",Lieutenant Governor,,DEM,Timothy Wu,11
+Chautauqua,Ellington,Ballots Cast,,,,58
+Chautauqua,Ellington,Governor,,DEM,Andrew M. Cuomo,33
+Chautauqua,Ellington,Governor,,DEM,Randy A. Credico,6
+Chautauqua,Ellington,Governor,,DEM,Zephyr R. Teachout,17
+Chautauqua,Ellington,Governor,,,Under Votes,2
+Chautauqua,Ellington,Lieutenant Governor,,DEM,Kathy C. Hochul,38
+Chautauqua,Ellington,Lieutenant Governor,,DEM,Timothy Wu,16
+Chautauqua,Ellington,Lieutenant Governor,,,Under Votes,4
+Chautauqua,French Creek,Ballots Cast,,,,2
+Chautauqua,French Creek,Governor,,DEM,Andrew M. Cuomo,1
+Chautauqua,French Creek,Governor,,DEM,Randy A. Credico,1
+Chautauqua,French Creek,Lieutenant Governor,,DEM,Kathy C. Hochul,2
+Chautauqua,Gerry,Ballots Cast,,,,20
+Chautauqua,Gerry,Governor,,DEM,Andrew M. Cuomo,13
+Chautauqua,Gerry,Governor,,DEM,Randy A. Credico,2
+Chautauqua,Gerry,Governor,,DEM,Zephyr R. Teachout,5
+Chautauqua,Gerry,Lieutenant Governor,,DEM,Kathy C. Hochul,13
+Chautauqua,Gerry,Lieutenant Governor,,DEM,Timothy Wu,6
+Chautauqua,Gerry,Lieutenant Governor,,,Under Votes,1
+Chautauqua,"Hanover 1,2,3,4",Ballots Cast,,,,118
+Chautauqua,"Hanover 1,2,3,4",Governor,,DEM,Andrew M. Cuomo,88
+Chautauqua,"Hanover 1,2,3,4",Governor,,DEM,Randy A. Credico,7
+Chautauqua,"Hanover 1,2,3,4",Governor,,DEM,Write-in,1
+Chautauqua,"Hanover 1,2,3,4",Governor,,DEM,Zephyr R. Teachout,19
+Chautauqua,"Hanover 1,2,3,4",Governor,,,Under Votes,3
+Chautauqua,"Hanover 1,2,3,4",Lieutenant Governor,,DEM,Kathy C. Hochul,95
+Chautauqua,"Hanover 1,2,3,4",Lieutenant Governor,,DEM,Timothy Wu,17
+Chautauqua,"Hanover 1,2,3,4",Lieutenant Governor,,DEM,Write-in,2
+Chautauqua,"Hanover 1,2,3,4",Lieutenant Governor,,,Under Votes,4
+Chautauqua,Hanover 5,Ballots Cast,,,,25
+Chautauqua,Hanover 5,Governor,,DEM,Andrew M. Cuomo,19
+Chautauqua,Hanover 5,Governor,,DEM,Randy A. Credico,3
+Chautauqua,Hanover 5,Governor,,DEM,Zephyr R. Teachout,3
+Chautauqua,Hanover 5,Lieutenant Governor,,DEM,Kathy C. Hochul,21
+Chautauqua,Hanover 5,Lieutenant Governor,,DEM,Timothy Wu,4
+Chautauqua,"Harmony 1,2",Ballots Cast,,,,32
+Chautauqua,"Harmony 1,2",Governor,,DEM,Andrew M. Cuomo,19
+Chautauqua,"Harmony 1,2",Governor,,DEM,Randy A. Credico,4
+Chautauqua,"Harmony 1,2",Governor,,DEM,Zephyr R. Teachout,9
+Chautauqua,"Harmony 1,2",Lieutenant Governor,,DEM,Kathy C. Hochul,21
+Chautauqua,"Harmony 1,2",Lieutenant Governor,,DEM,Timothy Wu,9
+Chautauqua,"Harmony 1,2",Lieutenant Governor,,,Under Votes,2
+Chautauqua,Jamestown 1-1,Ballots Cast,,,,17
+Chautauqua,Jamestown 1-1,Governor,,DEM,Andrew M. Cuomo,8
+Chautauqua,Jamestown 1-1,Governor,,DEM,Randy A. Credico,2
+Chautauqua,Jamestown 1-1,Governor,,DEM,Zephyr R. Teachout,5
+Chautauqua,Jamestown 1-1,Governor,,,Under Votes,1
+Chautauqua,Jamestown 1-1,Lieutenant Governor,,DEM,Kathy C. Hochul,11
+Chautauqua,Jamestown 1-1,Lieutenant Governor,,DEM,Timothy Wu,5
+Chautauqua,Jamestown 1-1,Lieutenant Governor,,,Under Votes,1
+Chautauqua,"Jamestown 1-2,1-3",Ballots Cast,,,,62
+Chautauqua,"Jamestown 1-2,1-3",Governor,,DEM,Andrew M. Cuomo,50
+Chautauqua,"Jamestown 1-2,1-3",Governor,,DEM,Randy A. Credico,2
+Chautauqua,"Jamestown 1-2,1-3",Governor,,DEM,Zephyr R. Teachout,10
+Chautauqua,"Jamestown 1-2,1-3",Lieutenant Governor,,DEM,Kathy C. Hochul,47
+Chautauqua,"Jamestown 1-2,1-3",Lieutenant Governor,,DEM,Timothy Wu,11
+Chautauqua,"Jamestown 1-2,1-3",Lieutenant Governor,,,Under Votes,3
+Chautauqua,"Jamestown 2-1,6-2",Ballots Cast,,,,29
+Chautauqua,"Jamestown 2-1,6-2",Governor,,DEM,Andrew M. Cuomo,24
+Chautauqua,"Jamestown 2-1,6-2",Governor,,DEM,Randy A. Credico,1
+Chautauqua,"Jamestown 2-1,6-2",Governor,,DEM,Zephyr R. Teachout,3
+Chautauqua,"Jamestown 2-1,6-2",Governor,,,Under Votes,1
+Chautauqua,"Jamestown 2-1,6-2",Lieutenant Governor,,DEM,Kathy C. Hochul,22
+Chautauqua,"Jamestown 2-1,6-2",Lieutenant Governor,,DEM,Timothy Wu,5
+Chautauqua,"Jamestown 2-1,6-2",Lieutenant Governor,,,Under Votes,2
+Chautauqua,"Jamestown 2-2,2-3",Ballots Cast,,,,71
+Chautauqua,"Jamestown 2-2,2-3",Governor,,DEM,Andrew M. Cuomo,48
+Chautauqua,"Jamestown 2-2,2-3",Governor,,DEM,Zephyr R. Teachout,23
+Chautauqua,"Jamestown 2-2,2-3",Lieutenant Governor,,DEM,Kathy C. Hochul,52
+Chautauqua,"Jamestown 2-2,2-3",Lieutenant Governor,,DEM,Timothy Wu,17
+Chautauqua,"Jamestown 2-2,2-3",Lieutenant Governor,,,Under Votes,2
+Chautauqua,"Jamestown 3-1,3-2 3-3,3-4",Ballots Cast,,,,61
+Chautauqua,"Jamestown 3-1,3-2 3-3,3-4",Governor,,DEM,Andrew M. Cuomo,40
+Chautauqua,"Jamestown 3-1,3-2 3-3,3-4",Governor,,DEM,Randy A. Credico,8
+Chautauqua,"Jamestown 3-1,3-2 3-3,3-4",Governor,,DEM,Zephyr R. Teachout,10
+Chautauqua,"Jamestown 3-1,3-2 3-3,3-4",Governor,,,Under Votes,3
+Chautauqua,"Jamestown 3-1,3-2 3-3,3-4",Lieutenant Governor,,DEM,Kathy C. Hochul,46
+Chautauqua,"Jamestown 3-1,3-2 3-3,3-4",Lieutenant Governor,,DEM,Timothy Wu,13
+Chautauqua,"Jamestown 3-1,3-2 3-3,3-4",Lieutenant Governor,,,Under Votes,2
+Chautauqua,"Jamestown 4-1,4-2,4-3",Ballots Cast,,,,119
+Chautauqua,"Jamestown 4-1,4-2,4-3",Governor,,DEM,Andrew M. Cuomo,87
+Chautauqua,"Jamestown 4-1,4-2,4-3",Governor,,DEM,Randy A. Credico,7
+Chautauqua,"Jamestown 4-1,4-2,4-3",Governor,,DEM,Zephyr R. Teachout,22
+Chautauqua,"Jamestown 4-1,4-2,4-3",Governor,,,Under Votes,3
+Chautauqua,"Jamestown 4-1,4-2,4-3",Lieutenant Governor,,DEM,Kathy C. Hochul,89
+Chautauqua,"Jamestown 4-1,4-2,4-3",Lieutenant Governor,,DEM,Timothy Wu,26
+Chautauqua,"Jamestown 4-1,4-2,4-3",Lieutenant Governor,,,Under Votes,4
+Chautauqua,"Jamestown 5-1,5-2,5-3",Ballots Cast,,,,103
+Chautauqua,"Jamestown 5-1,5-2,5-3",Governor,,DEM,Andrew M. Cuomo,68
+Chautauqua,"Jamestown 5-1,5-2,5-3",Governor,,DEM,Randy A. Credico,11
+Chautauqua,"Jamestown 5-1,5-2,5-3",Governor,,DEM,Zephyr R. Teachout,20
+Chautauqua,"Jamestown 5-1,5-2,5-3",Governor,,,Under Votes,4
+Chautauqua,"Jamestown 5-1,5-2,5-3",Lieutenant Governor,,DEM,Kathy C. Hochul,72
+Chautauqua,"Jamestown 5-1,5-2,5-3",Lieutenant Governor,,DEM,Timothy Wu,26
+Chautauqua,"Jamestown 5-1,5-2,5-3",Lieutenant Governor,,,Under Votes,5
+Chautauqua,"Jamestown 6-1,6-3",Ballots Cast,,,,62
+Chautauqua,"Jamestown 6-1,6-3",Governor,,DEM,Andrew M. Cuomo,48
+Chautauqua,"Jamestown 6-1,6-3",Governor,,DEM,Randy A. Credico,1
+Chautauqua,"Jamestown 6-1,6-3",Governor,,DEM,Zephyr R. Teachout,10
+Chautauqua,"Jamestown 6-1,6-3",Governor,,,Under Votes,3
+Chautauqua,"Jamestown 6-1,6-3",Lieutenant Governor,,DEM,Kathy C. Hochul,51
+Chautauqua,"Jamestown 6-1,6-3",Lieutenant Governor,,DEM,Timothy Wu,8
+Chautauqua,"Jamestown 6-1,6-3",Lieutenant Governor,,,Under Votes,3
+Chautauqua,Kiantone,Ballots Cast,,,,32
+Chautauqua,Kiantone,Governor,,DEM,Andrew M. Cuomo,17
+Chautauqua,Kiantone,Governor,,DEM,Randy A. Credico,4
+Chautauqua,Kiantone,Governor,,DEM,Zephyr R. Teachout,10
+Chautauqua,Kiantone,Governor,,,Under Votes,1
+Chautauqua,Kiantone,Lieutenant Governor,,DEM,Kathy C. Hochul,22
+Chautauqua,Kiantone,Lieutenant Governor,,DEM,Timothy Wu,10
+Chautauqua,Mina,Ballots Cast,,,,15
+Chautauqua,Mina,Governor,,DEM,Andrew M. Cuomo,8
+Chautauqua,Mina,Governor,,DEM,Randy A. Credico,3
+Chautauqua,Mina,Governor,,DEM,Zephyr R. Teachout,3
+Chautauqua,Mina,Governor,,,Under Votes,1
+Chautauqua,Mina,Lieutenant Governor,,DEM,Kathy C. Hochul,11
+Chautauqua,Mina,Lieutenant Governor,,DEM,Timothy Wu,3
+Chautauqua,Mina,Lieutenant Governor,,,Under Votes,1
+Chautauqua,"North Harmony 1,2",Ballots Cast,,,,38
+Chautauqua,"North Harmony 1,2",Governor,,DEM,Andrew M. Cuomo,23
+Chautauqua,"North Harmony 1,2",Governor,,DEM,Randy A. Credico,3
+Chautauqua,"North Harmony 1,2",Governor,,DEM,Zephyr R. Teachout,10
+Chautauqua,"North Harmony 1,2",Governor,,,Under Votes,2
+Chautauqua,"North Harmony 1,2",Lieutenant Governor,,DEM,Kathy C. Hochul,22
+Chautauqua,"North Harmony 1,2",Lieutenant Governor,,DEM,Timothy Wu,14
+Chautauqua,"North Harmony 1,2",Lieutenant Governor,,,Under Votes,2
+Chautauqua,"Poland 1,2",Ballots Cast,,,,20
+Chautauqua,"Poland 1,2",Governor,,DEM,Andrew M. Cuomo,7
+Chautauqua,"Poland 1,2",Governor,,DEM,Randy A. Credico,5
+Chautauqua,"Poland 1,2",Governor,,DEM,Zephyr R. Teachout,7
+Chautauqua,"Poland 1,2",Governor,,,Under Votes,1
+Chautauqua,"Poland 1,2",Lieutenant Governor,,DEM,Kathy C. Hochul,11
+Chautauqua,"Poland 1,2",Lieutenant Governor,,DEM,Timothy Wu,9
+Chautauqua,"Pomfret 1,2,3,4,5",Ballots Cast,,,,237
+Chautauqua,"Pomfret 1,2,3,4,5",Governor,,DEM,Andrew M. Cuomo,126
+Chautauqua,"Pomfret 1,2,3,4,5",Governor,,DEM,Randy A. Credico,7
+Chautauqua,"Pomfret 1,2,3,4,5",Governor,,DEM,Write-in,1
+Chautauqua,"Pomfret 1,2,3,4,5",Governor,,DEM,Zephyr R. Teachout,98
+Chautauqua,"Pomfret 1,2,3,4,5",Governor,,,Under Votes,5
+Chautauqua,"Pomfret 1,2,3,4,5",Lieutenant Governor,,DEM,Kathy C. Hochul,153
+Chautauqua,"Pomfret 1,2,3,4,5",Lieutenant Governor,,DEM,Timothy Wu,75
+Chautauqua,"Pomfret 1,2,3,4,5",Lieutenant Governor,,,Under Votes,9
+Chautauqua,"Pomfret 6,7",Ballots Cast,,,,50
+Chautauqua,"Pomfret 6,7",Governor,,DEM,Andrew M. Cuomo,29
+Chautauqua,"Pomfret 6,7",Governor,,DEM,Randy A. Credico,7
+Chautauqua,"Pomfret 6,7",Governor,,DEM,Write-in,1
+Chautauqua,"Pomfret 6,7",Governor,,DEM,Zephyr R. Teachout,12
+Chautauqua,"Pomfret 6,7",Governor,,,Under Votes,1
+Chautauqua,"Pomfret 6,7",Lieutenant Governor,,DEM,Kathy C. Hochul,32
+Chautauqua,"Pomfret 6,7",Lieutenant Governor,,DEM,Timothy Wu,17
+Chautauqua,"Pomfret 6,7",Lieutenant Governor,,,Under Votes,1
+Chautauqua,Pomfret 8,Ballots Cast,,,,24
+Chautauqua,Pomfret 8,Governor,,DEM,Andrew M. Cuomo,16
+Chautauqua,Pomfret 8,Governor,,DEM,Randy A. Credico,1
+Chautauqua,Pomfret 8,Governor,,DEM,Zephyr R. Teachout,6
+Chautauqua,Pomfret 8,Governor,,,Under Votes,1
+Chautauqua,Pomfret 8,Lieutenant Governor,,DEM,Kathy C. Hochul,16
+Chautauqua,Pomfret 8,Lieutenant Governor,,DEM,Timothy Wu,6
+Chautauqua,Pomfret 8,Lieutenant Governor,,,Under Votes,2
+Chautauqua,"Portland 1,2,3",Ballots Cast,,,,74
+Chautauqua,"Portland 1,2,3",Governor,,DEM,Andrew M. Cuomo,48
+Chautauqua,"Portland 1,2,3",Governor,,DEM,Randy A. Credico,3
+Chautauqua,"Portland 1,2,3",Governor,,DEM,Zephyr R. Teachout,22
+Chautauqua,"Portland 1,2,3",Governor,,,Under Votes,1
+Chautauqua,"Portland 1,2,3",Lieutenant Governor,,DEM,Kathy C. Hochul,53
+Chautauqua,"Portland 1,2,3",Lieutenant Governor,,DEM,Timothy Wu,20
+Chautauqua,"Portland 1,2,3",Lieutenant Governor,,,Under Votes,1
+Chautauqua,"Ripley 1,2",Ballots Cast,,,,24
+Chautauqua,"Ripley 1,2",Governor,,DEM,Andrew M. Cuomo,12
+Chautauqua,"Ripley 1,2",Governor,,DEM,Randy A. Credico,3
+Chautauqua,"Ripley 1,2",Governor,,DEM,Zephyr R. Teachout,9
+Chautauqua,"Ripley 1,2",Lieutenant Governor,,DEM,Kathy C. Hochul,14
+Chautauqua,"Ripley 1,2",Lieutenant Governor,,DEM,Timothy Wu,9
+Chautauqua,"Ripley 1,2",Lieutenant Governor,,,Under Votes,1
+Chautauqua,"Sheridan 1,2",Ballots Cast,,,,64
+Chautauqua,"Sheridan 1,2",Governor,,DEM,Andrew M. Cuomo,46
+Chautauqua,"Sheridan 1,2",Governor,,DEM,Randy A. Credico,3
+Chautauqua,"Sheridan 1,2",Governor,,DEM,Zephyr R. Teachout,14
+Chautauqua,"Sheridan 1,2",Governor,,,Under Votes,1
+Chautauqua,"Sheridan 1,2",Lieutenant Governor,,DEM,Kathy C. Hochul,50
+Chautauqua,"Sheridan 1,2",Lieutenant Governor,,DEM,Timothy Wu,12
+Chautauqua,"Sheridan 1,2",Lieutenant Governor,,,Under Votes,2
+Chautauqua,Sherman,Ballots Cast,,,,16
+Chautauqua,Sherman,Governor,,DEM,Andrew M. Cuomo,8
+Chautauqua,Sherman,Governor,,DEM,Randy A. Credico,5
+Chautauqua,Sherman,Governor,,DEM,Zephyr R. Teachout,3
+Chautauqua,Sherman,Lieutenant Governor,,DEM,Kathy C. Hochul,10
+Chautauqua,Sherman,Lieutenant Governor,,DEM,Timothy Wu,5
+Chautauqua,Sherman,Lieutenant Governor,,,Under Votes,1
+Chautauqua,Stockton 1,Ballots Cast,,,,20
+Chautauqua,Stockton 1,Governor,,DEM,Andrew M. Cuomo,7
+Chautauqua,Stockton 1,Governor,,DEM,Randy A. Credico,2
+Chautauqua,Stockton 1,Governor,,DEM,Zephyr R. Teachout,11
+Chautauqua,Stockton 1,Lieutenant Governor,,DEM,Kathy C. Hochul,9
+Chautauqua,Stockton 1,Lieutenant Governor,,DEM,Timothy Wu,10
+Chautauqua,Stockton 1,Lieutenant Governor,,,Under Votes,1
+Chautauqua,Stockton 2,Ballots Cast,,,,21
+Chautauqua,Stockton 2,Governor,,DEM,Andrew M. Cuomo,16
+Chautauqua,Stockton 2,Governor,,DEM,Randy A. Credico,2
+Chautauqua,Stockton 2,Governor,,DEM,Zephyr R. Teachout,2
+Chautauqua,Stockton 2,Governor,,,Under Votes,1
+Chautauqua,Stockton 2,Lieutenant Governor,,DEM,Kathy C. Hochul,19
+Chautauqua,Stockton 2,Lieutenant Governor,,DEM,Timothy Wu,2
+Chautauqua,Villenova,Ballots Cast,,,,25
+Chautauqua,Villenova,Governor,,DEM,Andrew M. Cuomo,14
+Chautauqua,Villenova,Governor,,DEM,Randy A. Credico,3
+Chautauqua,Villenova,Governor,,DEM,Zephyr R. Teachout,7
+Chautauqua,Villenova,Governor,,,Under Votes,1
+Chautauqua,Villenova,Lieutenant Governor,,DEM,Kathy C. Hochul,15
+Chautauqua,Villenova,Lieutenant Governor,,DEM,Timothy Wu,7
+Chautauqua,Villenova,Lieutenant Governor,,DEM,Write-in,1
+Chautauqua,Villenova,Lieutenant Governor,,,Under Votes,2
+Chautauqua,"Westfield 1,2,3",Ballots Cast,,,,141
+Chautauqua,"Westfield 1,2,3",Governor,,DEM,Andrew M. Cuomo,87
+Chautauqua,"Westfield 1,2,3",Governor,,DEM,Randy A. Credico,10
+Chautauqua,"Westfield 1,2,3",Governor,,DEM,Write-in,1
+Chautauqua,"Westfield 1,2,3",Governor,,DEM,Zephyr R. Teachout,36
+Chautauqua,"Westfield 1,2,3",Governor,,,Under Votes,7
+Chautauqua,"Westfield 1,2,3",Lieutenant Governor,,DEM,Kathy C. Hochul,93
+Chautauqua,"Westfield 1,2,3",Lieutenant Governor,,DEM,Timothy Wu,38
+Chautauqua,"Westfield 1,2,3",Lieutenant Governor,,DEM,Write-in,1
+Chautauqua,"Westfield 1,2,3",Lieutenant Governor,,,Under Votes,9

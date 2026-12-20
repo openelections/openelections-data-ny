@@ -1,0 +1,504 @@
+county,precinct,office,district,party,candidate,votes
+Chemung,ASHLAND Ward: 015 001,Ballots Cast,,,,10
+Chemung,ASHLAND Ward: 015 001,Governor,,DEM,Andrew M. Cuomo,2
+Chemung,ASHLAND Ward: 015 001,Governor,,DEM,Randy A. Credico,1
+Chemung,ASHLAND Ward: 015 001,Governor,,DEM,Zephyr R. Teachout,6
+Chemung,ASHLAND Ward: 015 001,Governor,,,Under Votes,1
+Chemung,ASHLAND Ward: 015 001,Lieutenant Governor,,DEM,Kathy C. Hochul,5
+Chemung,ASHLAND Ward: 015 001,Lieutenant Governor,,DEM,Timothy Wu,3
+Chemung,ASHLAND Ward: 015 001,Lieutenant Governor,,,Under Votes,2
+Chemung,BALDWIN Ward: 006 001,Ballots Cast,,,,20
+Chemung,BALDWIN Ward: 006 001,Governor,,DEM,Andrew M. Cuomo,6
+Chemung,BALDWIN Ward: 006 001,Governor,,DEM,Randy A. Credico,1
+Chemung,BALDWIN Ward: 006 001,Governor,,DEM,Zephyr R. Teachout,13
+Chemung,BALDWIN Ward: 006 001,Lieutenant Governor,,DEM,Kathy C. Hochul,7
+Chemung,BALDWIN Ward: 006 001,Lieutenant Governor,,DEM,Timothy Wu,12
+Chemung,BALDWIN Ward: 006 001,Lieutenant Governor,,,Under Votes,1
+Chemung,BIG FLATS Ward: 002 001,Ballots Cast,,,,15
+Chemung,BIG FLATS Ward: 002 001,Governor,,DEM,Andrew M. Cuomo,9
+Chemung,BIG FLATS Ward: 002 001,Governor,,DEM,Zephyr R. Teachout,6
+Chemung,BIG FLATS Ward: 002 001,Lieutenant Governor,,DEM,Kathy C. Hochul,9
+Chemung,BIG FLATS Ward: 002 001,Lieutenant Governor,,DEM,Timothy Wu,6
+Chemung,BIG FLATS Ward: 002 002,Ballots Cast,,,,6
+Chemung,BIG FLATS Ward: 002 002,Governor,,DEM,Andrew M. Cuomo,4
+Chemung,BIG FLATS Ward: 002 002,Governor,,DEM,Zephyr R. Teachout,2
+Chemung,BIG FLATS Ward: 002 002,Lieutenant Governor,,DEM,Kathy C. Hochul,3
+Chemung,BIG FLATS Ward: 002 002,Lieutenant Governor,,DEM,Timothy Wu,2
+Chemung,BIG FLATS Ward: 002 002,Lieutenant Governor,,,Under Votes,1
+Chemung,BIG FLATS Ward: 002 003,Ballots Cast,,,,24
+Chemung,BIG FLATS Ward: 002 003,Governor,,DEM,Andrew M. Cuomo,13
+Chemung,BIG FLATS Ward: 002 003,Governor,,DEM,Zephyr R. Teachout,11
+Chemung,BIG FLATS Ward: 002 003,Lieutenant Governor,,DEM,Kathy C. Hochul,11
+Chemung,BIG FLATS Ward: 002 003,Lieutenant Governor,,DEM,Timothy Wu,10
+Chemung,BIG FLATS Ward: 002 003,Lieutenant Governor,,,Under Votes,3
+Chemung,BIG FLATS Ward: 002 004,Ballots Cast,,,,10
+Chemung,BIG FLATS Ward: 002 004,Governor,,DEM,Andrew M. Cuomo,5
+Chemung,BIG FLATS Ward: 002 004,Governor,,DEM,Randy A. Credico,2
+Chemung,BIG FLATS Ward: 002 004,Governor,,DEM,Zephyr R. Teachout,3
+Chemung,BIG FLATS Ward: 002 004,Lieutenant Governor,,DEM,Kathy C. Hochul,6
+Chemung,BIG FLATS Ward: 002 004,Lieutenant Governor,,DEM,Timothy Wu,4
+Chemung,BIG FLATS Ward: 002 005,Ballots Cast,,,,16
+Chemung,BIG FLATS Ward: 002 005,Governor,,DEM,Andrew M. Cuomo,10
+Chemung,BIG FLATS Ward: 002 005,Governor,,DEM,Randy A. Credico,1
+Chemung,BIG FLATS Ward: 002 005,Governor,,DEM,Zephyr R. Teachout,5
+Chemung,BIG FLATS Ward: 002 005,Lieutenant Governor,,DEM,Kathy C. Hochul,8
+Chemung,BIG FLATS Ward: 002 005,Lieutenant Governor,,DEM,Timothy Wu,8
+Chemung,BIG FLATS Ward: 002 006,Ballots Cast,,,,19
+Chemung,BIG FLATS Ward: 002 006,Governor,,DEM,Andrew M. Cuomo,10
+Chemung,BIG FLATS Ward: 002 006,Governor,,DEM,Randy A. Credico,1
+Chemung,BIG FLATS Ward: 002 006,Governor,,DEM,Zephyr R. Teachout,8
+Chemung,BIG FLATS Ward: 002 006,Lieutenant Governor,,DEM,Kathy C. Hochul,11
+Chemung,BIG FLATS Ward: 002 006,Lieutenant Governor,,DEM,Timothy Wu,7
+Chemung,BIG FLATS Ward: 002 006,Lieutenant Governor,,,Under Votes,1
+Chemung,BIG FLATS Ward: 004 005,Ballots Cast,,,,27
+Chemung,BIG FLATS Ward: 004 005,Governor,,DEM,Andrew M. Cuomo,14
+Chemung,BIG FLATS Ward: 004 005,Governor,,DEM,Zephyr R. Teachout,13
+Chemung,BIG FLATS Ward: 004 005,Lieutenant Governor,,DEM,Kathy C. Hochul,16
+Chemung,BIG FLATS Ward: 004 005,Lieutenant Governor,,DEM,Timothy Wu,10
+Chemung,BIG FLATS Ward: 004 005,Lieutenant Governor,,,Under Votes,1
+Chemung,BIG FLATS Ward: 007 006,Ballots Cast,,,,7
+Chemung,BIG FLATS Ward: 007 006,Governor,,DEM,Andrew M. Cuomo,3
+Chemung,BIG FLATS Ward: 007 006,Governor,,DEM,Zephyr R. Teachout,4
+Chemung,BIG FLATS Ward: 007 006,Lieutenant Governor,,DEM,Kathy C. Hochul,2
+Chemung,BIG FLATS Ward: 007 006,Lieutenant Governor,,DEM,Timothy Wu,4
+Chemung,BIG FLATS Ward: 007 006,Lieutenant Governor,,,Under Votes,1
+Chemung,CATLIN Ward: 001 001,Ballots Cast,,,,15
+Chemung,CATLIN Ward: 001 001,Governor,,DEM,Andrew M. Cuomo,4
+Chemung,CATLIN Ward: 001 001,Governor,,DEM,Randy A. Credico,1
+Chemung,CATLIN Ward: 001 001,Governor,,DEM,Zephyr R. Teachout,10
+Chemung,CATLIN Ward: 001 001,Lieutenant Governor,,DEM,Kathy C. Hochul,6
+Chemung,CATLIN Ward: 001 001,Lieutenant Governor,,DEM,Timothy Wu,8
+Chemung,CATLIN Ward: 001 001,Lieutenant Governor,,,Under Votes,1
+Chemung,CATLIN Ward: 001 005,Ballots Cast,,,,13
+Chemung,CATLIN Ward: 001 005,Governor,,DEM,Andrew M. Cuomo,5
+Chemung,CATLIN Ward: 001 005,Governor,,DEM,Randy A. Credico,3
+Chemung,CATLIN Ward: 001 005,Governor,,DEM,Zephyr R. Teachout,5
+Chemung,CATLIN Ward: 001 005,Lieutenant Governor,,DEM,Kathy C. Hochul,3
+Chemung,CATLIN Ward: 001 005,Lieutenant Governor,,DEM,Timothy Wu,8
+Chemung,CATLIN Ward: 001 005,Lieutenant Governor,,,Under Votes,2
+Chemung,CHEMUNG Ward: 006 002,Ballots Cast,,,,7
+Chemung,CHEMUNG Ward: 006 002,Governor,,DEM,Andrew M. Cuomo,7
+Chemung,CHEMUNG Ward: 006 002,Lieutenant Governor,,DEM,Kathy C. Hochul,5
+Chemung,CHEMUNG Ward: 006 002,Lieutenant Governor,,DEM,Timothy Wu,2
+Chemung,CHEMUNG Ward: 006 006,Ballots Cast,,,,22
+Chemung,CHEMUNG Ward: 006 006,Governor,,DEM,Andrew M. Cuomo,13
+Chemung,CHEMUNG Ward: 006 006,Governor,,DEM,Randy A. Credico,1
+Chemung,CHEMUNG Ward: 006 006,Governor,,DEM,Zephyr R. Teachout,8
+Chemung,CHEMUNG Ward: 006 006,Lieutenant Governor,,DEM,Kathy C. Hochul,13
+Chemung,CHEMUNG Ward: 006 006,Lieutenant Governor,,DEM,Timothy Wu,8
+Chemung,CHEMUNG Ward: 006 006,Lieutenant Governor,,,Under Votes,1
+Chemung,CITY OF ELMIRA Ward: 009 001,Ballots Cast,,,,15
+Chemung,CITY OF ELMIRA Ward: 009 001,Governor,,DEM,Andrew M. Cuomo,9
+Chemung,CITY OF ELMIRA Ward: 009 001,Governor,,DEM,Zephyr R. Teachout,6
+Chemung,CITY OF ELMIRA Ward: 009 001,Lieutenant Governor,,DEM,Kathy C. Hochul,12
+Chemung,CITY OF ELMIRA Ward: 009 001,Lieutenant Governor,,DEM,Timothy Wu,3
+Chemung,CITY OF ELMIRA Ward: 009 002,Ballots Cast,,,,17
+Chemung,CITY OF ELMIRA Ward: 009 002,Governor,,DEM,Andrew M. Cuomo,9
+Chemung,CITY OF ELMIRA Ward: 009 002,Governor,,DEM,Randy A. Credico,2
+Chemung,CITY OF ELMIRA Ward: 009 002,Governor,,DEM,Zephyr R. Teachout,6
+Chemung,CITY OF ELMIRA Ward: 009 002,Lieutenant Governor,,DEM,Kathy C. Hochul,11
+Chemung,CITY OF ELMIRA Ward: 009 002,Lieutenant Governor,,DEM,Timothy Wu,5
+Chemung,CITY OF ELMIRA Ward: 009 002,Lieutenant Governor,,,Under Votes,1
+Chemung,CITY OF ELMIRA Ward: 009 003,Ballots Cast,,,,6
+Chemung,CITY OF ELMIRA Ward: 009 003,Governor,,DEM,Andrew M. Cuomo,3
+Chemung,CITY OF ELMIRA Ward: 009 003,Governor,,DEM,Zephyr R. Teachout,3
+Chemung,CITY OF ELMIRA Ward: 009 003,Lieutenant Governor,,DEM,Kathy C. Hochul,4
+Chemung,CITY OF ELMIRA Ward: 009 003,Lieutenant Governor,,DEM,Timothy Wu,1
+Chemung,CITY OF ELMIRA Ward: 009 003,Lieutenant Governor,,,Under Votes,1
+Chemung,CITY OF ELMIRA Ward: 009 004,Ballots Cast,,,,10
+Chemung,CITY OF ELMIRA Ward: 009 004,Governor,,DEM,Andrew M. Cuomo,7
+Chemung,CITY OF ELMIRA Ward: 009 004,Governor,,DEM,Randy A. Credico,1
+Chemung,CITY OF ELMIRA Ward: 009 004,Governor,,DEM,Zephyr R. Teachout,2
+Chemung,CITY OF ELMIRA Ward: 009 004,Lieutenant Governor,,DEM,Kathy C. Hochul,5
+Chemung,CITY OF ELMIRA Ward: 009 004,Lieutenant Governor,,DEM,Timothy Wu,4
+Chemung,CITY OF ELMIRA Ward: 009 004,Lieutenant Governor,,,Under Votes,1
+Chemung,CITY OF ELMIRA Ward: 009 005,Ballots Cast,,,,1
+Chemung,CITY OF ELMIRA Ward: 009 005,Governor,,DEM,Andrew M. Cuomo,1
+Chemung,CITY OF ELMIRA Ward: 009 005,Lieutenant Governor,,DEM,Kathy C. Hochul,1
+Chemung,CITY OF ELMIRA Ward: 009 006,Ballots Cast,,,,8
+Chemung,CITY OF ELMIRA Ward: 009 006,Governor,,DEM,Andrew M. Cuomo,3
+Chemung,CITY OF ELMIRA Ward: 009 006,Governor,,DEM,Zephyr R. Teachout,5
+Chemung,CITY OF ELMIRA Ward: 009 006,Lieutenant Governor,,DEM,Kathy C. Hochul,3
+Chemung,CITY OF ELMIRA Ward: 009 006,Lieutenant Governor,,DEM,Timothy Wu,4
+Chemung,CITY OF ELMIRA Ward: 009 006,Lieutenant Governor,,,Under Votes,1
+Chemung,CITY OF ELMIRA Ward: 009 007,Ballots Cast,,,,6
+Chemung,CITY OF ELMIRA Ward: 009 007,Governor,,DEM,Andrew M. Cuomo,3
+Chemung,CITY OF ELMIRA Ward: 009 007,Governor,,DEM,Zephyr R. Teachout,3
+Chemung,CITY OF ELMIRA Ward: 009 007,Lieutenant Governor,,DEM,Kathy C. Hochul,3
+Chemung,CITY OF ELMIRA Ward: 009 007,Lieutenant Governor,,DEM,Timothy Wu,2
+Chemung,CITY OF ELMIRA Ward: 009 007,Lieutenant Governor,,,Under Votes,1
+Chemung,CITY OF ELMIRA Ward: 010 001,Ballots Cast,,,,28
+Chemung,CITY OF ELMIRA Ward: 010 001,Governor,,DEM,Andrew M. Cuomo,14
+Chemung,CITY OF ELMIRA Ward: 010 001,Governor,,DEM,Randy A. Credico,1
+Chemung,CITY OF ELMIRA Ward: 010 001,Governor,,DEM,Zephyr R. Teachout,11
+Chemung,CITY OF ELMIRA Ward: 010 001,Governor,,,Under Votes,2
+Chemung,CITY OF ELMIRA Ward: 010 001,Lieutenant Governor,,DEM,Kathy C. Hochul,16
+Chemung,CITY OF ELMIRA Ward: 010 001,Lieutenant Governor,,DEM,Timothy Wu,9
+Chemung,CITY OF ELMIRA Ward: 010 001,Lieutenant Governor,,,Under Votes,3
+Chemung,CITY OF ELMIRA Ward: 010 002,Ballots Cast,,,,13
+Chemung,CITY OF ELMIRA Ward: 010 002,Governor,,DEM,Andrew M. Cuomo,5
+Chemung,CITY OF ELMIRA Ward: 010 002,Governor,,DEM,Randy A. Credico,1
+Chemung,CITY OF ELMIRA Ward: 010 002,Governor,,DEM,Zephyr R. Teachout,6
+Chemung,CITY OF ELMIRA Ward: 010 002,Governor,,,Under Votes,1
+Chemung,CITY OF ELMIRA Ward: 010 002,Lieutenant Governor,,DEM,Kathy C. Hochul,8
+Chemung,CITY OF ELMIRA Ward: 010 002,Lieutenant Governor,,DEM,Timothy Wu,4
+Chemung,CITY OF ELMIRA Ward: 010 002,Lieutenant Governor,,,Under Votes,1
+Chemung,CITY OF ELMIRA Ward: 010 003,Ballots Cast,,,,1
+Chemung,CITY OF ELMIRA Ward: 010 003,Governor,,DEM,Zephyr R. Teachout,1
+Chemung,CITY OF ELMIRA Ward: 010 003,Lieutenant Governor,,DEM,Kathy C. Hochul,1
+Chemung,CITY OF ELMIRA Ward: 010 004,Ballots Cast,,,,10
+Chemung,CITY OF ELMIRA Ward: 010 004,Governor,,DEM,Andrew M. Cuomo,4
+Chemung,CITY OF ELMIRA Ward: 010 004,Governor,,DEM,Zephyr R. Teachout,6
+Chemung,CITY OF ELMIRA Ward: 010 004,Lieutenant Governor,,DEM,Kathy C. Hochul,5
+Chemung,CITY OF ELMIRA Ward: 010 004,Lieutenant Governor,,DEM,Timothy Wu,5
+Chemung,CITY OF ELMIRA Ward: 010 006,Ballots Cast,,,,21
+Chemung,CITY OF ELMIRA Ward: 010 006,Governor,,DEM,Andrew M. Cuomo,10
+Chemung,CITY OF ELMIRA Ward: 010 006,Governor,,DEM,Randy A. Credico,2
+Chemung,CITY OF ELMIRA Ward: 010 006,Governor,,DEM,Zephyr R. Teachout,8
+Chemung,CITY OF ELMIRA Ward: 010 006,Governor,,,Under Votes,1
+Chemung,CITY OF ELMIRA Ward: 010 006,Lieutenant Governor,,DEM,Kathy C. Hochul,12
+Chemung,CITY OF ELMIRA Ward: 010 006,Lieutenant Governor,,DEM,Timothy Wu,9
+Chemung,CITY OF ELMIRA Ward: 010 007,Ballots Cast,,,,9
+Chemung,CITY OF ELMIRA Ward: 010 007,Governor,,DEM,Andrew M. Cuomo,6
+Chemung,CITY OF ELMIRA Ward: 010 007,Governor,,DEM,Zephyr R. Teachout,3
+Chemung,CITY OF ELMIRA Ward: 010 007,Lieutenant Governor,,DEM,Kathy C. Hochul,5
+Chemung,CITY OF ELMIRA Ward: 010 007,Lieutenant Governor,,DEM,Timothy Wu,3
+Chemung,CITY OF ELMIRA Ward: 010 007,Lieutenant Governor,,,Under Votes,1
+Chemung,CITY OF ELMIRA Ward: 011 001,Ballots Cast,,,,23
+Chemung,CITY OF ELMIRA Ward: 011 001,Governor,,DEM,Andrew M. Cuomo,5
+Chemung,CITY OF ELMIRA Ward: 011 001,Governor,,DEM,Randy A. Credico,2
+Chemung,CITY OF ELMIRA Ward: 011 001,Governor,,DEM,Zephyr R. Teachout,16
+Chemung,CITY OF ELMIRA Ward: 011 001,Lieutenant Governor,,DEM,Kathy C. Hochul,4
+Chemung,CITY OF ELMIRA Ward: 011 001,Lieutenant Governor,,DEM,Timothy Wu,17
+Chemung,CITY OF ELMIRA Ward: 011 001,Lieutenant Governor,,,Under Votes,2
+Chemung,CITY OF ELMIRA Ward: 011 002,Ballots Cast,,,,14
+Chemung,CITY OF ELMIRA Ward: 011 002,Governor,,DEM,Andrew M. Cuomo,9
+Chemung,CITY OF ELMIRA Ward: 011 002,Governor,,DEM,Zephyr R. Teachout,4
+Chemung,CITY OF ELMIRA Ward: 011 002,Governor,,,Under Votes,1
+Chemung,CITY OF ELMIRA Ward: 011 002,Lieutenant Governor,,DEM,Kathy C. Hochul,9
+Chemung,CITY OF ELMIRA Ward: 011 002,Lieutenant Governor,,DEM,Timothy Wu,3
+Chemung,CITY OF ELMIRA Ward: 011 002,Lieutenant Governor,,,Under Votes,2
+Chemung,CITY OF ELMIRA Ward: 011 003,Ballots Cast,,,,21
+Chemung,CITY OF ELMIRA Ward: 011 003,Governor,,DEM,Andrew M. Cuomo,15
+Chemung,CITY OF ELMIRA Ward: 011 003,Governor,,DEM,Randy A. Credico,1
+Chemung,CITY OF ELMIRA Ward: 011 003,Governor,,DEM,Zephyr R. Teachout,5
+Chemung,CITY OF ELMIRA Ward: 011 003,Lieutenant Governor,,DEM,Kathy C. Hochul,9
+Chemung,CITY OF ELMIRA Ward: 011 003,Lieutenant Governor,,DEM,Timothy Wu,9
+Chemung,CITY OF ELMIRA Ward: 011 003,Lieutenant Governor,,,Under Votes,3
+Chemung,CITY OF ELMIRA Ward: 011 004,Ballots Cast,,,,3
+Chemung,CITY OF ELMIRA Ward: 011 004,Governor,,DEM,Andrew M. Cuomo,2
+Chemung,CITY OF ELMIRA Ward: 011 004,Governor,,DEM,Zephyr R. Teachout,1
+Chemung,CITY OF ELMIRA Ward: 011 004,Lieutenant Governor,,DEM,Kathy C. Hochul,1
+Chemung,CITY OF ELMIRA Ward: 011 004,Lieutenant Governor,,DEM,Timothy Wu,1
+Chemung,CITY OF ELMIRA Ward: 011 004,Lieutenant Governor,,,Under Votes,1
+Chemung,CITY OF ELMIRA Ward: 011 005,Ballots Cast,,,,37
+Chemung,CITY OF ELMIRA Ward: 011 005,Governor,,DEM,Andrew M. Cuomo,32
+Chemung,CITY OF ELMIRA Ward: 011 005,Governor,,DEM,Zephyr R. Teachout,4
+Chemung,CITY OF ELMIRA Ward: 011 005,Governor,,,Under Votes,1
+Chemung,CITY OF ELMIRA Ward: 011 005,Lieutenant Governor,,DEM,Kathy C. Hochul,20
+Chemung,CITY OF ELMIRA Ward: 011 005,Lieutenant Governor,,DEM,Timothy Wu,12
+Chemung,CITY OF ELMIRA Ward: 011 005,Lieutenant Governor,,,Under Votes,5
+Chemung,CITY OF ELMIRA Ward: 011 006,Ballots Cast,,,,1
+Chemung,CITY OF ELMIRA Ward: 011 006,Governor,,DEM,Zephyr R. Teachout,1
+Chemung,CITY OF ELMIRA Ward: 011 006,Lieutenant Governor,,DEM,Timothy Wu,1
+Chemung,CITY OF ELMIRA Ward: 012 001,Ballots Cast,,,,25
+Chemung,CITY OF ELMIRA Ward: 012 001,Governor,,DEM,Andrew M. Cuomo,15
+Chemung,CITY OF ELMIRA Ward: 012 001,Governor,,DEM,Randy A. Credico,6
+Chemung,CITY OF ELMIRA Ward: 012 001,Governor,,DEM,Zephyr R. Teachout,3
+Chemung,CITY OF ELMIRA Ward: 012 001,Governor,,,Under Votes,1
+Chemung,CITY OF ELMIRA Ward: 012 001,Lieutenant Governor,,DEM,Kathy C. Hochul,16
+Chemung,CITY OF ELMIRA Ward: 012 001,Lieutenant Governor,,DEM,Timothy Wu,6
+Chemung,CITY OF ELMIRA Ward: 012 001,Lieutenant Governor,,,Under Votes,3
+Chemung,CITY OF ELMIRA Ward: 012 002,Ballots Cast,,,,11
+Chemung,CITY OF ELMIRA Ward: 012 002,Governor,,DEM,Andrew M. Cuomo,7
+Chemung,CITY OF ELMIRA Ward: 012 002,Governor,,DEM,Randy A. Credico,1
+Chemung,CITY OF ELMIRA Ward: 012 002,Governor,,DEM,Zephyr R. Teachout,2
+Chemung,CITY OF ELMIRA Ward: 012 002,Governor,,,Under Votes,1
+Chemung,CITY OF ELMIRA Ward: 012 002,Lieutenant Governor,,DEM,Kathy C. Hochul,7
+Chemung,CITY OF ELMIRA Ward: 012 002,Lieutenant Governor,,DEM,Timothy Wu,3
+Chemung,CITY OF ELMIRA Ward: 012 002,Lieutenant Governor,,,Under Votes,1
+Chemung,CITY OF ELMIRA Ward: 012 003,Ballots Cast,,,,5
+Chemung,CITY OF ELMIRA Ward: 012 003,Governor,,DEM,Andrew M. Cuomo,5
+Chemung,CITY OF ELMIRA Ward: 012 003,Lieutenant Governor,,DEM,Kathy C. Hochul,3
+Chemung,CITY OF ELMIRA Ward: 012 003,Lieutenant Governor,,DEM,Timothy Wu,1
+Chemung,CITY OF ELMIRA Ward: 012 003,Lieutenant Governor,,,Under Votes,1
+Chemung,CITY OF ELMIRA Ward: 012 004,Ballots Cast,,,,17
+Chemung,CITY OF ELMIRA Ward: 012 004,Governor,,DEM,Andrew M. Cuomo,12
+Chemung,CITY OF ELMIRA Ward: 012 004,Governor,,DEM,Zephyr R. Teachout,5
+Chemung,CITY OF ELMIRA Ward: 012 004,Lieutenant Governor,,DEM,Kathy C. Hochul,12
+Chemung,CITY OF ELMIRA Ward: 012 004,Lieutenant Governor,,DEM,Timothy Wu,5
+Chemung,CITY OF ELMIRA Ward: 012 005,Ballots Cast,,,,22
+Chemung,CITY OF ELMIRA Ward: 012 005,Governor,,DEM,Andrew M. Cuomo,18
+Chemung,CITY OF ELMIRA Ward: 012 005,Governor,,DEM,Zephyr R. Teachout,4
+Chemung,CITY OF ELMIRA Ward: 012 005,Lieutenant Governor,,DEM,Kathy C. Hochul,17
+Chemung,CITY OF ELMIRA Ward: 012 005,Lieutenant Governor,,DEM,Timothy Wu,5
+Chemung,CITY OF ELMIRA Ward: 013 001,Ballots Cast,,,,5
+Chemung,CITY OF ELMIRA Ward: 013 001,Governor,,DEM,Andrew M. Cuomo,4
+Chemung,CITY OF ELMIRA Ward: 013 001,Governor,,DEM,Zephyr R. Teachout,1
+Chemung,CITY OF ELMIRA Ward: 013 001,Lieutenant Governor,,DEM,Kathy C. Hochul,4
+Chemung,CITY OF ELMIRA Ward: 013 001,Lieutenant Governor,,,Under Votes,1
+Chemung,CITY OF ELMIRA Ward: 013 002,Ballots Cast,,,,18
+Chemung,CITY OF ELMIRA Ward: 013 002,Governor,,DEM,Andrew M. Cuomo,10
+Chemung,CITY OF ELMIRA Ward: 013 002,Governor,,DEM,Zephyr R. Teachout,8
+Chemung,CITY OF ELMIRA Ward: 013 002,Lieutenant Governor,,DEM,Kathy C. Hochul,9
+Chemung,CITY OF ELMIRA Ward: 013 002,Lieutenant Governor,,DEM,Timothy Wu,6
+Chemung,CITY OF ELMIRA Ward: 013 002,Lieutenant Governor,,,Under Votes,3
+Chemung,CITY OF ELMIRA Ward: 013 003,Ballots Cast,,,,4
+Chemung,CITY OF ELMIRA Ward: 013 003,Governor,,DEM,Andrew M. Cuomo,4
+Chemung,CITY OF ELMIRA Ward: 013 003,Lieutenant Governor,,DEM,Kathy C. Hochul,3
+Chemung,CITY OF ELMIRA Ward: 013 003,Lieutenant Governor,,,Under Votes,1
+Chemung,CITY OF ELMIRA Ward: 013 004,Ballots Cast,,,,25
+Chemung,CITY OF ELMIRA Ward: 013 004,Governor,,DEM,Andrew M. Cuomo,17
+Chemung,CITY OF ELMIRA Ward: 013 004,Governor,,DEM,Randy A. Credico,1
+Chemung,CITY OF ELMIRA Ward: 013 004,Governor,,DEM,Zephyr R. Teachout,7
+Chemung,CITY OF ELMIRA Ward: 013 004,Lieutenant Governor,,DEM,Kathy C. Hochul,18
+Chemung,CITY OF ELMIRA Ward: 013 004,Lieutenant Governor,,DEM,Timothy Wu,6
+Chemung,CITY OF ELMIRA Ward: 013 004,Lieutenant Governor,,,Under Votes,1
+Chemung,CITY OF ELMIRA Ward: 013 005,Ballots Cast,,,,3
+Chemung,CITY OF ELMIRA Ward: 013 005,Governor,,DEM,Andrew M. Cuomo,3
+Chemung,CITY OF ELMIRA Ward: 013 005,Lieutenant Governor,,DEM,Kathy C. Hochul,3
+Chemung,ELMIRA Ward: 007 001,Ballots Cast,,,,24
+Chemung,ELMIRA Ward: 007 001,Governor,,DEM,Andrew M. Cuomo,16
+Chemung,ELMIRA Ward: 007 001,Governor,,DEM,Randy A. Credico,2
+Chemung,ELMIRA Ward: 007 001,Governor,,DEM,Zephyr R. Teachout,6
+Chemung,ELMIRA Ward: 007 001,Lieutenant Governor,,DEM,Kathy C. Hochul,11
+Chemung,ELMIRA Ward: 007 001,Lieutenant Governor,,DEM,Timothy Wu,11
+Chemung,ELMIRA Ward: 007 001,Lieutenant Governor,,,Under Votes,2
+Chemung,ELMIRA Ward: 007 002,Ballots Cast,,,,6
+Chemung,ELMIRA Ward: 007 002,Governor,,DEM,Andrew M. Cuomo,5
+Chemung,ELMIRA Ward: 007 002,Governor,,DEM,Zephyr R. Teachout,1
+Chemung,ELMIRA Ward: 007 002,Lieutenant Governor,,DEM,Kathy C. Hochul,4
+Chemung,ELMIRA Ward: 007 002,Lieutenant Governor,,DEM,Timothy Wu,1
+Chemung,ELMIRA Ward: 007 002,Lieutenant Governor,,,Under Votes,1
+Chemung,ELMIRA Ward: 007 003,Ballots Cast,,,,25
+Chemung,ELMIRA Ward: 007 003,Governor,,DEM,Andrew M. Cuomo,10
+Chemung,ELMIRA Ward: 007 003,Governor,,DEM,Randy A. Credico,1
+Chemung,ELMIRA Ward: 007 003,Governor,,DEM,Zephyr R. Teachout,14
+Chemung,ELMIRA Ward: 007 003,Lieutenant Governor,,DEM,Kathy C. Hochul,15
+Chemung,ELMIRA Ward: 007 003,Lieutenant Governor,,DEM,Timothy Wu,10
+Chemung,ELMIRA Ward: 007 004,Ballots Cast,,,,36
+Chemung,ELMIRA Ward: 007 004,Governor,,DEM,Andrew M. Cuomo,22
+Chemung,ELMIRA Ward: 007 004,Governor,,DEM,Zephyr R. Teachout,14
+Chemung,ELMIRA Ward: 007 004,Lieutenant Governor,,DEM,Kathy C. Hochul,20
+Chemung,ELMIRA Ward: 007 004,Lieutenant Governor,,DEM,Timothy Wu,14
+Chemung,ELMIRA Ward: 007 004,Lieutenant Governor,,,Under Votes,2
+Chemung,ELMIRA Ward: 007 005,Ballots Cast,,,,40
+Chemung,ELMIRA Ward: 007 005,Governor,,DEM,Andrew M. Cuomo,19
+Chemung,ELMIRA Ward: 007 005,Governor,,DEM,Randy A. Credico,1
+Chemung,ELMIRA Ward: 007 005,Governor,,DEM,Zephyr R. Teachout,18
+Chemung,ELMIRA Ward: 007 005,Governor,,,Under Votes,2
+Chemung,ELMIRA Ward: 007 005,Lieutenant Governor,,DEM,Kathy C. Hochul,22
+Chemung,ELMIRA Ward: 007 005,Lieutenant Governor,,DEM,Timothy Wu,17
+Chemung,ELMIRA Ward: 007 005,Lieutenant Governor,,,Under Votes,1
+Chemung,ELMIRA Ward: 008 004,Ballots Cast,,,,11
+Chemung,ELMIRA Ward: 008 004,Governor,,DEM,Andrew M. Cuomo,6
+Chemung,ELMIRA Ward: 008 004,Governor,,DEM,Randy A. Credico,1
+Chemung,ELMIRA Ward: 008 004,Governor,,DEM,Zephyr R. Teachout,4
+Chemung,ELMIRA Ward: 008 004,Lieutenant Governor,,DEM,Kathy C. Hochul,5
+Chemung,ELMIRA Ward: 008 004,Lieutenant Governor,,DEM,Timothy Wu,6
+Chemung,ELMIRA Ward: 009 008,Ballots Cast,,,,4
+Chemung,ELMIRA Ward: 009 008,Governor,,DEM,Andrew M. Cuomo,4
+Chemung,ELMIRA Ward: 009 008,Lieutenant Governor,,DEM,Kathy C. Hochul,4
+Chemung,ELMIRA Ward: 015 006,Ballots Cast,,,,9
+Chemung,ELMIRA Ward: 015 006,Governor,,DEM,Andrew M. Cuomo,3
+Chemung,ELMIRA Ward: 015 006,Governor,,DEM,Zephyr R. Teachout,6
+Chemung,ELMIRA Ward: 015 006,Lieutenant Governor,,DEM,Kathy C. Hochul,6
+Chemung,ELMIRA Ward: 015 006,Lieutenant Governor,,DEM,Timothy Wu,3
+Chemung,ERIN Ward: 005 003,Ballots Cast,,,,26
+Chemung,ERIN Ward: 005 003,Governor,,DEM,Andrew M. Cuomo,15
+Chemung,ERIN Ward: 005 003,Governor,,DEM,Randy A. Credico,1
+Chemung,ERIN Ward: 005 003,Governor,,DEM,Zephyr R. Teachout,10
+Chemung,ERIN Ward: 005 003,Lieutenant Governor,,DEM,Kathy C. Hochul,15
+Chemung,ERIN Ward: 005 003,Lieutenant Governor,,DEM,Timothy Wu,10
+Chemung,ERIN Ward: 005 003,Lieutenant Governor,,,Under Votes,1
+Chemung,ERIN Ward: 006 004,Ballots Cast,,,,5
+Chemung,ERIN Ward: 006 004,Governor,,DEM,Andrew M. Cuomo,4
+Chemung,ERIN Ward: 006 004,Governor,,DEM,Zephyr R. Teachout,1
+Chemung,ERIN Ward: 006 004,Lieutenant Governor,,DEM,Kathy C. Hochul,3
+Chemung,ERIN Ward: 006 004,Lieutenant Governor,,DEM,Timothy Wu,2
+Chemung,HORSEHEADS Ward: 003 001,Ballots Cast,,,,39
+Chemung,HORSEHEADS Ward: 003 001,Governor,,DEM,Andrew M. Cuomo,21
+Chemung,HORSEHEADS Ward: 003 001,Governor,,DEM,Randy A. Credico,4
+Chemung,HORSEHEADS Ward: 003 001,Governor,,DEM,Zephyr R. Teachout,14
+Chemung,HORSEHEADS Ward: 003 001,Lieutenant Governor,,DEM,Kathy C. Hochul,27
+Chemung,HORSEHEADS Ward: 003 001,Lieutenant Governor,,DEM,Timothy Wu,11
+Chemung,HORSEHEADS Ward: 003 001,Lieutenant Governor,,,Under Votes,1
+Chemung,HORSEHEADS Ward: 003 002,Ballots Cast,,,,16
+Chemung,HORSEHEADS Ward: 003 002,Governor,,DEM,Andrew M. Cuomo,10
+Chemung,HORSEHEADS Ward: 003 002,Governor,,DEM,Randy A. Credico,1
+Chemung,HORSEHEADS Ward: 003 002,Governor,,DEM,Zephyr R. Teachout,5
+Chemung,HORSEHEADS Ward: 003 002,Lieutenant Governor,,DEM,Kathy C. Hochul,11
+Chemung,HORSEHEADS Ward: 003 002,Lieutenant Governor,,DEM,Timothy Wu,3
+Chemung,HORSEHEADS Ward: 003 002,Lieutenant Governor,,,Under Votes,2
+Chemung,HORSEHEADS Ward: 003 003,Ballots Cast,,,,26
+Chemung,HORSEHEADS Ward: 003 003,Governor,,DEM,Andrew M. Cuomo,13
+Chemung,HORSEHEADS Ward: 003 003,Governor,,DEM,Randy A. Credico,3
+Chemung,HORSEHEADS Ward: 003 003,Governor,,DEM,Zephyr R. Teachout,10
+Chemung,HORSEHEADS Ward: 003 003,Lieutenant Governor,,DEM,Kathy C. Hochul,20
+Chemung,HORSEHEADS Ward: 003 003,Lieutenant Governor,,DEM,Timothy Wu,6
+Chemung,HORSEHEADS Ward: 003 004,Ballots Cast,,,,21
+Chemung,HORSEHEADS Ward: 003 004,Governor,,DEM,Andrew M. Cuomo,9
+Chemung,HORSEHEADS Ward: 003 004,Governor,,DEM,Zephyr R. Teachout,12
+Chemung,HORSEHEADS Ward: 003 004,Lieutenant Governor,,DEM,Kathy C. Hochul,8
+Chemung,HORSEHEADS Ward: 003 004,Lieutenant Governor,,DEM,Timothy Wu,12
+Chemung,HORSEHEADS Ward: 003 004,Lieutenant Governor,,,Under Votes,1
+Chemung,HORSEHEADS Ward: 004 001,Ballots Cast,,,,4
+Chemung,HORSEHEADS Ward: 004 001,Governor,,DEM,Andrew M. Cuomo,4
+Chemung,HORSEHEADS Ward: 004 001,Lieutenant Governor,,DEM,Kathy C. Hochul,2
+Chemung,HORSEHEADS Ward: 004 001,Lieutenant Governor,,DEM,Timothy Wu,2
+Chemung,HORSEHEADS Ward: 004 002,Ballots Cast,,,,2
+Chemung,HORSEHEADS Ward: 004 002,Governor,,DEM,Randy A. Credico,2
+Chemung,HORSEHEADS Ward: 004 002,Lieutenant Governor,,DEM,Kathy C. Hochul,2
+Chemung,HORSEHEADS Ward: 004 003,Ballots Cast,,,,6
+Chemung,HORSEHEADS Ward: 004 003,Governor,,DEM,Andrew M. Cuomo,4
+Chemung,HORSEHEADS Ward: 004 003,Governor,,DEM,Zephyr R. Teachout,2
+Chemung,HORSEHEADS Ward: 004 003,Lieutenant Governor,,DEM,Kathy C. Hochul,3
+Chemung,HORSEHEADS Ward: 004 003,Lieutenant Governor,,DEM,Timothy Wu,2
+Chemung,HORSEHEADS Ward: 004 003,Lieutenant Governor,,,Under Votes,1
+Chemung,HORSEHEADS Ward: 004 004,Ballots Cast,,,,19
+Chemung,HORSEHEADS Ward: 004 004,Governor,,DEM,Andrew M. Cuomo,13
+Chemung,HORSEHEADS Ward: 004 004,Governor,,DEM,Zephyr R. Teachout,6
+Chemung,HORSEHEADS Ward: 004 004,Lieutenant Governor,,DEM,Kathy C. Hochul,12
+Chemung,HORSEHEADS Ward: 004 004,Lieutenant Governor,,DEM,Timothy Wu,7
+Chemung,HORSEHEADS Ward: 004 006,Ballots Cast,,,,3
+Chemung,HORSEHEADS Ward: 004 006,Governor,,DEM,Andrew M. Cuomo,1
+Chemung,HORSEHEADS Ward: 004 006,Governor,,DEM,Zephyr R. Teachout,2
+Chemung,HORSEHEADS Ward: 004 006,Lieutenant Governor,,DEM,Kathy C. Hochul,2
+Chemung,HORSEHEADS Ward: 004 006,Lieutenant Governor,,DEM,Timothy Wu,1
+Chemung,HORSEHEADS Ward: 004 007,Ballots Cast,,,,1
+Chemung,HORSEHEADS Ward: 004 007,Governor,,DEM,Andrew M. Cuomo,1
+Chemung,HORSEHEADS Ward: 004 007,Lieutenant Governor,,DEM,Kathy C. Hochul,1
+Chemung,HORSEHEADS Ward: 005 001,Ballots Cast,,,,13
+Chemung,HORSEHEADS Ward: 005 001,Governor,,DEM,Andrew M. Cuomo,12
+Chemung,HORSEHEADS Ward: 005 001,Governor,,DEM,Zephyr R. Teachout,1
+Chemung,HORSEHEADS Ward: 005 001,Lieutenant Governor,,DEM,Kathy C. Hochul,8
+Chemung,HORSEHEADS Ward: 005 001,Lieutenant Governor,,DEM,Timothy Wu,4
+Chemung,HORSEHEADS Ward: 005 001,Lieutenant Governor,,,Under Votes,1
+Chemung,HORSEHEADS Ward: 005 002,Ballots Cast,,,,17
+Chemung,HORSEHEADS Ward: 005 002,Governor,,DEM,Andrew M. Cuomo,8
+Chemung,HORSEHEADS Ward: 005 002,Governor,,DEM,Randy A. Credico,2
+Chemung,HORSEHEADS Ward: 005 002,Governor,,DEM,Zephyr R. Teachout,6
+Chemung,HORSEHEADS Ward: 005 002,Governor,,,Under Votes,1
+Chemung,HORSEHEADS Ward: 005 002,Lieutenant Governor,,DEM,Kathy C. Hochul,7
+Chemung,HORSEHEADS Ward: 005 002,Lieutenant Governor,,DEM,Timothy Wu,8
+Chemung,HORSEHEADS Ward: 005 002,Lieutenant Governor,,,Under Votes,2
+Chemung,HORSEHEADS Ward: 005 004,Ballots Cast,,,,25
+Chemung,HORSEHEADS Ward: 005 004,Governor,,DEM,Andrew M. Cuomo,11
+Chemung,HORSEHEADS Ward: 005 004,Governor,,DEM,Zephyr R. Teachout,14
+Chemung,HORSEHEADS Ward: 005 004,Lieutenant Governor,,DEM,Kathy C. Hochul,13
+Chemung,HORSEHEADS Ward: 005 004,Lieutenant Governor,,DEM,Timothy Wu,11
+Chemung,HORSEHEADS Ward: 005 004,Lieutenant Governor,,,Under Votes,1
+Chemung,HORSEHEADS Ward: 008 001,Ballots Cast,,,,2
+Chemung,HORSEHEADS Ward: 008 001,Governor,,DEM,Andrew M. Cuomo,1
+Chemung,HORSEHEADS Ward: 008 001,Governor,,DEM,Zephyr R. Teachout,1
+Chemung,HORSEHEADS Ward: 008 001,Lieutenant Governor,,DEM,Kathy C. Hochul,1
+Chemung,HORSEHEADS Ward: 008 001,Lieutenant Governor,,DEM,Timothy Wu,1
+Chemung,HORSEHEADS Ward: 008 002,Ballots Cast,,,,15
+Chemung,HORSEHEADS Ward: 008 002,Governor,,DEM,Andrew M. Cuomo,5
+Chemung,HORSEHEADS Ward: 008 002,Governor,,DEM,Randy A. Credico,1
+Chemung,HORSEHEADS Ward: 008 002,Governor,,DEM,Zephyr R. Teachout,9
+Chemung,HORSEHEADS Ward: 008 002,Lieutenant Governor,,DEM,Kathy C. Hochul,9
+Chemung,HORSEHEADS Ward: 008 002,Lieutenant Governor,,DEM,Timothy Wu,6
+Chemung,HORSEHEADS Ward: 008 003,Ballots Cast,,,,30
+Chemung,HORSEHEADS Ward: 008 003,Governor,,DEM,Andrew M. Cuomo,16
+Chemung,HORSEHEADS Ward: 008 003,Governor,,DEM,Randy A. Credico,4
+Chemung,HORSEHEADS Ward: 008 003,Governor,,DEM,Zephyr R. Teachout,10
+Chemung,HORSEHEADS Ward: 008 003,Lieutenant Governor,,DEM,Kathy C. Hochul,17
+Chemung,HORSEHEADS Ward: 008 003,Lieutenant Governor,,DEM,Timothy Wu,10
+Chemung,HORSEHEADS Ward: 008 003,Lieutenant Governor,,,Under Votes,3
+Chemung,HORSEHEADS Ward: 008 005,Ballots Cast,,,,2
+Chemung,HORSEHEADS Ward: 008 005,Governor,,DEM,Randy A. Credico,1
+Chemung,HORSEHEADS Ward: 008 005,Governor,,DEM,Zephyr R. Teachout,1
+Chemung,HORSEHEADS Ward: 008 005,Lieutenant Governor,,DEM,Timothy Wu,2
+Chemung,SOUTHPORT Ward: 012 007,Ballots Cast,,,,2
+Chemung,SOUTHPORT Ward: 012 007,Governor,,DEM,Andrew M. Cuomo,2
+Chemung,SOUTHPORT Ward: 012 007,Lieutenant Governor,,DEM,Kathy C. Hochul,2
+Chemung,SOUTHPORT Ward: 013 006,Ballots Cast,,,,9
+Chemung,SOUTHPORT Ward: 013 006,Governor,,DEM,Andrew M. Cuomo,3
+Chemung,SOUTHPORT Ward: 013 006,Governor,,DEM,Zephyr R. Teachout,5
+Chemung,SOUTHPORT Ward: 013 006,Governor,,,Under Votes,1
+Chemung,SOUTHPORT Ward: 013 006,Lieutenant Governor,,DEM,Kathy C. Hochul,4
+Chemung,SOUTHPORT Ward: 013 006,Lieutenant Governor,,DEM,Timothy Wu,4
+Chemung,SOUTHPORT Ward: 013 006,Lieutenant Governor,,,Under Votes,1
+Chemung,SOUTHPORT Ward: 014 001,Ballots Cast,,,,6
+Chemung,SOUTHPORT Ward: 014 001,Governor,,DEM,Andrew M. Cuomo,2
+Chemung,SOUTHPORT Ward: 014 001,Governor,,DEM,Randy A. Credico,2
+Chemung,SOUTHPORT Ward: 014 001,Governor,,DEM,Zephyr R. Teachout,2
+Chemung,SOUTHPORT Ward: 014 001,Lieutenant Governor,,DEM,Kathy C. Hochul,4
+Chemung,SOUTHPORT Ward: 014 001,Lieutenant Governor,,DEM,Timothy Wu,2
+Chemung,SOUTHPORT Ward: 014 002,Ballots Cast,,,,15
+Chemung,SOUTHPORT Ward: 014 002,Governor,,DEM,Andrew M. Cuomo,5
+Chemung,SOUTHPORT Ward: 014 002,Governor,,DEM,Randy A. Credico,3
+Chemung,SOUTHPORT Ward: 014 002,Governor,,DEM,Zephyr R. Teachout,7
+Chemung,SOUTHPORT Ward: 014 002,Lieutenant Governor,,DEM,Kathy C. Hochul,7
+Chemung,SOUTHPORT Ward: 014 002,Lieutenant Governor,,DEM,Timothy Wu,5
+Chemung,SOUTHPORT Ward: 014 002,Lieutenant Governor,,,Under Votes,3
+Chemung,SOUTHPORT Ward: 014 003,Ballots Cast,,,,23
+Chemung,SOUTHPORT Ward: 014 003,Governor,,DEM,Andrew M. Cuomo,16
+Chemung,SOUTHPORT Ward: 014 003,Governor,,DEM,Zephyr R. Teachout,7
+Chemung,SOUTHPORT Ward: 014 003,Lieutenant Governor,,DEM,Kathy C. Hochul,15
+Chemung,SOUTHPORT Ward: 014 003,Lieutenant Governor,,DEM,Timothy Wu,8
+Chemung,SOUTHPORT Ward: 014 004,Ballots Cast,,,,25
+Chemung,SOUTHPORT Ward: 014 004,Governor,,DEM,Andrew M. Cuomo,11
+Chemung,SOUTHPORT Ward: 014 004,Governor,,DEM,Zephyr R. Teachout,14
+Chemung,SOUTHPORT Ward: 014 004,Lieutenant Governor,,DEM,Kathy C. Hochul,9
+Chemung,SOUTHPORT Ward: 014 004,Lieutenant Governor,,DEM,Timothy Wu,12
+Chemung,SOUTHPORT Ward: 014 004,Lieutenant Governor,,,Under Votes,4
+Chemung,SOUTHPORT Ward: 014 005,Ballots Cast,,,,15
+Chemung,SOUTHPORT Ward: 014 005,Governor,,DEM,Andrew M. Cuomo,6
+Chemung,SOUTHPORT Ward: 014 005,Governor,,DEM,Zephyr R. Teachout,9
+Chemung,SOUTHPORT Ward: 014 005,Lieutenant Governor,,DEM,Kathy C. Hochul,6
+Chemung,SOUTHPORT Ward: 014 005,Lieutenant Governor,,DEM,Timothy Wu,8
+Chemung,SOUTHPORT Ward: 014 005,Lieutenant Governor,,,Under Votes,1
+Chemung,SOUTHPORT Ward: 014 006,Ballots Cast,,,,8
+Chemung,SOUTHPORT Ward: 014 006,Governor,,DEM,Andrew M. Cuomo,4
+Chemung,SOUTHPORT Ward: 014 006,Governor,,DEM,Randy A. Credico,2
+Chemung,SOUTHPORT Ward: 014 006,Governor,,DEM,Zephyr R. Teachout,2
+Chemung,SOUTHPORT Ward: 014 006,Lieutenant Governor,,DEM,Kathy C. Hochul,5
+Chemung,SOUTHPORT Ward: 014 006,Lieutenant Governor,,DEM,Timothy Wu,3
+Chemung,SOUTHPORT Ward: 015 002,Ballots Cast,,,,4
+Chemung,SOUTHPORT Ward: 015 002,Governor,,DEM,Andrew M. Cuomo,4
+Chemung,SOUTHPORT Ward: 015 002,Lieutenant Governor,,DEM,Kathy C. Hochul,4
+Chemung,SOUTHPORT Ward: 015 003,Ballots Cast,,,,5
+Chemung,SOUTHPORT Ward: 015 003,Governor,,DEM,Andrew M. Cuomo,1
+Chemung,SOUTHPORT Ward: 015 003,Governor,,DEM,Zephyr R. Teachout,4
+Chemung,SOUTHPORT Ward: 015 003,Lieutenant Governor,,DEM,Kathy C. Hochul,2
+Chemung,SOUTHPORT Ward: 015 003,Lieutenant Governor,,DEM,Timothy Wu,2
+Chemung,SOUTHPORT Ward: 015 003,Lieutenant Governor,,,Under Votes,1
+Chemung,SOUTHPORT Ward: 015 004,Ballots Cast,,,,6
+Chemung,SOUTHPORT Ward: 015 004,Governor,,DEM,Andrew M. Cuomo,4
+Chemung,SOUTHPORT Ward: 015 004,Governor,,DEM,Zephyr R. Teachout,2
+Chemung,SOUTHPORT Ward: 015 004,Lieutenant Governor,,DEM,Kathy C. Hochul,4
+Chemung,SOUTHPORT Ward: 015 004,Lieutenant Governor,,DEM,Timothy Wu,2
+Chemung,SOUTHPORT Ward: 015 005,Ballots Cast,,,,7
+Chemung,SOUTHPORT Ward: 015 005,Governor,,DEM,Andrew M. Cuomo,5
+Chemung,SOUTHPORT Ward: 015 005,Governor,,DEM,Zephyr R. Teachout,2
+Chemung,SOUTHPORT Ward: 015 005,Lieutenant Governor,,DEM,Kathy C. Hochul,6
+Chemung,SOUTHPORT Ward: 015 005,Lieutenant Governor,,DEM,Timothy Wu,1
+Chemung,VAN ETTEN Ward: 006 005,Ballots Cast,,,,39
+Chemung,VAN ETTEN Ward: 006 005,Governor,,DEM,Andrew M. Cuomo,10
+Chemung,VAN ETTEN Ward: 006 005,Governor,,DEM,Randy A. Credico,4
+Chemung,VAN ETTEN Ward: 006 005,Governor,,DEM,Zephyr R. Teachout,24
+Chemung,VAN ETTEN Ward: 006 005,Governor,,,Under Votes,1
+Chemung,VAN ETTEN Ward: 006 005,Lieutenant Governor,,DEM,Kathy C. Hochul,13
+Chemung,VAN ETTEN Ward: 006 005,Lieutenant Governor,,DEM,Timothy Wu,22
+Chemung,VAN ETTEN Ward: 006 005,Lieutenant Governor,,,Under Votes,4
+Chemung,VETERAN Ward: 001 002,Ballots Cast,,,,18
+Chemung,VETERAN Ward: 001 002,Governor,,DEM,Andrew M. Cuomo,8
+Chemung,VETERAN Ward: 001 002,Governor,,DEM,Randy A. Credico,1
+Chemung,VETERAN Ward: 001 002,Governor,,DEM,Zephyr R. Teachout,9
+Chemung,VETERAN Ward: 001 002,Lieutenant Governor,,DEM,Kathy C. Hochul,8
+Chemung,VETERAN Ward: 001 002,Lieutenant Governor,,DEM,Timothy Wu,8
+Chemung,VETERAN Ward: 001 002,Lieutenant Governor,,,Under Votes,2
+Chemung,VETERAN Ward: 001 003,Ballots Cast,,,,12
+Chemung,VETERAN Ward: 001 003,Governor,,DEM,Andrew M. Cuomo,5
+Chemung,VETERAN Ward: 001 003,Governor,,DEM,Randy A. Credico,2
+Chemung,VETERAN Ward: 001 003,Governor,,DEM,Zephyr R. Teachout,5
+Chemung,VETERAN Ward: 001 003,Lieutenant Governor,,DEM,Kathy C. Hochul,8
+Chemung,VETERAN Ward: 001 003,Lieutenant Governor,,DEM,Timothy Wu,3
+Chemung,VETERAN Ward: 001 003,Lieutenant Governor,,,Under Votes,1
+Chemung,VETERAN Ward: 001 004,Ballots Cast,,,,4
+Chemung,VETERAN Ward: 001 004,Governor,,DEM,Andrew M. Cuomo,3
+Chemung,VETERAN Ward: 001 004,Governor,,DEM,Randy A. Credico,1
+Chemung,VETERAN Ward: 001 004,Lieutenant Governor,,DEM,Kathy C. Hochul,3
+Chemung,VETERAN Ward: 001 004,Lieutenant Governor,,DEM,Timothy Wu,1

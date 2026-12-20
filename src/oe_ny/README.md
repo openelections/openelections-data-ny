@@ -100,15 +100,22 @@ all 35 against the committed CSVs.
 
 ## Beyond 2024: other elections
 
-`counties_2026/` and `counties_2018/` hold per-election county registries
-(`--year 2026 --election primary`, `--year 2018 --election primary`).  The 2018
-registry holds the four counties whose 2018 state-primary sources landed
-2026-12-17 (bronx via the nyc engine; erie via the canvass reader with a
+`counties_2026/`, `counties_2018/` and `counties_2014/` hold per-election
+county registries (`--year 2026 --election primary`, `--year 2018 --election
+primary`, `--year 2014 --election primary`).  The 2018 registry holds both
+2018 primaries: the four counties whose September 13 sources landed
+(bronx via the nyc engine; erie via the canvass reader with a
 `contest_sheets` allowlist; montgomery via html_wide learning the 2018
 "Name - Party" / `<th>`-precinct HTML shapes; jefferson via a dedicated
 `jefferson` reader for the NTS canvass-book XLSX with date-corrupted ED
-labels).  See the county config docstrings for per-county quirks and the
-anchors that drive the hard county-total checks.
+labels) and, keyed `<slug>@20180626`, the June 26 federal-primary counties
+(bronx with a `file_glob` opt; jefferson's `*`-suppressed canvass workbook;
+dutchess + cattaraugus via the `pdf_sovc` reader over ruled `find_tables`
+PDFs).  The 2014 registry (so far) covers six machine-readable county files
+of the two 2014 primaries via the `cert_blocks` reader (block-structured
+certification workbooks: chautauqua, cortland state + federal, hamilton
+federal, rensselaer, seneca).  See the county config docstrings for
+per-county quirks and the anchors that drive the hard county-total checks.
 
 The PDF/text families (G3–G5) are the bespoke-geometry parsers; most will keep
 their geometry logic in a per-county `parse` override that plugs into the shared

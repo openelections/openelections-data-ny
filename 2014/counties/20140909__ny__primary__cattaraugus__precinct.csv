@@ -1,0 +1,342 @@
+county,precinct,office,district,party,candidate,votes
+Cattaraugus,Allegany 1,Ballots Cast,,,,36
+Cattaraugus,Allegany 1,Governor,,DEM,Andrew M. Cuomo,17
+Cattaraugus,Allegany 1,Governor,,DEM,Zephyr R. Teachout,16
+Cattaraugus,Allegany 1,Governor,,,Under Votes,3
+Cattaraugus,Allegany 1,Lieutenant Governor,,DEM,Kathy C. Hochul,21
+Cattaraugus,Allegany 1,Lieutenant Governor,,DEM,Timothy Wu,13
+Cattaraugus,Allegany 1,Lieutenant Governor,,,Under Votes,2
+Cattaraugus,"Allegany 2, 3, & 5",Ballots Cast,,,,61
+Cattaraugus,"Allegany 2, 3, & 5",Governor,,DEM,Andrew M. Cuomo,42
+Cattaraugus,"Allegany 2, 3, & 5",Governor,,DEM,Randy A. Credico,4
+Cattaraugus,"Allegany 2, 3, & 5",Governor,,DEM,Zephyr R. Teachout,14
+Cattaraugus,"Allegany 2, 3, & 5",Governor,,,Under Votes,1
+Cattaraugus,"Allegany 2, 3, & 5",Lieutenant Governor,,DEM,Kathy C. Hochul,39
+Cattaraugus,"Allegany 2, 3, & 5",Lieutenant Governor,,DEM,Timothy Wu,20
+Cattaraugus,"Allegany 2, 3, & 5",Lieutenant Governor,,,Under Votes,2
+Cattaraugus,Allegany 4,Ballots Cast,,,,9
+Cattaraugus,Allegany 4,Governor,,DEM,Andrew M. Cuomo,5
+Cattaraugus,Allegany 4,Governor,,DEM,Randy A. Credico,3
+Cattaraugus,Allegany 4,Governor,,DEM,Zephyr R. Teachout,1
+Cattaraugus,Allegany 4,Lieutenant Governor,,DEM,Kathy C. Hochul,5
+Cattaraugus,Allegany 4,Lieutenant Governor,,DEM,Timothy Wu,4
+Cattaraugus,Ashford 1,Ballots Cast,,,,26
+Cattaraugus,Ashford 1,Governor,,DEM,Andrew M. Cuomo,14
+Cattaraugus,Ashford 1,Governor,,DEM,Randy A. Credico,3
+Cattaraugus,Ashford 1,Governor,,DEM,Zephyr R. Teachout,9
+Cattaraugus,Ashford 1,Lieutenant Governor,,DEM,Kathy C. Hochul,16
+Cattaraugus,Ashford 1,Lieutenant Governor,,DEM,Timothy Wu,10
+Cattaraugus,Ashford 2,Ballots Cast,,,,35
+Cattaraugus,Ashford 2,Governor,,DEM,Andrew M. Cuomo,13
+Cattaraugus,Ashford 2,Governor,,DEM,Randy A. Credico,4
+Cattaraugus,Ashford 2,Governor,,DEM,Zephyr R. Teachout,14
+Cattaraugus,Ashford 2,Governor,,,Under Votes,4
+Cattaraugus,Ashford 2,Lieutenant Governor,,DEM,Kathy C. Hochul,16
+Cattaraugus,Ashford 2,Lieutenant Governor,,DEM,Timothy Wu,14
+Cattaraugus,Ashford 2,Lieutenant Governor,,,Under Votes,5
+Cattaraugus,Carrollton,Ballots Cast,,,,16
+Cattaraugus,Carrollton,Governor,,DEM,Andrew M. Cuomo,5
+Cattaraugus,Carrollton,Governor,,DEM,Randy A. Credico,4
+Cattaraugus,Carrollton,Governor,,DEM,Zephyr R. Teachout,5
+Cattaraugus,Carrollton,Governor,,,Under Votes,2
+Cattaraugus,Carrollton,Lieutenant Governor,,DEM,Kathy C. Hochul,8
+Cattaraugus,Carrollton,Lieutenant Governor,,DEM,Timothy Wu,6
+Cattaraugus,Carrollton,Lieutenant Governor,,,Under Votes,2
+Cattaraugus,Coldspring,Ballots Cast,,,,22
+Cattaraugus,Coldspring,Governor,,DEM,Andrew M. Cuomo,12
+Cattaraugus,Coldspring,Governor,,DEM,Randy A. Credico,2
+Cattaraugus,Coldspring,Governor,,DEM,Zephyr R. Teachout,8
+Cattaraugus,Coldspring,Lieutenant Governor,,DEM,Kathy C. Hochul,12
+Cattaraugus,Coldspring,Lieutenant Governor,,DEM,Timothy Wu,10
+Cattaraugus,Conewango,Ballots Cast,,,,8
+Cattaraugus,Conewango,Governor,,DEM,Andrew M. Cuomo,5
+Cattaraugus,Conewango,Governor,,DEM,Randy A. Credico,1
+Cattaraugus,Conewango,Governor,,DEM,Zephyr R. Teachout,2
+Cattaraugus,Conewango,Lieutenant Governor,,DEM,Kathy C. Hochul,4
+Cattaraugus,Conewango,Lieutenant Governor,,DEM,Timothy Wu,4
+Cattaraugus,Dayton,Ballots Cast,,,,19
+Cattaraugus,Dayton,Governor,,DEM,Andrew M. Cuomo,12
+Cattaraugus,Dayton,Governor,,DEM,Randy A. Credico,2
+Cattaraugus,Dayton,Governor,,DEM,Zephyr R. Teachout,5
+Cattaraugus,Dayton,Lieutenant Governor,,DEM,Kathy C. Hochul,14
+Cattaraugus,Dayton,Lieutenant Governor,,DEM,Timothy Wu,5
+Cattaraugus,East Otto,Ballots Cast,,,,17
+Cattaraugus,East Otto,Governor,,DEM,Andrew M. Cuomo,6
+Cattaraugus,East Otto,Governor,,DEM,Randy A. Credico,1
+Cattaraugus,East Otto,Governor,,DEM,Zephyr R. Teachout,9
+Cattaraugus,East Otto,Governor,,,Under Votes,1
+Cattaraugus,East Otto,Lieutenant Governor,,DEM,Kathy C. Hochul,10
+Cattaraugus,East Otto,Lieutenant Governor,,DEM,Timothy Wu,6
+Cattaraugus,East Otto,Lieutenant Governor,,,Under Votes,1
+Cattaraugus,Ellicottville,Ballots Cast,,,,24
+Cattaraugus,Ellicottville,Governor,,DEM,Andrew M. Cuomo,14
+Cattaraugus,Ellicottville,Governor,,DEM,Zephyr R. Teachout,10
+Cattaraugus,Ellicottville,Lieutenant Governor,,DEM,Kathy C. Hochul,13
+Cattaraugus,Ellicottville,Lieutenant Governor,,DEM,Timothy Wu,11
+Cattaraugus,Farmersville,Ballots Cast,,,,10
+Cattaraugus,Farmersville,Governor,,DEM,Andrew M. Cuomo,9
+Cattaraugus,Farmersville,Governor,,DEM,Zephyr R. Teachout,1
+Cattaraugus,Farmersville,Lieutenant Governor,,DEM,Kathy C. Hochul,9
+Cattaraugus,Farmersville,Lieutenant Governor,,DEM,Timothy Wu,1
+Cattaraugus,Franklinville 1 & 2,Ballots Cast,,,,31
+Cattaraugus,Franklinville 1 & 2,Governor,,DEM,Andrew M. Cuomo,17
+Cattaraugus,Franklinville 1 & 2,Governor,,DEM,Randy A. Credico,3
+Cattaraugus,Franklinville 1 & 2,Governor,,DEM,Zephyr R. Teachout,11
+Cattaraugus,Franklinville 1 & 2,Lieutenant Governor,,DEM,Kathy C. Hochul,17
+Cattaraugus,Franklinville 1 & 2,Lieutenant Governor,,DEM,Timothy Wu,12
+Cattaraugus,Franklinville 1 & 2,Lieutenant Governor,,,Under Votes,2
+Cattaraugus,Freedom,Ballots Cast,,,,13
+Cattaraugus,Freedom,Governor,,DEM,Andrew M. Cuomo,7
+Cattaraugus,Freedom,Governor,,DEM,Randy A. Credico,2
+Cattaraugus,Freedom,Governor,,DEM,Zephyr R. Teachout,3
+Cattaraugus,Freedom,Governor,,,Under Votes,1
+Cattaraugus,Freedom,Lieutenant Governor,,DEM,Kathy C. Hochul,7
+Cattaraugus,Freedom,Lieutenant Governor,,DEM,Timothy Wu,5
+Cattaraugus,Freedom,Lieutenant Governor,,,Under Votes,1
+Cattaraugus,Great Valley 1,Ballots Cast,,,,13
+Cattaraugus,Great Valley 1,Governor,,DEM,Andrew M. Cuomo,11
+Cattaraugus,Great Valley 1,Governor,,DEM,Randy A. Credico,1
+Cattaraugus,Great Valley 1,Governor,,DEM,Zephyr R. Teachout,1
+Cattaraugus,Great Valley 1,Lieutenant Governor,,DEM,Kathy C. Hochul,13
+Cattaraugus,Great Valley 2,Ballots Cast,,,,22
+Cattaraugus,Great Valley 2,Governor,,DEM,Andrew M. Cuomo,14
+Cattaraugus,Great Valley 2,Governor,,DEM,Randy A. Credico,2
+Cattaraugus,Great Valley 2,Governor,,DEM,Zephyr R. Teachout,4
+Cattaraugus,Great Valley 2,Governor,,,Under Votes,2
+Cattaraugus,Great Valley 2,Lieutenant Governor,,DEM,Kathy C. Hochul,17
+Cattaraugus,Great Valley 2,Lieutenant Governor,,DEM,Timothy Wu,4
+Cattaraugus,Great Valley 2,Lieutenant Governor,,,Under Votes,1
+Cattaraugus,Hinsdale,Ballots Cast,,,,28
+Cattaraugus,Hinsdale,Governor,,DEM,Andrew M. Cuomo,14
+Cattaraugus,Hinsdale,Governor,,DEM,Randy A. Credico,5
+Cattaraugus,Hinsdale,Governor,,DEM,Zephyr R. Teachout,9
+Cattaraugus,Hinsdale,Lieutenant Governor,,DEM,Kathy C. Hochul,22
+Cattaraugus,Hinsdale,Lieutenant Governor,,DEM,Timothy Wu,6
+Cattaraugus,Humphrey,Ballots Cast,,,,5
+Cattaraugus,Humphrey,Governor,,DEM,Andrew M. Cuomo,1
+Cattaraugus,Humphrey,Governor,,DEM,Randy A. Credico,2
+Cattaraugus,Humphrey,Governor,,DEM,Zephyr R. Teachout,2
+Cattaraugus,Humphrey,Lieutenant Governor,,DEM,Kathy C. Hochul,3
+Cattaraugus,Humphrey,Lieutenant Governor,,DEM,Timothy Wu,2
+Cattaraugus,Ischua,Ballots Cast,,,,7
+Cattaraugus,Ischua,Governor,,DEM,Andrew M. Cuomo,5
+Cattaraugus,Ischua,Governor,,DEM,Zephyr R. Teachout,1
+Cattaraugus,Ischua,Governor,,,Under Votes,1
+Cattaraugus,Ischua,Lieutenant Governor,,DEM,Kathy C. Hochul,6
+Cattaraugus,Ischua,Lieutenant Governor,,DEM,Timothy Wu,1
+Cattaraugus,Leon,Ballots Cast,,,,10
+Cattaraugus,Leon,Governor,,DEM,Andrew M. Cuomo,3
+Cattaraugus,Leon,Governor,,DEM,Randy A. Credico,1
+Cattaraugus,Leon,Governor,,DEM,Zephyr R. Teachout,5
+Cattaraugus,Leon,Governor,,,Under Votes,1
+Cattaraugus,Leon,Lieutenant Governor,,DEM,Kathy C. Hochul,2
+Cattaraugus,Leon,Lieutenant Governor,,DEM,Timothy Wu,8
+Cattaraugus,Little Valley,Ballots Cast,,,,17
+Cattaraugus,Little Valley,Governor,,DEM,Andrew M. Cuomo,8
+Cattaraugus,Little Valley,Governor,,DEM,Randy A. Credico,1
+Cattaraugus,Little Valley,Governor,,DEM,Zephyr R. Teachout,8
+Cattaraugus,Little Valley,Lieutenant Governor,,DEM,Kathy C. Hochul,10
+Cattaraugus,Little Valley,Lieutenant Governor,,DEM,Timothy Wu,7
+Cattaraugus,Lyndon,Ballots Cast,,,,17
+Cattaraugus,Lyndon,Governor,,DEM,Andrew M. Cuomo,9
+Cattaraugus,Lyndon,Governor,,DEM,Randy A. Credico,2
+Cattaraugus,Lyndon,Governor,,DEM,Zephyr R. Teachout,5
+Cattaraugus,Lyndon,Governor,,,Under Votes,1
+Cattaraugus,Lyndon,Lieutenant Governor,,DEM,Kathy C. Hochul,9
+Cattaraugus,Lyndon,Lieutenant Governor,,DEM,Timothy Wu,7
+Cattaraugus,Lyndon,Lieutenant Governor,,,Under Votes,1
+Cattaraugus,Machias,Ballots Cast,,,,28
+Cattaraugus,Machias,Governor,,DEM,Andrew M. Cuomo,17
+Cattaraugus,Machias,Governor,,DEM,Randy A. Credico,3
+Cattaraugus,Machias,Governor,,DEM,Zephyr R. Teachout,8
+Cattaraugus,Machias,Lieutenant Governor,,DEM,Kathy C. Hochul,20
+Cattaraugus,Machias,Lieutenant Governor,,DEM,Timothy Wu,7
+Cattaraugus,Machias,Lieutenant Governor,,,Under Votes,1
+Cattaraugus,Mansfield,Ballots Cast,,,,9
+Cattaraugus,Mansfield,Governor,,DEM,Andrew M. Cuomo,5
+Cattaraugus,Mansfield,Governor,,DEM,Zephyr R. Teachout,3
+Cattaraugus,Mansfield,Governor,,,Under Votes,1
+Cattaraugus,Mansfield,Lieutenant Governor,,DEM,Kathy C. Hochul,6
+Cattaraugus,Mansfield,Lieutenant Governor,,DEM,Timothy Wu,2
+Cattaraugus,Mansfield,Lieutenant Governor,,,Under Votes,1
+Cattaraugus,Napoli,Ballots Cast,,,,19
+Cattaraugus,Napoli,Governor,,DEM,Andrew M. Cuomo,12
+Cattaraugus,Napoli,Governor,,DEM,Randy A. Credico,3
+Cattaraugus,Napoli,Governor,,DEM,Zephyr R. Teachout,4
+Cattaraugus,Napoli,Lieutenant Governor,,DEM,Kathy C. Hochul,13
+Cattaraugus,Napoli,Lieutenant Governor,,DEM,Timothy Wu,6
+Cattaraugus,New Albion,Ballots Cast,,,,25
+Cattaraugus,New Albion,Governor,,DEM,Andrew M. Cuomo,17
+Cattaraugus,New Albion,Governor,,DEM,Randy A. Credico,3
+Cattaraugus,New Albion,Governor,,DEM,Zephyr R. Teachout,4
+Cattaraugus,New Albion,Governor,,,Under Votes,1
+Cattaraugus,New Albion,Lieutenant Governor,,DEM,Kathy C. Hochul,19
+Cattaraugus,New Albion,Lieutenant Governor,,DEM,Timothy Wu,6
+Cattaraugus,Town of Olean 1,Ballots Cast,,,,15
+Cattaraugus,Town of Olean 1,Governor,,DEM,Andrew M. Cuomo,10
+Cattaraugus,Town of Olean 1,Governor,,DEM,Randy A. Credico,1
+Cattaraugus,Town of Olean 1,Governor,,DEM,Zephyr R. Teachout,4
+Cattaraugus,Town of Olean 1,Lieutenant Governor,,DEM,Kathy C. Hochul,12
+Cattaraugus,Town of Olean 1,Lieutenant Governor,,DEM,Timothy Wu,3
+Cattaraugus,Town of Olean 2,Ballots Cast,,,,19
+Cattaraugus,Town of Olean 2,Governor,,DEM,Andrew M. Cuomo,13
+Cattaraugus,Town of Olean 2,Governor,,DEM,Randy A. Credico,1
+Cattaraugus,Town of Olean 2,Governor,,DEM,Zephyr R. Teachout,5
+Cattaraugus,Town of Olean 2,Lieutenant Governor,,DEM,Kathy C. Hochul,14
+Cattaraugus,Town of Olean 2,Lieutenant Governor,,DEM,Timothy Wu,5
+Cattaraugus,Otto,Ballots Cast,,,,12
+Cattaraugus,Otto,Governor,,DEM,Andrew M. Cuomo,8
+Cattaraugus,Otto,Governor,,DEM,Randy A. Credico,1
+Cattaraugus,Otto,Governor,,DEM,Zephyr R. Teachout,2
+Cattaraugus,Otto,Governor,,,Under Votes,1
+Cattaraugus,Otto,Lieutenant Governor,,DEM,Kathy C. Hochul,10
+Cattaraugus,Otto,Lieutenant Governor,,DEM,Timothy Wu,2
+Cattaraugus,Perrysburg,Ballots Cast,,,,37
+Cattaraugus,Perrysburg,Governor,,DEM,Andrew M. Cuomo,22
+Cattaraugus,Perrysburg,Governor,,DEM,Randy A. Credico,2
+Cattaraugus,Perrysburg,Governor,,DEM,Zephyr R. Teachout,13
+Cattaraugus,Perrysburg,Lieutenant Governor,,DEM,Kathy C. Hochul,25
+Cattaraugus,Perrysburg,Lieutenant Governor,,DEM,Timothy Wu,12
+Cattaraugus,Persia,Ballots Cast,,,,25
+Cattaraugus,Persia,Governor,,DEM,Andrew M. Cuomo,19
+Cattaraugus,Persia,Governor,,DEM,Zephyr R. Teachout,5
+Cattaraugus,Persia,Governor,,,Under Votes,1
+Cattaraugus,Persia,Lieutenant Governor,,DEM,Kathy C. Hochul,19
+Cattaraugus,Persia,Lieutenant Governor,,DEM,Timothy Wu,5
+Cattaraugus,Persia,Lieutenant Governor,,,Under Votes,1
+Cattaraugus,Portville 1,Ballots Cast,,,,17
+Cattaraugus,Portville 1,Governor,,DEM,Andrew M. Cuomo,12
+Cattaraugus,Portville 1,Governor,,DEM,Randy A. Credico,2
+Cattaraugus,Portville 1,Governor,,DEM,Zephyr R. Teachout,3
+Cattaraugus,Portville 1,Lieutenant Governor,,DEM,Kathy C. Hochul,13
+Cattaraugus,Portville 1,Lieutenant Governor,,DEM,Timothy Wu,4
+Cattaraugus,Portville 2,Ballots Cast,,,,11
+Cattaraugus,Portville 2,Governor,,DEM,Andrew M. Cuomo,6
+Cattaraugus,Portville 2,Governor,,DEM,Randy A. Credico,1
+Cattaraugus,Portville 2,Governor,,DEM,Zephyr R. Teachout,4
+Cattaraugus,Portville 2,Lieutenant Governor,,DEM,Kathy C. Hochul,8
+Cattaraugus,Portville 2,Lieutenant Governor,,DEM,Timothy Wu,3
+Cattaraugus,Randolph,Ballots Cast,,,,24
+Cattaraugus,Randolph,Governor,,DEM,Andrew M. Cuomo,7
+Cattaraugus,Randolph,Governor,,DEM,Randy A. Credico,7
+Cattaraugus,Randolph,Governor,,DEM,Zephyr R. Teachout,10
+Cattaraugus,Randolph,Lieutenant Governor,,DEM,Kathy C. Hochul,10
+Cattaraugus,Randolph,Lieutenant Governor,,DEM,Timothy Wu,13
+Cattaraugus,Randolph,Lieutenant Governor,,,Under Votes,1
+Cattaraugus,Red House,Ballots Cast,,,,2
+Cattaraugus,Red House,Governor,,DEM,Andrew M. Cuomo,1
+Cattaraugus,Red House,Governor,,DEM,Zephyr R. Teachout,1
+Cattaraugus,Red House,Lieutenant Governor,,DEM,Kathy C. Hochul,2
+Cattaraugus,Town of Salamanca,Ballots Cast,,,,18
+Cattaraugus,Town of Salamanca,Governor,,DEM,Andrew M. Cuomo,10
+Cattaraugus,Town of Salamanca,Governor,,DEM,Randy A. Credico,2
+Cattaraugus,Town of Salamanca,Governor,,DEM,Zephyr R. Teachout,5
+Cattaraugus,Town of Salamanca,Governor,,,Under Votes,1
+Cattaraugus,Town of Salamanca,Lieutenant Governor,,DEM,Kathy C. Hochul,13
+Cattaraugus,Town of Salamanca,Lieutenant Governor,,DEM,Timothy Wu,4
+Cattaraugus,Town of Salamanca,Lieutenant Governor,,,Under Votes,1
+Cattaraugus,South Valley,Ballots Cast,,,,7
+Cattaraugus,South Valley,Governor,,DEM,Andrew M. Cuomo,4
+Cattaraugus,South Valley,Governor,,DEM,Zephyr R. Teachout,3
+Cattaraugus,South Valley,Lieutenant Governor,,DEM,Kathy C. Hochul,6
+Cattaraugus,South Valley,Lieutenant Governor,,DEM,Timothy Wu,1
+Cattaraugus,Yorkshire 1,Ballots Cast,,,,17
+Cattaraugus,Yorkshire 1,Governor,,DEM,Andrew M. Cuomo,16
+Cattaraugus,Yorkshire 1,Governor,,DEM,Randy A. Credico,1
+Cattaraugus,Yorkshire 1,Lieutenant Governor,,DEM,Kathy C. Hochul,14
+Cattaraugus,Yorkshire 1,Lieutenant Governor,,DEM,Timothy Wu,2
+Cattaraugus,Yorkshire 1,Lieutenant Governor,,,Under Votes,1
+Cattaraugus,Yorkshire 2,Ballots Cast,,,,19
+Cattaraugus,Yorkshire 2,Governor,,DEM,Andrew M. Cuomo,9
+Cattaraugus,Yorkshire 2,Governor,,DEM,Randy A. Credico,5
+Cattaraugus,Yorkshire 2,Governor,,DEM,Zephyr R. Teachout,5
+Cattaraugus,Yorkshire 2,Lieutenant Governor,,DEM,Kathy C. Hochul,13
+Cattaraugus,Yorkshire 2,Lieutenant Governor,,DEM,Timothy Wu,6
+Cattaraugus,City of Olean - Ward 1,Ballots Cast,,,,45
+Cattaraugus,City of Olean - Ward 1,Governor,,DEM,Andrew M. Cuomo,39
+Cattaraugus,City of Olean - Ward 1,Governor,,DEM,Randy A. Credico,4
+Cattaraugus,City of Olean - Ward 1,Governor,,DEM,Zephyr R. Teachout,2
+Cattaraugus,City of Olean - Ward 1,Lieutenant Governor,,DEM,Kathy C. Hochul,36
+Cattaraugus,City of Olean - Ward 1,Lieutenant Governor,,DEM,Timothy Wu,8
+Cattaraugus,City of Olean - Ward 1,Lieutenant Governor,,,Under Votes,1
+Cattaraugus,City of Olean - Ward 2,Ballots Cast,,,,41
+Cattaraugus,City of Olean - Ward 2,Governor,,DEM,Andrew M. Cuomo,39
+Cattaraugus,City of Olean - Ward 2,Governor,,DEM,Randy A. Credico,1
+Cattaraugus,City of Olean - Ward 2,Governor,,DEM,Zephyr R. Teachout,1
+Cattaraugus,City of Olean - Ward 2,Lieutenant Governor,,DEM,Kathy C. Hochul,36
+Cattaraugus,City of Olean - Ward 2,Lieutenant Governor,,DEM,Timothy Wu,3
+Cattaraugus,City of Olean - Ward 2,Lieutenant Governor,,,Under Votes,2
+Cattaraugus,City of Olean - Ward 3,Ballots Cast,,,,35
+Cattaraugus,City of Olean - Ward 3,Governor,,DEM,Andrew M. Cuomo,25
+Cattaraugus,City of Olean - Ward 3,Governor,,DEM,Randy A. Credico,1
+Cattaraugus,City of Olean - Ward 3,Governor,,DEM,Zephyr R. Teachout,9
+Cattaraugus,City of Olean - Ward 3,Lieutenant Governor,,DEM,Kathy C. Hochul,27
+Cattaraugus,City of Olean - Ward 3,Lieutenant Governor,,DEM,Timothy Wu,8
+Cattaraugus,City of Olean - Ward 4,Ballots Cast,,,,24
+Cattaraugus,City of Olean - Ward 4,Governor,,DEM,Andrew M. Cuomo,17
+Cattaraugus,City of Olean - Ward 4,Governor,,DEM,Zephyr R. Teachout,7
+Cattaraugus,City of Olean - Ward 4,Lieutenant Governor,,DEM,Kathy C. Hochul,22
+Cattaraugus,City of Olean - Ward 4,Lieutenant Governor,,DEM,Timothy Wu,2
+Cattaraugus,City of Olean - Ward 5,Ballots Cast,,,,32
+Cattaraugus,City of Olean - Ward 5,Governor,,DEM,Andrew M. Cuomo,21
+Cattaraugus,City of Olean - Ward 5,Governor,,DEM,Zephyr R. Teachout,10
+Cattaraugus,City of Olean - Ward 5,Governor,,,Under Votes,1
+Cattaraugus,City of Olean - Ward 5,Lieutenant Governor,,DEM,Kathy C. Hochul,25
+Cattaraugus,City of Olean - Ward 5,Lieutenant Governor,,DEM,Timothy Wu,6
+Cattaraugus,City of Olean - Ward 5,Lieutenant Governor,,,Under Votes,1
+Cattaraugus,City of Olean - Ward 6,Ballots Cast,,,,38
+Cattaraugus,City of Olean - Ward 6,Governor,,DEM,Andrew M. Cuomo,21
+Cattaraugus,City of Olean - Ward 6,Governor,,DEM,Randy A. Credico,4
+Cattaraugus,City of Olean - Ward 6,Governor,,DEM,Zephyr R. Teachout,10
+Cattaraugus,City of Olean - Ward 6,Governor,,,Under Votes,3
+Cattaraugus,City of Olean - Ward 6,Lieutenant Governor,,DEM,Kathy C. Hochul,25
+Cattaraugus,City of Olean - Ward 6,Lieutenant Governor,,DEM,Timothy Wu,7
+Cattaraugus,City of Olean - Ward 6,Lieutenant Governor,,,Under Votes,6
+Cattaraugus,City of Olean - Ward 7,Ballots Cast,,,,55
+Cattaraugus,City of Olean - Ward 7,Governor,,DEM,Andrew M. Cuomo,39
+Cattaraugus,City of Olean - Ward 7,Governor,,DEM,Randy A. Credico,3
+Cattaraugus,City of Olean - Ward 7,Governor,,DEM,Zephyr R. Teachout,12
+Cattaraugus,City of Olean - Ward 7,Governor,,,Under Votes,1
+Cattaraugus,City of Olean - Ward 7,Lieutenant Governor,,DEM,Kathy C. Hochul,41
+Cattaraugus,City of Olean - Ward 7,Lieutenant Governor,,DEM,Timothy Wu,12
+Cattaraugus,City of Olean - Ward 7,Lieutenant Governor,,,Under Votes,2
+Cattaraugus,City of Salamanca - Ward 1,Ballots Cast,,,,148
+Cattaraugus,City of Salamanca - Ward 1,Governor,,DEM,Andrew M. Cuomo,81
+Cattaraugus,City of Salamanca - Ward 1,Governor,,DEM,Randy A. Credico,20
+Cattaraugus,City of Salamanca - Ward 1,Governor,,DEM,Zephyr R. Teachout,27
+Cattaraugus,City of Salamanca - Ward 1,Governor,,,Under Votes,20
+Cattaraugus,City of Salamanca - Ward 1,Lieutenant Governor,,DEM,Kathy C. Hochul,79
+Cattaraugus,City of Salamanca - Ward 1,Lieutenant Governor,,DEM,Timothy Wu,42
+Cattaraugus,City of Salamanca - Ward 1,Lieutenant Governor,,,Under Votes,27
+Cattaraugus,City of Salamanca - Ward 2,Ballots Cast,,,,231
+Cattaraugus,City of Salamanca - Ward 2,Governor,,DEM,Andrew M. Cuomo,131
+Cattaraugus,City of Salamanca - Ward 2,Governor,,DEM,Randy A. Credico,41
+Cattaraugus,City of Salamanca - Ward 2,Governor,,DEM,Zephyr R. Teachout,25
+Cattaraugus,City of Salamanca - Ward 2,Governor,,,Under Votes,34
+Cattaraugus,City of Salamanca - Ward 2,Lieutenant Governor,,DEM,Kathy C. Hochul,136
+Cattaraugus,City of Salamanca - Ward 2,Lieutenant Governor,,DEM,Timothy Wu,49
+Cattaraugus,City of Salamanca - Ward 2,Lieutenant Governor,,,Under Votes,46
+Cattaraugus,City of Salamanca - Ward 3,Ballots Cast,,,,64
+Cattaraugus,City of Salamanca - Ward 3,Governor,,DEM,Andrew M. Cuomo,33
+Cattaraugus,City of Salamanca - Ward 3,Governor,,DEM,Randy A. Credico,5
+Cattaraugus,City of Salamanca - Ward 3,Governor,,DEM,Zephyr R. Teachout,13
+Cattaraugus,City of Salamanca - Ward 3,Governor,,,Under Votes,13
+Cattaraugus,City of Salamanca - Ward 3,Lieutenant Governor,,DEM,Kathy C. Hochul,32
+Cattaraugus,City of Salamanca - Ward 3,Lieutenant Governor,,DEM,Timothy Wu,19
+Cattaraugus,City of Salamanca - Ward 3,Lieutenant Governor,,,Under Votes,13
+Cattaraugus,City of Salamanca - Ward 4,Ballots Cast,,,,159
+Cattaraugus,City of Salamanca - Ward 4,Governor,,DEM,Andrew M. Cuomo,87
+Cattaraugus,City of Salamanca - Ward 4,Governor,,DEM,Randy A. Credico,27
+Cattaraugus,City of Salamanca - Ward 4,Governor,,DEM,Zephyr R. Teachout,26
+Cattaraugus,City of Salamanca - Ward 4,Governor,,,Under Votes,19
+Cattaraugus,City of Salamanca - Ward 4,Lieutenant Governor,,DEM,Kathy C. Hochul,100
+Cattaraugus,City of Salamanca - Ward 4,Lieutenant Governor,,DEM,Timothy Wu,37
+Cattaraugus,City of Salamanca - Ward 4,Lieutenant Governor,,,Under Votes,22
+Cattaraugus,City of Salamanca - Ward 5,Ballots Cast,,,,132
+Cattaraugus,City of Salamanca - Ward 5,Governor,,DEM,Andrew M. Cuomo,76
+Cattaraugus,City of Salamanca - Ward 5,Governor,,DEM,Randy A. Credico,22
+Cattaraugus,City of Salamanca - Ward 5,Governor,,DEM,Zephyr R. Teachout,17
+Cattaraugus,City of Salamanca - Ward 5,Governor,,,Under Votes,17
+Cattaraugus,City of Salamanca - Ward 5,Lieutenant Governor,,DEM,Kathy C. Hochul,78
+Cattaraugus,City of Salamanca - Ward 5,Lieutenant Governor,,DEM,Timothy Wu,40
+Cattaraugus,City of Salamanca - Ward 5,Lieutenant Governor,,,Under Votes,14

@@ -51,6 +51,16 @@ OFFICE_MAP = {
 DISTRICTLESS_OFFICES = {"Comptroller", "President", "U.S. Senate",
                         "Governor", "Lieutenant Governor", "Attorney General"}
 
+# Unit Names that are counting-mode recaps rather than candidate rows.  These
+# are still emitted (the repo's NYC convention keeps them as candidate rows);
+# they are excluded from psum (candidate votes) and, for 'Scattered', routed
+# to wisum (write-in votes) so config anchors get the shared hard checks.
+TALLY_CATEGORIES = {
+    "Public Counter", "Absentee / Military", "Affidavit", "Federal",
+    "Federal & Federal Special", "Federal & Special", "Inoperative",
+    "Manually Counted Emergency", "Emergency Ballot", "Scattered",
+}
+
 # NYC party name -> OpenElections code (matches oe_ny common.party_code).
 PARTY_MAP = {
     "Democratic": "DEM", "Republican": "REP", "Conservative": "CON",
@@ -132,24 +142,45 @@ def parse_file(path):
 
 
 def parse(cfg: CountyConfig) -> ParseResult:
-    """Read every ``<borough_prefix>*EDLevel.csv`` under the source directory,
-    keep rows whose County matches ``cfg.county``, and return them sorted as
-    the standalone nyc_parser.py writes them."""
+    """Read the EDLevel.csv files under the source directory, keep rows whose
+    County matches ``cfg.county``, and return them sorted as the standalone
+    nyc_parser.py writes them.
+
+    Default file set: every ``<borough_prefix>*EDLevel.csv``.  The 2018 and
+    2026 borough source directories both hold per-contest exports, so configs
+    can narrow this with ``engine_opts['file_glob']`` (the full glob pattern,
+    already including the borough prefix) when one directory mixes two
+    elections' files.
+
+    Tally categories become candidate rows (the repo's NYC convention); every
+    other row is a candidate vote.  ``psum`` aggregates the candidate rows per
+    (office, district, party) and ``wisum`` the ``Scattered`` rows per
+    (office, district) so config anchors get the shared hard checks.
+    """
     prefix = cfg.engine_opts["borough_prefix"]
+    pattern = cfg.engine_opts.get("file_glob", prefix + "*EDLevel.csv")
     # An explicit ``source_dir`` engine opt (set by nyc_parser.py and tests)
     # overrides the default ``<DEFAULT_SOURCE_DIR>/<date_dir>`` location.
     src_dir = cfg.engine_opts.get("source_dir") or (DEFAULT_SOURCE_DIR / cfg.date_dir())
     rows = []
     od_seen = []
     seen_od = set()
-    for path in sorted(glob.glob(os.path.join(str(src_dir), prefix + "*EDLevel.csv"))):
+    psum: dict[tuple, int] = {}
+    wisum: dict[tuple, int] = {}
+    for path in sorted(glob.glob(os.path.join(str(src_dir), pattern))):
         for county, prec, office, district, party, candidate, votes in parse_file(path):
             if county != cfg.county:
                 continue
             rows.append((prec, office, district, party, candidate, votes))
             od = (office, district)
+            odp = od + (party,)
+            if candidate not in TALLY_CATEGORIES:
+                psum[odp] = psum.get(odp, 0) + votes
+            elif candidate == "Scattered":
+                wisum[od] = wisum.get(od, 0) + votes
             if od not in seen_od:
                 seen_od.add(od)
                 od_seen.append(od)
     rows.sort(key=lambda r: (r[0], r[1], r[2], r[3], r[4]))
-    return ParseResult(rows=rows, prec_order=[], od_seen=od_seen, notes=[])
+    return ParseResult(rows=rows, prec_order=[], od_seen=od_seen, notes=[],
+                       psum=psum, wisum=wisum)

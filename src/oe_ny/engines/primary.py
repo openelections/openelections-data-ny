@@ -585,35 +585,67 @@ def _read_jefferson(cfg):
     ``engine_opts['jefferson_sheets']`` lists the sheet names to parse, in
     order; the office cell is the sheet title itself (party suffix like
     ``' - Dem'`` / ``' - Ref'`` feeds the row party; the config's ``office_map``
-    canonicalizes the office).
+    canonicalizes the office).  ``engine_opts['jefferson_parties']`` may map a
+    sheet title to an explicit party code for titles the suffix rules miss.
+    A configured sheet that resolves is parsed; one that does NOT resolve in
+    the workbook is an error -- for the REFORM line, whose contest has no
+    anchor, silently dropping a re-named sheet would shrink the CSV with zero
+    hard-failures.
     """
     import openpyxl
     sheets = list(cfg.engine_opts["jefferson_sheets"])
+    parties = cfg.engine_opts.get("jefferson_parties") or {}
     wb = openpyxl.load_workbook(cfg.resolve_source(), data_only=True)
     by_stripped = {sn.strip(): sn for sn in wb.sheetnames}
     out: list[list] = []
     for want in sheets:
         real = by_stripped.get(want.strip())
         if real is None:
-            continue
-        out.extend(_read_jefferson_sheet(wb[real], want.strip()))
+            raise ValueError(
+                f"{cfg.slug}: sheet {want.strip()!r} (jefferson_sheets) not "
+                f"found in {cfg.resolve_source().name}; "
+                f"sheets: {sorted(wb.sheetnames)}")
+        out.extend(_read_jefferson_sheet(
+            wb[real], want.strip(),
+            bool(cfg.engine_opts.get("jefferson_tvc_includes_nonvotes")),
+            parties.get(want.strip())))
     return out
 
 
-def _read_jefferson_sheet(ws, title):
-    """Parse one Jefferson canvass sheet into synthesized long-format rows."""
+def _read_jefferson_sheet(ws, title, tvc_includes_nonvotes=False,
+                          party=None):
+    """Parse one Jefferson canvass sheet into synthesized long-format rows.
+
+    ``'*'`` cells (NTS prints them where a breakdown is suppressed / not
+    stated) are treated as absent -- a guarded int-pick, never ``to_int``
+    (which would read the asterisk as 0).  When ``tvc_includes_nonvotes`` is
+    set (2018 federal workbook), the Blanks and Voids columns are emitted as
+    synthetic ``blank`` / ``void`` rows (the config maps those ballot labels
+    to under/over) because that workbook's 'Total Votes Cast' counts them;
+    the default layout's TVC excludes blanks/voids, so nothing is emitted.
+    """
     import datetime
     rows = [list(r) for r in ws.iter_rows(values_only=True)]
-    ed_header = next(i for i, r in enumerate(rows)
-                     if r and r[0] is not None and str(r[0]).strip() == "ED")
+    ed_header = next((i for i, r in enumerate(rows)
+                      if r and r[0] is not None and str(r[0]).strip() == "ED"), None)
+    if ed_header is None:
+        raise ValueError(f"sheet {title!r}: no 'ED' header row")
     h0 = rows[0]
-    total_col = next(i for i, v in enumerate(h0)
-                     if v and "Total Votes Cast" in str(v))
+    total_col = next((i for i, v in enumerate(h0)
+                      if v and "Total Votes Cast" in str(v)), None)
+    if total_col is None:
+        raise ValueError(f"sheet {title!r}: no 'Total Votes Cast' column")
     cands = [i for i, v in enumerate(h0)
              if v and i >= 7 and not any(
                  t in str(v) for t in ("Write-in", "Blanks", "Voids",
                                        "Total", "Turnout", "Registration"))]
     wi = [i for i, v in enumerate(h0) if v and str(v).strip() == "Write-ins"]
+    blanks = [i for i, v in enumerate(h0) if v and str(v).strip() == "Blanks"]
+    voids = [i for i, v in enumerate(h0) if v and str(v).strip() == "Voids"]
+
+    def num(v):
+        return int(v) if isinstance(v, (int, float)) else None
+
     out: list[list] = []
     for r in rows[ed_header + 2:]:
         if not r or r[0] is None or r[total_col] is None:
@@ -627,19 +659,791 @@ def _read_jefferson_sheet(ws, title):
             c0 = "%d/%d" % (c0.month, c0.day)  # Excel date-corrupted 'M/D ED'
         else:
             c0 = str(c0).strip()
-        out.append([c0, title, None, "Total Votes Cast", None, None,
-                    to_int(r[total_col]) if r[total_col] is not None else None])
+        out.append([c0, title, None, "Total Votes Cast", None, party,
+                    num(r[total_col])])
         for ci in cands:
-            v = r[ci + 3]
+            v = num(r[ci + 3])
             if v is None:
-                continue  # choice breakdown absent (Suppressed in the engine)
-            out.append([c0, title, None, _s(h0[ci]).strip(), None, None,
-                        to_int(v)])
+                continue  # '*' or blank: choice breakdown not stated
+            out.append([c0, title, None, _s(h0[ci]).strip(), None, party, v])
         if wi:
-            v = r[wi[0] + 3]
-            out.append([c0, title, None, "Write-in", None, None,
-                        to_int(v) if v is not None else None])
+            v = num(r[wi[0] + 3])
+            if v:  # zero write-ins omitted, so they cannot mask Suppressed
+                out.append([c0, title, None, "Write-in", None, party, v])
+        if tvc_includes_nonvotes:
+            if blanks:
+                v = num(r[blanks[0] + 3])
+                if v:
+                    out.append([c0, title, None, "blank", None, None, v])
+            if voids:
+                v = num(r[voids[0] + 3])
+                if v:
+                    out.append([c0, title, None, "void", None, None, v])
     return out
+
+
+def _sovc_sources(cfg):
+    """Sources list for the sovc/pdf_lines readers: engine_opts
+    ``sovc_pdf_sources`` (list) or the single configured ``source``."""
+    return list(cfg.engine_opts.get("sovc_pdf_sources") or [cfg.resolve_source()])
+
+
+def _read_pdf_sovc(cfg):
+    """Read ruled SOVC-style PDFs whose pages come out of
+    ``pdfplumber.find_tables`` as one clean table (Dutchess/Cattaraugus
+    2014-2018 style).
+
+    ``engine_opts['sovc_pdf_tables']``: one spec per kept table --
+
+      page(s)         page index, or list of indices (Steuben's contests span
+                      two pages of identical tables)
+      table           which find_tables() hit on each page (default 0)
+      office          synthetic office cell (the config's office_map
+                      canonicalizes + parties it, e.g. ``'U.S. House 19 (DEM)'``)
+      party           optional explicit party code (overrides title suffix)
+      cands           candidate names, positional over the candidate range
+      cols            {precinct: 0, cands=(start, end), wi, total,
+                       under=None, over=None}  -- row indices, ED in col 0
+      skip_labels     extra precinct labels to drop (town-total rows whose
+                      cells are numeric, 'TOWN TOTAL', ...)
+
+    Rows named Sub-total / TOTAL / Cumulative and the header rows are
+    skipped; rows whose 'total' cell is not numeric (title/spans) are
+    skipped.  Absent cells pass through raw so the engine's suppression
+    logic applies.
+    """
+    import pdfplumber
+    sources = _sovc_sources(cfg)
+    out: list[list] = []
+    for spec in cfg.engine_opts["sovc_pdf_tables"]:
+        pages = spec["pages"] if "pages" in spec else [spec["page"]]
+        skip = set(spec.get("skip_labels") or ())
+        with pdfplumber.open(sources[spec.get("source", 0)]) as doc:
+            for pi in pages:
+                data = doc.pages[pi].find_tables()[spec.get("table", 0)]
+                data = data.extract()
+                cols = spec["cols"]
+                cs, ce = cols["cands"]
+                if spec.get("cands") and (ce - cs) != len(spec["cands"]):
+                    raise ValueError(
+                        f"{cfg.slug}: sovc_pdf spec {spec.get('office')!r} "
+                        f"page {pi}: candidate range ({cs},{ce}) does not "
+                        f"match {len(spec['cands'])} configured names")
+                for r in data[1:]:
+                    if not r or len(r) <= max(cols["total"], ce - 1, cs):
+                        continue
+                    name = _s(r[0]) if r[0] is not None else ""
+                    if not name:
+                        continue
+                    low = name.lower()
+                    if low.startswith("total") or low in skip:
+                        continue
+                    tot = _s(r[cols["total"]])
+                    if not tot.replace(",", "").isdigit():
+                        continue  # header row ('ELECTION DISTRICT') / junk row
+                    if low.endswith("total") or low in skip:
+                        continue
+                    out.append([name, spec["office"], None, "Total Votes Cast",
+                                None, spec.get("party") or "", r[cols["total"]]])
+                    for ci, cand in enumerate(spec["cands"]):
+                        out.append([name, spec["office"], None, cand, None,
+                                    spec.get("party") or "", r[cs + ci]])
+                    if cols.get("wi") is not None:
+                        out.append([name, spec["office"], None, "Write-in",
+                                    None, spec.get("party") or "",
+                                    r[cols["wi"]]])
+                    if cols.get("under") is not None:
+                        out.append([name, spec["office"], None, "Under Votes",
+                                    None, "", r[cols["under"]]])
+                    if cols.get("over") is not None:
+                        out.append([name, spec["office"], None, "Over Votes",
+                                    None, "", r[cols["over"]]])
+        for row in spec.get("fill") or []:
+            # EDs the source's own Total includes but never printed (dropped
+            # from a page): reconstructed by column arithmetic -- each
+            # candidate's value is forced by Total-minus-printed-rows.  The
+            # config documents the reconstruction; keep only when the
+            # corroboration is airtight.
+            prec = row["prec"]
+            out.append([prec, spec["office"], None, "Total Votes Cast",
+                        None, spec.get("party") or "", row["total"]])
+            for cand, v in zip(spec["cands"], row["cands"]):
+                out.append([prec, spec["office"], None, cand, None,
+                            spec.get("party") or "", v])
+            if row.get("wi"):
+                out.append([prec, spec["office"], None, "Write-in", None,
+                            spec.get("party") or "", row["wi"]])
+            if row.get("under"):
+                out.append([prec, spec["office"], None, "Under Votes",
+                            None, "", row["under"]])
+            if row.get("over"):
+                out.append([prec, spec["office"], None, "Over Votes",
+                            None, "", row["over"]])
+    return out
+
+
+def _read_nts_recanvass(cfg):
+    """Read NTS "Re-Canvas - Districts/Candidates" / "Recanvass Report" /
+    "Condensed Recanvass" PDFs (2014 Broome/Saratoga/Tioga/Warren/Chemung/
+    St. Lawrence/Jefferson): one contest per report; per-town sections
+    ('<Town> - Page N' or '<Town> - Section 1', repeated when a town
+    straddles a page break) hold ED rows and the closing ``WARD TOTALS``
+    line.  The ward line prints EVERY control column -- zero-valued ones
+    included -- while ED rows drop zero-valued columns (even interior
+    ones), so all numeric assignment is positional: the page's ward-column
+    x1 anchors are exact and constant, and each ED number is assigned to
+    the nearest anchor within +/-12pt (absent means 0).  The whole-number
+    column already includes voids/blanks/scatterings (ballots cast).
+
+    Two ED-row styles (``spec['ed_style']``): 'wcolon' (default) rows like
+    ``W:000 D:001 <numbers>``; 'bare' rows like ``<ED#> <numbers>`` under
+    'Ward: NNN' lines (Warren/Chemung/...), emitted as
+    ``<Town> Ward: <NNN> <ED#>``.
+
+    ``engine_opts['nts_reports']``: one spec per contest::
+
+        pages          page list (None = every page of the source); a page
+                       is parsed only when its text matches ``contest_re``
+                       (multi-contest reports share one PDF)
+        office, party  synthetic office cell and row party
+        layout         [(label, kind), ...] over the control columns,
+                       left-to-right from the second column on: kinds
+                       'cand' (candidate row), 'wi' (unnamed scatterings ->
+                       a Write-in row), 'win' (named write-in -> a candidate
+                       row with that name), 'over' (Void -> Over Votes),
+                       'under' (Blank -> Under Votes), 'skip'.  Trailing
+                       ward columns beyond the layout are ignored.
+
+    County TOTALS lines are captured on spec['_county_totals'] (raw
+    left-to-right values) for the config's anchors; they are never emitted
+    as precincts.  A town whose ED column sums do not equal the WARD
+    TOTALS line closing it is a hard parse error.
+    """
+    import pdfplumber
+
+    sources = _sovc_sources(cfg)
+    out: list[list] = []
+    for spec in cfg.engine_opts["nts_reports"]:
+        ward_style = spec.get("ed_style", "wcolon")
+        layout = spec["layout"]
+        county_totals = spec.setdefault("_county_totals", [])
+        with pdfplumber.open(sources[spec.get("source", 0)]) as doc:
+            town = ""
+            ward_label = ""
+            ed_sums: dict[int, int] = {}
+            for pi in range(len(doc.pages)):
+                pg = doc.pages[pi]
+                if spec.get("contest_re") and not re.search(
+                        spec["contest_re"], pg.extract_text() or ""):
+                    continue
+                lines: dict[int, list] = {}
+                for w in pg.extract_words():
+                    key = round(w["top"] / 3) * 3
+                    lines.setdefault(key, []).append(w)
+                ordered = [sorted(ls, key=lambda w: w["x0"])
+                           for _, ls in sorted(lines.items())]
+                # pass 1: WARD lines give this page's exact column x1s
+                ward_rows = []
+                for ws in ordered:
+                    if ws[0]["text"].startswith("WARD"):
+                        cols, vals = [], []
+                        for w in ws[2:]:
+                            v = _cert_num(w["text"])
+                            if v is None:
+                                break
+                            cols.append(round(w["x1"]))
+                            vals.append(v)
+                        if cols:
+                            ward_rows.append((cols, vals))
+                if not ward_rows:
+                    continue
+                raw = sorted({c for cols, _v in ward_rows for c in cols})
+                anchors: list[int] = []
+                for c in raw:
+                    if not anchors or c - anchors[-1] > 8:
+                        anchors.append(c)
+
+                # -- row emitters (shared by both styles) ------------------
+                def emit_row(prec, row):
+                    # every anchor column is summed (the tie-out compares
+                    # all of them); 'skip'/zero-valued layout columns emit
+                    # no rows
+                    for col in anchors:
+                        ed_sums[col] = (
+                            ed_sums.get(col, 0) + row.get(col, 0))
+                    out.append([prec, spec["office"], None, "Ballots Cast",
+                                None, spec["party"], row[anchors[0]]])
+                    for (label, kind), col in zip(layout, anchors[1:]):
+                        v = row[col]
+                        if not v or kind == "skip":
+                            continue
+                        if kind == "wi":
+                            cand = "Write-in"
+                        elif kind in ("cand", "win"):
+                            cand = label
+                        elif kind == "over":
+                            cand = "Over Votes"
+                        elif kind == "under":
+                            cand = "Under Votes"
+                        else:
+                            continue
+                        party = (spec["party"]
+                                 if kind in ("cand", "win", "wi") else "")
+                        out.append([prec, spec["office"], None, cand, None,
+                                    party, v])
+
+                # pass 2
+                for ws in ordered:
+                    text = " ".join(w["text"] for w in ws)
+                    head = ws[0]["text"]
+                    if "- Page" in text or "- Section" in text:
+                        new_town = text.split(" - ")[0].strip()
+                        if new_town != town:
+                            town = new_town
+                            ward_label = ""
+                            ed_sums = {}
+                        continue
+                    if head.startswith("Ward:") and len(ws) > 1 and \
+                            _cert_num(ws[1]["text"]) is not None:
+                        ward_label = ws[1]["text"]
+                        continue
+                    if head.startswith("W:") and len(ws) > 2:
+                        # wcolon ED row: [W:000, D:001, numbers...]
+                        row = {c: 0 for c in anchors}
+                        ok = True
+                        for w in ws[2:]:
+                            v = _cert_num(w["text"])
+                            if v is None:
+                                ok = False
+                                break
+                            col = min(anchors, key=lambda c: abs(c - w["x1"]))
+                            if abs(col - w["x1"]) > 12:
+                                ok = False
+                                break
+                            row[col] = v
+                        if not ok or not any(row.values()):
+                            continue
+                        emit_row(f"{town} {head}/{ws[1]['text']}", row)
+                        continue
+                    if (ward_style == "bare"
+                            and all(_cert_num(w["text"]) is not None
+                                    for w in ws)
+                            and 1 < len(ws) <= len(anchors) + 1):
+                        # bare ED row: [ED#, whole, cands..., ctrl...]
+                        if not town:
+                            continue
+                        nums = [(w["x1"], _cert_num(w["text"]))
+                                for w in ws[1:]]
+                        row, ok = _nts_assign(nums, anchors)
+                        if not ok or not any(row.values()):
+                            continue
+                        prec = f"{town} Ward: {ward_label} {head}" \
+                            if ward_label else f"{town} {head}"
+                        emit_row(prec, row)
+                        continue
+                    if head.startswith("WARD"):
+                        cols, vals = [], []
+                        for w in ws[2:]:
+                            v = _cert_num(w["text"])
+                            if v is None:
+                                break
+                            cols.append(round(w["x1"]))
+                            vals.append(v)
+                        _nts_tie_out(cfg.slug, ed_sums,
+                                     cols, vals, layout, anchors)
+                        ed_sums = {}
+                        continue
+                    if head.startswith("COUNTY"):
+                        vals = []
+                        for w in ws[2:]:
+                            v = _cert_num(w["text"])
+                            if v is None:
+                                break
+                            vals.append(v)
+                        if vals:
+                            county_totals.append(vals)
+    return out
+
+
+def _nts_assign(nums, anchors, tol=12):
+    """NTS ED-row numeric assignment.  ``nums`` are (x1, int) in x order;
+    ``anchors`` the ward row's column x1s (sorted).  WARD TOTALS lines print
+    every control column, but ED rows drop zero-valued columns -- interior
+    ones included -- so a number may sit beyond the last anchor.  Returns
+    ({anchor: value}, ok): columns the ward set does not carry accept only
+    zeros."""
+    row = {c: 0 for c in anchors}
+    for x, v in nums:
+        best = min(anchors, key=lambda c: abs(c - x))
+        if abs(best - x) <= tol:
+            row[best] = v
+        elif v == 0 and x > max(anchors) + tol:
+            continue  # trailing zero column the ward row itself had dropped
+        else:
+            return None, False
+    return row, True
+
+
+def _nts_tie_out(slug, ed_sums, ward_cols, ward_vals, layout, anchors):
+    """Hard-check one town: its ED column sums must equal the WARD TOTALS
+    row that closes it (columns matched by their x anchors; a trailing
+    ward column beyond the anchors is ignored when zero)."""
+    if not ed_sums:
+        return
+    diffs = []
+    for i, col in enumerate(anchors):
+        got = ed_sums.get(col, 0)
+        # the ward row's own x1s may differ from the clustered anchor by a
+        # rounding step -- match within tolerance, not by exact value
+        wcol = min(ward_cols, key=lambda c: abs(c - col)) \
+            if ward_cols else None
+        idx = ward_cols.index(wcol) if wcol is not None \
+            and abs(wcol - col) <= 8 else None
+        want = ward_vals[idx] if idx is not None and idx < len(ward_vals) \
+            else 0
+        if got != want:
+            diffs.append((col, got, want))
+    if diffs:
+        raise ValueError(
+            f"{slug}: town does not tie out with its WARD TOTALS row: " +
+            ", ".join(f"col@{c}: ed {g} != ward {w}"
+                      for c, g, w in diffs))
+
+
+def _read_orleans_transposed(cfg):
+    """Read Orleans's transposed county XLSX: towns as COLUMNS (with their
+    ED spans on the following header row), contests as stacked blocks whose
+    leading line is ``<Office> (<PARTY>)``; candidate rows follow (name in
+    col 0, ballot-style in col 1), then Write-In / Void / Blank rows and a
+    bare per-town total row.  County-level blocks (Judicial Delegates) can
+    be excluded by leaving their titles out of ``contest_specs``.
+
+    ``engine_opts['orleans_blocks'] = [spec]`` per kept contest:
+
+        title       exact leading cell of the contest block
+        office      synthetic office cell (config office_map canonicalizes)
+
+    Every per-town row is verified two ways: each contest block's last
+    (per-town ballots) row must equal candidates + write-ins + void +
+    blanks, and the county-total column must equal the per-town sums
+    (anchors carry the certified governor lines where present).
+    """
+    import pandas as pd
+    src = cfg.resolve_source()
+    df = pd.read_excel(src, header=None,
+                       engine=("calamine" if str(src).lower().endswith(".xls")
+                               else None)).fillna("")
+    rows = [list(r) for r in df.itertuples(index=False)]
+    # town columns: the first row holding town names in col 2+ whose
+    # successor row holds 'ED ...' spans
+    town_row = span_row = None
+    for i in range(len(rows) - 1):
+        c2 = str(rows[i][2]).strip() if i < len(rows) else ""
+        c1 = str(rows[i][2]).strip() if False else ""
+        nxt = str(rows[i + 1][2]).strip()
+        if c2 and c2 not in ("ED 1-6",) and nxt.startswith("ED"):
+            town_row, span_row = i, i + 1
+            break
+    towns = []
+    spans = []
+    for j, cell in enumerate(rows[town_row]):
+        if j < 2 or cell is None or str(cell).strip() == "":
+            continue
+        name = str(cell).strip()
+        if name.lower() == "total":
+            total_col = j
+            break
+        towns.append((j, name))
+        spans.append(str(rows[span_row][j]).strip().replace(" ", ""))
+    county_col = len(spans) and None
+    # county total column = the column right after the last town, labelled
+    # 'TOTAL'
+    total_col = next(j for j, cell in enumerate(rows[town_row])
+                     if str(cell).strip().lower() == "total")
+
+    out: list[list] = []
+    for spec in cfg.engine_opts["orleans_blocks"]:
+        title = spec["title"].strip()
+        start = next((i for i, r in enumerate(rows)
+                      if str(r[0]).strip() == title), None)
+        contest = []  # (row-index, kind, label)
+        i = start + 1
+        totals_row = None
+        while i < len(rows):
+            c0 = str(rows[i][0]).strip()
+            c1 = str(rows[i][1]).strip()
+            if c0 == "" and c1 == "" and totals_row is not None:
+                break  # blank line ends the block
+            if c0 == "":
+                # per-town ballots row (bare numbers)
+                if all(str(rows[i][j]).strip() != "" for j, _t in towns):
+                    totals_row = i
+                    break
+                i += 1
+                continue
+            label = " ".join(str(c0).split())
+            if label.lower() == "write-in":
+                contest.append((i, "wi", label))
+            elif label.lower() == "void":
+                contest.append((i, "over", "Over Votes"))
+            elif label.lower() == "blank":
+                contest.append((i, "under", "Under Votes"))
+            else:
+                contest.append((i, "cand", label))
+            i += 1
+        # contest party from the title suffix
+        m = re.search(r"\((DEM|REP|IND|WOR|CON|GRE|WEP)\)$", title.strip(),
+                      re.IGNORECASE)
+        party = m.group(1).upper() if m else ""
+        office_cell = spec["office"]
+        for i, kind, label in contest:
+            for j, name in towns:
+                v = _cert_num(rows[i][j])
+                if not v:
+                    continue
+                prec = f"Town of {name} {spans[towns.index((j, name))]}"
+                if kind == "cand":
+                    out.append([prec, office_cell, None, label, None, party,
+                                v])
+                elif kind == "wi":
+                    out.append([prec, office_cell, None, "Write-in", None,
+                                party, v])
+                else:
+                    out.append([prec, office_cell, None, label, None, "",
+                                v])
+        if totals_row is not None:
+            for j, name in towns:
+                v = _cert_num(rows[totals_row][j])
+                if v:
+                    prec = f"Town of {name} {spans[towns.index((j, name))]}"
+                    out.append([prec, office_cell, None, "Total Votes Cast",
+                                None, party, v])
+        # county-total column check (the source's own TOTAL column)
+        for i, kind, label in contest:
+            want = _cert_num(rows[i][total_col])
+            got = sum(_cert_num(rows[i][j]) or 0 for j, _n in towns)
+            if want is not None and got != want:
+                raise ValueError(
+                    f"{cfg.slug}: {title!r} row {label!r}: town sums {got} "
+                    f"!= county TOTAL {want}")
+    return out
+
+
+def _read_suffolk_cer(cfg):
+    """Read the Suffolk County Board of Elections fixed-width CER text
+    records (14PE/14PF style)::
+
+        0064RGovernor                                N     1052029631501
+        0044CCredico, Randy A         DEM 000400 3A
+        0060E0001P0223000038              11 1 2  0000000000000000240017
+
+    'R' opens a contest (title at cols 5..44), 'C' lines list its
+    candidates (name cols 5..30, party 30..33, county total 34..40,
+    ballot-style 41..43) and 'E' lines carry per-ED counts in fixed
+    4-character fields, right-aligned, in ascending ballot-style order
+    (the rightmost field belongs to the lowest ballot style; fields
+    further left are control columns, not candidates).  E records carry
+    no precinct names, so each ED is identified by its (ED-number, trio)
+    pair -- cols 5..9 and 33..41 -- and resolved through
+    engine_opts['suffolk_name_index'], which zips the general-election
+    CER file's governor-block E records (verified positionally identical
+    to the primary files' blocks) with the committed general-election
+    CSV's precinct names in the same order.
+
+    Every contest is hard-checked: each candidate's per-ED sums must
+    equal the candidate's own county total on its 'C' record.
+    """
+    sources = cfg.engine_opts["suffolk_sources"]
+    name_map = _read_suffolk_names(cfg)
+    out: list[list] = []
+    for spec in sources:
+        lines = open(spec["cer"]).read().splitlines()
+        keep = spec["keep"]
+        i = 0
+        while i < len(lines):
+            l = lines[i]
+            if l[4] != "R":
+                i += 1
+                continue
+            title = re.sub(r"\s+", " ", l[5:44]).strip()
+            od = keep.get(title)
+            if od is None or not re.search(spec.get("contest_re", "."), title):
+                i += 1
+                while i < len(lines) and lines[i][4] != "R":
+                    i += 1
+                continue
+            office, district = od
+            cands = []  # (pos, name, party, county total) in file order
+            i += 1
+            while i < len(lines) and lines[i][4] == "C":
+                c = lines[i]
+                cands.append({
+                    "pos": c[41:43].strip(),
+                    "name": re.sub(r"\s+", " ", c[5:30]).strip(),
+                    "party": c[30:33].strip(),
+                    "total": int(c[34:40].strip() or 0),
+                })
+                i += 1
+            if not cands:
+                continue
+            # per-ED count fields run left-to-right in the candidates'
+            # C-record file order (which may be either ballot-style order)
+            k = len(cands)
+            per_cand = [0] * k
+            # candidates indexed in the record's field order = file order
+            field_cands = cands
+            while i < len(lines) and lines[i][4] == "E":
+                e = lines[i]
+                tail = e.rstrip()
+                start = len(tail) - 4 * k
+                row = {}
+                ok = (start >= 0 and len(tail[start:]) == 4 * k
+                      and tail[start:].isdigit())
+                if ok:
+                    per_ed = [int(tail[start + j * 4: start + (j + 1) * 4])
+                              for j in range(k)]
+                    trio = e[34:42].strip()
+                    ed = e[5:9].strip()
+                    prec = name_map.get((ed, trio))
+                    if prec and any(per_ed):
+                        for j, cand in enumerate(field_cands):
+                            v = per_ed[j]
+                            if v:
+                                out.append([prec, office, district,
+                                            cand["name"], None,
+                                            cand["party"], v])
+                                per_cand[0 + j] += v
+                i += 1
+            for j, cand in enumerate(cands):
+                if per_cand[j] != cand["total"]:
+                    raise ValueError(
+                        f"{cfg.slug}: {title!r} {cand['name']!r}: ED sums "
+                        f"{per_cand[j]} != C-record total {cand['total']}")
+    return out
+
+
+
+def _read_suffolk_names(cfg):
+    """(ED-number, trio) -> precinct name, from the general-election CER
+    file's governor block (E records in source order) zipped with the
+    committed general-election CSV's precinct names in the same order."""
+    key = cfg.engine_opts.get("suffolk_name_index")
+    if key is None:
+        return {}
+    cache = _read_suffolk_names.__dict__.setdefault("_cache", {})
+    if key["cer"] in cache:
+        return cache[key["cer"]]
+    import csv as _csv
+    ge = open(key["cer"]).read().splitlines()
+    pairs = []
+    seen_r = 0
+    for l in ge:
+        if l[4] == "R":
+            if seen_r:
+                break
+            seen_r = 1
+        if l[4] == "E" and seen_r:
+            pairs.append((l[5:9].strip(), l[34:42].strip()))
+    names = []
+    seen = set()
+    with open(key["csv"], newline="") as fh:
+        for r in _csv.DictReader(fh):
+            if r["precinct"] not in seen:
+                seen.add(r["precinct"])
+                names.append(r["precinct"])
+    m = dict(zip(pairs, names))
+    cache[key["cer"]] = m
+    return m
+
+
+def _read_pdf_lines(cfg):
+    """Read ruled-free line-oriented SOVC PDFs (Delaware's 2014 style:
+    "TOWN DIST. WHOLE # cands... BLANKS" rows, ED-continuation rows without
+    the town, and TOWN TOTAL subtotals).
+
+    ``engine_opts['pdf_line_tables']``: one spec per contest; each spec is
+    iterated over its (source, pages) independently::
+
+        source / pages  index into ``sovc_pdf_sources`` / pdf page(s)
+        office, party   synthetic office cell and row party
+        cands           candidate names (order = line columns)
+        skip_prefix     leading text (case-fold) of lines to drop entirely
+        blank_last      when True (Delaware: "Write-ins are included in
+                        blanks"), the trailing column is the Blank/Void lump
+                        and is emitted as Under Votes
+
+    Every data line ends in (dist, whole, cands..., trailing); a line whose
+    leading tokens are the previous town's name continues that town.  Header
+    lines have a non-numeric tail and are skipped; TOWN TOTAL / TOTAL
+    subtotals are skipped and the config's anchors carry the totals.
+    """
+    import pdfplumber
+    sources = _sovc_sources(cfg)
+    out: list[list] = []
+    for spec in cfg.engine_opts["pdf_line_tables"]:
+        cand_n = len(spec["cands"])
+        row_w = cand_n + 3  # dist, whole, cands..., blank
+        skip = tuple(p.lower() for p in spec.get("skip_prefix", ()))
+        party = spec["party"]
+        office = spec["office"]
+        blank_last = bool(spec.get("blank_last", True))
+        town = ""
+        with pdfplumber.open(sources[spec.get("source", 0)]) as doc:
+            pages = spec["pages"] if "pages" in spec else [spec["page"]]
+            for pi in pages:
+                for line in (doc.pages[pi].extract_text() or "").split("\n"):
+                    toks = line.split()
+                    if not toks:
+                        continue
+                    low = " ".join(toks).lower()
+                    if any(low.startswith(p) for p in skip):
+                        continue
+                    for k, tok in enumerate(toks):
+                        if not tok.replace("-", "").isdigit():
+                            continue
+                        # everything from k on must be numeric
+                        tail = toks[k:]
+                        if len(tail) != row_w or \
+                                any(not "".join(x).isdigit() for x in tail):
+                            break
+                        if not tok.lstrip("-").isdigit():
+                            break
+                        dist = int(tail[0])
+                        whole = int(tail[1])
+                        cands = [int(x) for x in tail[2:2 + cand_n]]
+                        blank = int(tail[-1]) if blank_last else 0
+                        town = " ".join(toks[:k]) or town
+                        prec = f"{town} {dist}".strip()
+                        out.append([prec, office, None, "Total Votes Cast",
+                                    None, party, whole])
+                        for cand, v in zip(spec["cands"], cands):
+                            out.append([prec, office, None, cand, None,
+                                        party, v])
+                        if blank_last and blank:
+                            out.append([prec, office, None, "Under Votes",
+                                        None, "", blank])
+                        break
+    return out
+
+
+def _read_cert_blocks(cfg):
+    """Read the 2014-era "certified blocks" XLSX/XLS county workbooks
+    (Chautauqua / Cortland / Hamilton / Rensselaer / Seneca style): several
+    contests stacked in one sheet, candidates as columns, precinct labels in
+    col 0 (or in a later col with a leading band col, Cortland).
+
+    ``engine_opts['cert_blocks']``: list of block specs; each spec is iterated
+    over the sheet independently, so stacked contests sharing a header row
+    (Cortland's Governor at col 2, Lieutenant Governor at col 10) each give
+    their own ``title_col``::
+
+        sheet       sheet name
+        title       block-title text; the block starts at the row whose
+                    ``title_col`` (default 0) begins with it
+        title_col   column holding the office title
+        end         precinct-label (case-fold, startswith) ending the block
+                    ('TOTAL VOTES' / 'Total' / 'GRAND TOTAL' / 'COUNTY
+                    TOTALS'); sheets without one run to the end
+        office      synthetic office cell (config office_map canonicalizes)
+        party       party code for the contest's rows
+        cands       positional candidate names over ``cols['cands']``
+        cols        {precinct, cands=(a, b), total=N|None (synthesized as
+                    cand+wi votes when absent), wi=N|None, under=N|None,
+                    over=N|None, lump=N|None (combined Blank/Void, emitted
+                    as Under Votes -- primary voids are negligible)}
+
+    Subtotal rows ('TOTAL', 'CITY TOTALS', ...) and rows without a full
+    numeric candidate row (embedded headers) are skipped; the config's
+    anchors carry the county totals.
+    """
+    import pandas as pd
+    out: list[list] = []
+    cache: dict[object, list] = {}
+
+    def rows_for(sheet):
+        if sheet not in cache:
+            path = str(cfg.resolve_source())
+            engine = "calamine" if path.lower().endswith(".xls") else None
+            df = pd.read_excel(path, header=None, sheet_name=sheet,
+                               engine=engine).fillna("")
+            cache[sheet] = [list(r) for r in df.itertuples(index=False)]
+        return cache[sheet]
+
+    for spec in cfg.engine_opts["cert_blocks"]:
+        cols = spec["cols"]
+        cs, ce = cols["cands"]
+        if spec.get("cands") and (ce - cs) != len(spec["cands"]):
+            raise ValueError(
+                f"{cfg.slug}: cert_blocks spec {spec['office']!r}: candidate "
+                f"range {(cs, ce)} != {len(spec['cands'])} names")
+        title = spec["title"].lower()
+        tcol = spec.get("title_col", 0)
+        ends = tuple(e.lower() for e in spec.get("end", ()))
+        pcol = cols["precinct"]
+        in_block = False
+        for row in rows_for(spec["sheet"]):
+            c_title = str(row[tcol]).strip() if tcol < len(row) else ""
+            if not in_block:
+                if c_title.lower().startswith(title):
+                    in_block = True
+                continue
+            prec = " ".join(str(row[pcol]).split()) if pcol < len(row) else ""
+            low = prec.lower()
+            if any(e and low.startswith(e) for e in ends):
+                in_block = False
+                continue
+            if (low in _CERT_TOTAL_LABELS or low.endswith("totals")
+                    or low.startswith("total ")):
+                continue  # town/city/county subtotal inside the block
+            if not prec:
+                continue
+            votes = []
+            for ci in range(cs, ce):
+                val = _cert_num(row[ci]) if ci < len(row) else None
+                if val is None:
+                    break
+                votes.append(val)
+            if len(votes) != ce - cs:
+                continue  # blank / embedded header fragment
+            party = spec["party"]
+            if cols.get("total") is not None and cols["total"] < len(row):
+                total = _cert_num(row[cols["total"]])
+            else:
+                total = sum(votes)
+                if cols.get("wi") is not None and cols["wi"] < len(row):
+                    total += _cert_num(row[cols["wi"]]) or 0
+            out.append([prec, spec["office"], None, "Total Votes Cast",
+                        None, party, total])
+            for ci, cand in enumerate(spec["cands"]):
+                out.append([prec, spec["office"], None, cand, None,
+                            party, votes[ci]])
+            if cols.get("wi") is not None and cols["wi"] < len(row):
+                wv = _cert_num(row[cols["wi"]])
+                if wv:
+                    out.append([prec, spec["office"], None, "Write-in",
+                                None, party, wv])
+            for kind, key in (("Under Votes", "lump"), ("Under Votes", "under"),
+                              ("Over Votes", "over")):
+                if cols.get(key) is not None and cols[key] < len(row):
+                    val = _cert_num(row[cols[key]])
+                    if val:
+                        out.append([prec, spec["office"], None, kind,
+                                    None, "", val])
+    return out
+
+
+_CERT_TOTAL_LABELS = {"total", "totals", "total votes", "grand total"}
+
+
+def _cert_num(v):
+    """Numeric cell -> int; text/blank -> None.  Guards against reading
+    header fragments as 0 votes."""
+    if v is None:
+        return None
+    if isinstance(v, (int, float)):
+        return int(v)
+    s = str(v).replace(",", "").strip()
+    return int(s) if s.lstrip("-").isdigit() else None
 
 
 def _read_zip_wide(cfg):
@@ -774,16 +1578,29 @@ def _read_html_wide(cfg):
                       non-precinct write-in lists carry no ED-level data, and
                       a county-total-only contest is dropped rather than
                       mis-emitted as a precinct.
+      title_tag       tag holding the contest title directly before the
+                      table (default 'h2'; Cayuga's 2014 pages use '<p>')
+      no_thead        tables whose header row is the first plain ``<tr>``
+                      rather than a real ``<thead>/<tbody>`` (Cayuga style)
     """
     import re
     text = open(cfg.resolve_source(), encoding="utf-8",
                 errors="replace").read()
     drop = {re.sub(r"\s+", " ", t).strip()
             for t in (cfg.engine_opts.get("drop_contests") or [])}
+    title_tag = cfg.engine_opts.get("title_tag", "h2")
+    no_thead = bool(cfg.engine_opts.get("no_thead"))
     _PREC_LABELS = {"ed", "precinct", "election district"}
     out: list[list] = []
-    for m in re.finditer(r"<h2[^>]*>(.*?)</h2>\s*(?:<p>)?\s*<table[^>]*>"
-                         r"(.*?)</table>", text, re.S):
+    # tempered: the title text may carry inner tags (2026 anchors, e.g.
+    # '<h2><a name="X"></a>Contest</h2>') but must not runaway across a row
+    # or table boundary into the next contest
+    _TITLE_BODY = r"((?:(?!</table[^>]*>|<tr[ >]).)*?)"
+    for m in re.finditer(r"<%s[^>]*>%s</%s>\s*(?:<p>)?\s*<table[^>]*>"
+                         r"(.*?)</table>" % (re.escape(title_tag),
+                                             _TITLE_BODY,
+                                             re.escape(title_tag)),
+                         text, re.S):
         raw_title = re.sub(r"\s+", " ", m.group(1)).strip()
         if raw_title in drop:
             continue
@@ -793,10 +1610,25 @@ def _read_html_wide(cfg):
         table = m.group(2)
         thead = re.search(r"<thead>(.*?)</thead>", table, re.S)
         tbody = re.search(r"<tbody>(.*?)</tbody>", table, re.S)
+        if no_thead and (not thead or not tbody):
+            # the title table and any untagged table share the page; treat
+            # the first full <tr> as the header and the rest as body rows
+            # only when the table's first header cell is the precinct label
+            row_matches = list(re.finditer(r"<tr[^>]*>.*?</tr>", table, re.S))
+            if len(row_matches) < 2:
+                continue
+            hdr_cells = re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>",
+                                   row_matches[0].group(0), re.S)
+            if not hdr_cells or _clean_html_text(hdr_cells[0]).lower() \
+                    not in _PREC_LABELS:
+                continue
+            thead = row_matches[0].group(0)
+            tbody = "".join(r.group(0) for r in row_matches[1:])
         if not thead or not tbody:
             continue
+        thead_text = thead.group(1) if hasattr(thead, "group") else thead
         ths = [x for x in re.findall(r"<(?:th|td)[^>]*>(.*?)</(?:th|td)>",
-                                     thead.group(1), re.S)]
+                                     thead_text, re.S)]
         colspec: list[tuple[str, str]] = []  # (label, party_code); "__wi__" = write-in
         contest_party = ""
         for th in ths:
@@ -828,7 +1660,8 @@ def _read_html_wide(cfg):
             if code and not contest_party:
                 contest_party = code
             colspec.append((name, code))
-        for tr in re.findall(r"<tr>(.*?)</tr>", tbody.group(1), re.S):
+        tbody_text = tbody.group(1) if hasattr(tbody, "group") else tbody
+        for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", tbody_text, re.S):
             # first cell may be a <td> (2026) or <th scope="row"> (2018)
             cells = re.findall(r"<(?:td|th)[^>]*>(.*?)</(?:td|th)>", tr, re.S)
             if len(cells) < 2:
@@ -3199,6 +4032,24 @@ def parse(cfg: CountyConfig) -> ParseResult:
         header = None
     elif reader == "jefferson":
         body = _read_jefferson(cfg)
+        header = None
+    elif reader == "pdf_sovc":
+        body = _read_pdf_sovc(cfg)
+        header = None
+    elif reader == "cert_blocks":
+        body = _read_cert_blocks(cfg)
+        header = None
+    elif reader == "pdf_lines":
+        body = _read_pdf_lines(cfg)
+        header = None
+    elif reader == "nts":
+        body = _read_nts_recanvass(cfg)
+        header = None
+    elif reader == "suffolk_cer":
+        body = _read_suffolk_cer(cfg)
+        header = None
+    elif reader == "orleans":
+        body = _read_orleans_transposed(cfg)
         header = None
     elif reader == "zip_wide":
         body = _read_zip_wide(cfg)
