@@ -29,7 +29,7 @@ jobs:
       uses: actions/checkout@v6
       with:
         repository: openelections/openelections-data-tests
-        ref: adbd36f98efc8678268e0cb3d0b7066626150952
+        ref: 8554fa1f27ba853aefff9c3e1a5dc0c79da781f7
         path: data_tests
 
     - name: Run data tests
