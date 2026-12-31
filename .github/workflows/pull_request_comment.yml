@@ -14,7 +14,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        test: [duplicate_entries, file_format, missing_values, vote_breakdown_totals]
+        test: [duplicate_entries, file_format, missing_values, split_districts, vote_breakdown_totals]
 
     steps:
       - name: Download artifacts

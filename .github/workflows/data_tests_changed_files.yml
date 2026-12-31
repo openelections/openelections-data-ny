@@ -10,7 +10,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        test: [duplicate_entries, file_format, missing_values, vote_breakdown_totals]
+        test: [duplicate_entries, file_format, missing_values, split_districts, vote_breakdown_totals]
 
     env:
       LOG_FILE: ${{ github.workspace }}/${{ matrix.test }}.txt
@@ -35,7 +35,7 @@ jobs:
       uses: actions/checkout@v6
       with:
         repository: openelections/openelections-data-tests
-        ref: v2.2.0
+        ref: adbd36f98efc8678268e0cb3d0b7066626150952
         path: data_tests
 
     - name: Get changed *.csv files
