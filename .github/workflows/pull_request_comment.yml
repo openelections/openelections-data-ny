@@ -52,6 +52,6 @@ jobs:
               repo: context.repo.repo,
               issue_number: ${{ steps.pull_request_number_reader.outputs.content }},
               body: `Thank you for your contribution!  Our <code>${{ matrix.test }}</code> `+
-                `test detected some potential issues in the files you added.\n\n`+
+                `test detected some potential issues in the files you changed.\n\n`+
                 `<pre><code>${{ steps.failure_reader.outputs.content }}</code></pre>`
             });
